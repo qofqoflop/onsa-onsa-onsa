@@ -67,6 +67,15 @@ noun \[1\]. \[0\] mixer
 **aqiquso**  
 \-\> aleqiqeqununsoqon
 
+**ataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**atakente**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**atataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **\-atu**  
 verb. *imples “accidentally”*
 
@@ -109,6 +118,15 @@ noun*.* *life.species* Canis familiaris ; dog
 **enle**  
 verb \[2\]. \[0\] becomes \[1\]  
 *part 2a:* merged into **qo**
+
+**entataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**entente**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**enteqa**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **equnpi**  
 verb \[1\]. \[0\] doesn’t bark
@@ -184,6 +202,9 @@ interjection. \[filler word\]
 **ijunqaquqon**  
 \-\> ilijunqeqaqiqusoqon
 
+**ikenwijo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **ila**  
 noun. day (24 hour period)  
 *part 2a:* **ila**  
@@ -222,11 +243,77 @@ noun. horse
 **inun**  
 *see [Grammar](grammar.md#grammar)*
 
+**ipojo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iponalake**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **ipoqen**  
 *see [Math](math-and-numbers.md#math)*
 
+**ipoqin**  
+*see [Math](math-and-numbers.md#math)*
+
+**ipoqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**ipoqiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**ipoqiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposekon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposekonun**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposekonunjo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposelen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposelenjo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposelenun**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposelenunjo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposenun**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposenunjo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **iposeqe**  
 *see* **Numbers**
+
+**iposeqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposequqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposequqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iposequqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**ipowataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **iqe**  
 *see [Grammar](grammar.md#grammar)*
@@ -237,8 +324,23 @@ noun. 3 in the morning, 3 a.m.
 **iqemanlenqoqon**  
 noun. the overly amplified sounds that everything you do at 3 a.m. (late night) produces
 
+**iqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenkesa**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **iqenqe**  
 *see* **Numbers**
+
+**iqenqen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenqenqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **iqenqi**  
 *see* **Numbers**
@@ -246,8 +348,53 @@ noun. the overly amplified sounds that everything you do at 3 a.m. (late night) 
 **iqenqiqe**  
 *see* **Numbers**
 
+**iqenqiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenqiqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenqiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenqiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenqiquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenqiquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqentaka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenteqa**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqenwajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqete**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **\-iqi**  
 noun. one that does *w*; believe \-\> believer
+
+**iqiniqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqinqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqinqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqinqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqinqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **iqiqenjo**  
 *see* **Numbers**
@@ -258,8 +405,17 @@ noun. one that does *w*; believe \-\> believer
 **itela**  
 *see [Grammar](grammar.md#grammar)*
 
+**iwataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **iwejo**  
 *see [Math](math-and-numbers.md#math)*
+
+**iwepeqen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iwewajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **iwi**  
 *see [Math](math-and-numbers.md#math)*
@@ -308,13 +464,22 @@ verb \[2\]. \[0\] says bye to \[1\]
 **jonli**  
 *see [Math](math-and-numbers.md#math)*
 
+**jonqataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **jonqesa**  
 verb \[2\]. \[0\] adopts \[1\] as a surname  
 *part 2a:* **joqqesa**  
 *part 2b:* **jôqêha**
 
+**jonqeteqa**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **jonqiseleku**  
 *see* **Numbers**
+
+**jonqunqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **jununo**  
 verb \[2\]. *underogatory* \-\> weneqe
@@ -327,10 +492,16 @@ noun. second
 **kajo**  
 modifier. male (sex)
 
+**kalinkun**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **kama**  
 verb \[1\]. \[0\] comes  
 *part 2a:* **kama**  
 *part 2b:* **kama**
+
+**kamelon**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **\-kanqi**  
 modifier. *makes the superlative*
@@ -348,8 +519,131 @@ noun. home
 *part 2a:* **kasode**  
 *part 2b:* **kahotse**
 
+**kasulen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **kawilu**  
 *see* **Numbers**
+
+**kejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejokiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejokiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejokiqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejokiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejokiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejokiquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejokiquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejose**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoseki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosekiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosekiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosekiqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosekiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosekiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosekiquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosekiquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoseqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoseqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejoseqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosequqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosequqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kejosequqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kekiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kekiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kekiqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kekiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kekiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kekiquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kekiquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **kemunqin**  
 noun. *life.regnum* Animalia
@@ -359,8 +653,278 @@ noun. prime number
 *part 2a:* **senwi**  
 *part 2b:* **kenvi**
 
+**kenwiqun**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kenwisen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **keqisa**  
 *see* **Numbers**
+
+**keqo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojokiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojokiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojokiqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojokiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojokiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojokiquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojokiquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojose**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoseki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosekiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosekiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosekiqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosekiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosekiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosekiquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosekiquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoseqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoseqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojoseqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosequqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosequqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqojosequqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqokiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqokiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqokiqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqokiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqokiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqokiquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqokiquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqose**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoseki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosekiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosekiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosekiqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosekiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosekiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosekiquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosekiquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoseqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoseqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqoseqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosequqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosequqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keqosequqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kequqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kequqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kequqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kese**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keseki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesekiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesekiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesekiqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesekiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesekiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesekiquqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesekiquqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keseqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keseqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**keseqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesequqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesequqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kesequqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kewata**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **ki**  
 *see [Grammar](grammar.md#grammar)*
@@ -374,6 +938,9 @@ noun. one who jumps
 **kima**  
 verb \[2\]. \[0\] is such a \[1\]
 
+**kinsinjo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **kiwa**  
 noun. gold  
 *part 2a:* **sswa**  
@@ -382,10 +949,16 @@ noun. gold
 **kiwajo**  
 *see* **Numbers**
 
+**kiwapujo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **kolu**  
 modifier. cold  
 *part 2a:* **kolu**  
 *part 2b:* **koru**
+
+**konwajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **koqe**  
 *see [Grammar](grammar.md#grammar)*
@@ -412,8 +985,20 @@ modifier \[1\]. scared of \[0\]
 
 ## l
 
+**lajokiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**lakeqojosequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**lakese**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **lala**  
 *punctuation* period
+
+**lamunqajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **lanpuse**  
 verb \[1\]. \[0\] doesn’t sleep  
@@ -438,6 +1023,15 @@ verb \[2\]. \[0\] loves \[1\]
 
 **laqani**  
 \-\> ilaqenqaponiki
+
+**laqojoki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**laqojokiquqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**lesanin**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **lesanqonku**  
 *see* **Numbers**
@@ -483,6 +1077,9 @@ noun. moon
 *part 2a:* **luna**  
 *part 2b:* **luna**
 
+**lunalakeki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 ## m
 
 **manlen**  
@@ -518,6 +1115,9 @@ modifier. big
 *part 2a:* **mosa**  
 *part 2b:* **moha**
 
+**muliso**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **muni**  
 verb \[2\]. \[0\] drinks \[1\]  
 *part 2a:* **muni**  
@@ -528,11 +1128,29 @@ verb \[2\]. \[0\] drinks \[1\]
 **na**  
 noun. rat, mouse
 
+**nakejosekiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nakeqose**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nalajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nalakeqojoki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nalakequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **nameli**  
 noun. *life.dominium* Eukaryota
 
 **nanse**  
 *punctuation* comma
+
+**naqoseki**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **nasi**  
 modifier. new  
@@ -545,6 +1163,15 @@ modifier. new
 **neka**  
 *see [Math](math-and-numbers.md#math)*
 
+**nekaloku**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nekamelon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nekataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **nekenteqa**  
 *see* **Numbers**
 
@@ -554,11 +1181,41 @@ modifier. new
 **nekinun**  
 *see* **Numbers**
 
+**nekiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **nekiqenqe**  
 *see* **Numbers**
 
+**nekiqenqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nekiqenqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **nekite**  
 *see* **Numbers**
+
+**nekunlen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nekunqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nekunqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nekunqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**neliqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**neloku**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**neloqiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **nemamin**  
 *see* **Numbers**
@@ -577,8 +1234,26 @@ noun. *life.dominium* Archaea
 **nepeqen**  
 *see* **Numbers**
 
+**neqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**neqikon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **neqintan**  
 *see* **Numbers**
+
+**neqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**neqiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nesaliqon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nesopa**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **netejo**  
 *see* **Numbers**
@@ -586,8 +1261,20 @@ noun. *life.dominium* Archaea
 **netena**  
 *see* **Numbers**
 
+**netenete**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**netetena**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **newajo**  
 *see* **Numbers**
+
+**newataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**newepeqen**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **nini**  
 verb \[1\]. \[0\] sleeps
@@ -636,13 +1323,31 @@ noun. sound
 *part 2a:* **oqõ**  
 *part 2b:* **ohoo**
 
+**oqonjo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **osa**  
 *see [Grammar](grammar.md#grammar)*
 
 ## p
 
+**pajenu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **paka**  
 modifier. idiot
+
+**pakenpa**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**pakenpo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**palasijo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**panqelun**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **pasa**  
 verb \[2\]. \[0\] sees \[1\]  
@@ -653,6 +1358,9 @@ verb \[2\]. \[0\] sees \[1\]
 verb \[2\]. \[0\] makes \[1\]  
 *part 2a:* **paso**  
 *part 2b:* **paho**
+
+**pawenalase**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **pelasa**  
 verb \[2\]. \[0\] pretends to \[1\]  
@@ -681,6 +1389,9 @@ no
 
 **ponatoki**  
 noun. *language* Toki Pona
+
+**ponsojo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **\-pujon**  
 modifier. the most *w* ever
@@ -930,6 +1641,9 @@ verb \[2\]. \[0\] is \[1\]
 
 ## s
 
+**saliqon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **sama**  
 modifier. same  
 *part 2a:* **sama**  
@@ -941,6 +1655,9 @@ modifier. same
 **\-sapi**  
 *see [Grammar](grammar.md#grammar)*
 
+**sapoma**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **sapon**  
 noun. fire  
 *part 2a:* **sapõ**  
@@ -951,6 +1668,9 @@ noun. dream
 *part 2a:* **sasse**  
 verb \[1\]. \[0\] dreams  
 *part 2a:* **sasse**
+
+**selenqa**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **selunqa**  
 verb \[1\]. \[0\] doesn’t jump  
@@ -976,6 +1696,9 @@ noun. father
 noun. sun  
 *part 2a:* **soma**  
 *part 2b:* **soma**
+
+**somenka**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **sona**  
 verb \[2\]. \[0\] knows \[1\]  
@@ -1014,6 +1737,9 @@ modifier*.* cool
 **tejoqen**  
 *see* **Numbers**
 
+**tejowajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **tekepesotusutu**  
 noun. any sea animal  
 *part 2a:* **tesebesotstu**
@@ -1028,8 +1754,17 @@ noun. lie
 noun. language  
 \-\> onsa onsa onsa
 
+**temamin**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **tena**  
 *see [Grammar](grammar.md#grammar)*
+
+**tenataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tenatena**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **tenejo**  
 *see [Math](math-and-numbers.md#math)*
@@ -1037,8 +1772,14 @@ noun. language
 **tenesa**  
 *see* **Numbers**
 
+**tenete**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **teni**  
 *see [Math](math-and-numbers.md#math)*
+
+**tenpeqen**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **tepetutu**  
 \-\> tekepesotusutu
@@ -1050,10 +1791,19 @@ noun. *NOT* \-\> tepetutu (any animal except for sea animals)
 **teqiqenjo**  
 *see [Math](math-and-numbers.md#math)*
 
+**tetena**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tokalu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **tokeni**  
 verb \[2\]. \[0\] forgets \[1\]  
 *part 2a:* **toseni**  
 *part 2b:* **tokeni**
+
+**totejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **\-tu**  
 *see [Grammar](grammar.md#grammar)*
@@ -1241,6 +1991,12 @@ noun. *life.general* mushroom
 
 **welepiqulun**  
 noun. *NOT* \-\> welepi (any life being that isn’t a mushroom)
+
+**wenakeqoqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**wenalakeqose**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **weneqe**  
 verb \[2\]. \[0\] steals \[1\]

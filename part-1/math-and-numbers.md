@@ -3,6 +3,9 @@
 inipopepeqen \[1\]  
 	(inipo pepeqen) \-\> **ipoqen**  
 	square root  
+inipoqaqintan \[1\]  
+	(inipo qaqintan) \-\> **ipoqin**  
+	cube root  
 **iwi** \[2\]  
 	addition  
 **jonli** \[2\]  
@@ -33,55 +36,156 @@ aluke 2^7 \-\> ke
 itela 2^8 \-\> la  
 tujena 2^9 \-\> na  
 qukawen 2^10 \-\> we  
+sapoma 2^11 \-\> ma  
+tokalu 2^12 \-\> lu  
+nesopa 2^13 \-\> pa  
+muliso 2^14 \-\> so  
+kewata 2^15 \-\> ta  
+pajenu 2^16 \-\> je  
 abbr:
 
 * **0** iwinwa  
+* [**Champernowne constant**](https://en.wikipedia.org/wiki/Champernowne_constant) **(C₁₀)** panqelun  
+* **⅛** (tena tetena) \-\> tenatena  
+* **⅙** (tena mimamin) \-\> temamin  
+* **⅕** (jonli ejo unqe) \-\> jonqunqe  
+* **¼** (tena tena) \-\> tetena  
+* **\-¼** (neka tetena) \-\> netetena  
+* [**Meissel–Mertens constant**](https://en.wikipedia.org/wiki/Meissel%E2%80%93Mertens_constant) **(M)** kenwisen  
+* **1/π** (jonli ejo ataka) \-\> jonqataka  
 * **⅓** mimamin  
 * **\-⅓** (neka mimamin) \-\> nemamin  
+* **1/e** (jonli ejo enteqa) \-\> jonqeteqa  
 * **√2-1** tenejopepeqen (tenejo pepeqen) \-\> tejoqen  
 * **1-√2** (neka tejoqen) \-\> netejo  
 * **½** tena  
 * **\-½** (neka tena) \-\> netena  
+* [**Omega constant**](https://en.wikipedia.org/wiki/Omega_constant) **(Ω)** somenka  
+* [**Euler–Mascheroni constant**](https://en.wikipedia.org/wiki/Euler%27s_constant) **(γ)** kamelon  
+* **\-γ** (neka kamelon) \-\> nekamelon  
+* **1/φ (φ-1)** (tenejo kiwajo) \-\> tejowajo  
+* [**Twin prime constant**](https://en.wikipedia.org/wiki/Twin_prime#First_Hardy%E2%80%93Littlewood_conjecture) **(C₂)** (inun kenwi \-jo) \-\> ikenwijo  
 * **⅔** ewilu  
 * **\-⅔** (neka ewilu) \-\> kawilu  
+* **ln(2)** neloku  
+* **\-ln(2)** (neka neloku) \-\> nekaloku  
+* **√2/2** (tena pepeqen) \-\> tenpeqen  
 * **√3-1** (tenejo keqisa) \-\> tenesa  
 * **1-√3** (neka tenesa) \-\> nenesa  
+* [**Dottie number**](https://en.wikipedia.org/wiki/Dottie_number) totejo  
+* **¾** (tena ete) \-\> tenete  
+* **\-¾** (neka tenete) \-\> netenete  
+* [**Gauss's constant**](https://en.wikipedia.org/wiki/Gauss%27s_constant) kasulen  
+* [**Catalan's constant**](https://en.wikipedia.org/wiki/Catalan%27s_constant) **(G)** saliqon  
+* **\-G** (neka saliqon) \-\> nesaliqon  
 * **1** ejo  
 * **\-1** (neka ejo) \-\> nejo  
+* **¹²√2** oqonjo (oqon \-jo)  
+* **ln(3)** neliqe  
+* **∜2** (ipoqen pepeqen) \-\> iqenqen  
 * [**Apéry's constant**](https://en.wikipedia.org/wiki/Ap%C3%A9ry%27s_constant) lesanqonku  
 * **∛2** qaqintan  
 * **\-∛2** (neka qaqintan) \-\> neqintan  
+* **√φ** (ipoqen kiwajo) \-\> iqenwajo  
+* [**Glaisher–Kinkelin constant**](https://en.wikipedia.org/wiki/Glaisher%E2%80%93Kinkelin_constant) **(A)** kalinkun  
+* [**Conway's constant**](https://en.wikipedia.org/wiki/Look-and-say_sequence#Growth_in_length) **(λ)** konwajo  
+* **∜3** (ipoqen keqisa) \-\> iqenkesa  
+* [**Plastic ratio**](https://en.wikipedia.org/wiki/Plastic_ratio) **(ρ)** palasijo  
 * **√2** pepeqen  
 * **\-√2** (neka pepeqen) \-\> nepeqen  
+* **∛3** (ipoqin iqe) \-\> iqiniqe  
+* [**Ramanujan–Soldner constant**](https://en.wikipedia.org/wiki/Ramanujan%E2%80%93Soldner_constant) **(μ)** selenqa  
+* [**Supergolden ratio**](https://en.wikipedia.org/wiki/Supergolden_ratio) **(ψ)** kiwapujo (kiwa \-pujon \-jo)  
+* **∜5** (ipoqen iqenqe) \-\> iqenqenqe  
 * **3/2** ejotena (ejo tena) \-\> ete  
 * **\-3/2** (neka ete) \-\> nekete  
+* **π/2** (tena ataka) \-\> tenataka  
+* **∛4** (ipoqin unlen) \-\> iqinqu  
 * **φ ((1+√5)/2)** kiwajo (kiwa \-jo)  
   * tenaqiqiqenjo (tena iqiqenjo) \-\> teqiqenjo  
 * **\-φ** (neka kiwajo) \-\> newajo  
+* **ζ(2) (π²/6)** lesanin  
+* **√e** (ipoqen enteqa) \-\> iqenteqa  
+* **∛5** (ipoqin unqe) \-\> iqinqe  
 * **√3** keqisa  
 * **\-√3** (neka keqisa) \-\> kaqisa  
+* **√π** (ipoqen ataka) \-\> iqentaka  
+* **∛6** (ipoqin unqi) \-\> iqinqi  
+* [**Brun's constant**](https://en.wikipedia.org/wiki/Brun%27s_theorem) **(B₂)** kenwiqun  
+* **∛7** (ipoqin unqiqe) \-\> iqinqiqe  
 * **2** inun  
 * **\-2** (neka inun) \-\> nekinun  
+* **∛9** (ipoqin qiqe) \-\> ipoqiqe  
+* **∛10** (ipoqin qiqi) \-\> ipoqiqi  
 * **√5** ipoqenqunqe (ipoqen unqe) \-\> iqenqe  
 * **\-√5** (neka iqenqe) \-\> nekiqenqe  
+* **∛12** (ipoqin qiqu) \-\> ipoqiqu  
+* **ln(10)** neloqiqi  
+* [**Silver ratio**](https://en.wikipedia.org/wiki/Silver_ratio) **(δₛ = 1+√2)** (iwejo pepeqen) \-\> iwepeqen  
+* **\-δₛ** (neka iwepeqen) \-\> newepeqen  
 * **√6** (ipoqen unqi) \-\> iqenqi  
+* **\-√6** (neka iqenqi) \-\> nekiqenqi  
 * **5/2** inuntena (inun tena) \-\> ite  
 * **\-5/2** nekaqite (neka ite) \-\> nekite  
+* [**Feigenbaum's second constant**](https://en.wikipedia.org/wiki/Feigenbaum_constants) **(α)** pakenpa  
+* **√(2π)** (ipoqen iwataka) \-\> ipowataka  
+* **φ² (φ+1)** (iwejo kiwajo) \-\> iwewajo  
 * **√7** (ipoqen unqiqe) \-\> iqenqiqe  
+* **\-√7** (neka iqenqiqe) \-\> nekiqenqiqe  
+* [**Khinchin's constant**](https://en.wikipedia.org/wiki/Khinchin%27s_constant) **(K)** kinsinjo  
 * **e** enteqa  
 * **\-e** (neka enteqa) \-\> nekenteqa  
+* **√8** (ipoqen qikon) \-\> iqenki  
 * **3** inunqejo (inun ejo) \-\> iqe  
-* **1+√5** iwiqiqenqeqejo (iwi iqenqe ejo) \-\> iqiqenjo  
+* **\-3** (neka iqe) \-\> nekiqe  
 * **π** ataka  
+* **\-π** (neka ataka) \-\> nekataka  
+* **√10** (ipoqen qiqi) \-\> iqenqiqi  
+* **1+√5** iwiqiqenqeqejo (iwi iqenqe ejo) \-\> iqiqenjo  
+* [**Bronze ratio**](https://en.wikipedia.org/wiki/Metallic_mean) **((3+√13)/2)** ponsojo  
+* **√11** (ipoqen qiqiqe) \-\> iqenqiqiqe  
+* **√12** (ipoqen qiqu) \-\> iqenqiqu  
+* **7/2** iqetena (iqe tena) \-\> iqete  
+* **√13** (ipoqen qiquqe) \-\> iqenqiquqe  
+* **√14** (ipoqen qiquqi) \-\> iqenqiquqi  
+* **√15** (ipoqen qiquqiqe) \-\> iqenqiquqiqe  
 * **4** unlen  
+* **\-4** (neka unlen) \-\> nekunlen  
+* **√17** (ipoqen esejo) \-\> iposejo  
+* **√18** (ipoqen esenun) \-\> iposenun  
+* **√19** (ipoqen esenunjo) \-\> iposenunjo  
+* **√20** (ipoqen eselen) \-\> iposelen  
+* **√21** (ipoqen eselenjo) \-\> iposelenjo  
+* [**Feigenbaum's first constant**](https://en.wikipedia.org/wiki/Feigenbaum_constants) **(δ)** pakenpo  
+* **√22** (ipoqen eselenun) \-\> iposelenun  
+* **√23** (ipoqen eselenunjo) \-\> iposelenunjo  
+* **√24** (ipoqen esekon) \-\> iposekon  
 * **5** unlenqejo (unlen ejo) \-\> unqe  
+* **\-5** (neka unqe) \-\> nekunqe  
+* **√26** (ipoqen esekonun) \-\> iposekonun  
+* **√27** (ipoqen esekonunjo) \-\> iposekonunjo  
+* **√28** (ipoqen esequ) \-\> iposequ  
+* **√29** (ipoqen esequqe) \-\> iposequqe  
+* **√30** (ipoqen esequqi) \-\> iposequqi  
+* **√31** (ipoqen esequqiqe) \-\> iposequqiqe  
+* **√32** (ipoqen ujojo) \-\> ipojo  
 * **6** unlenqinun (unlen inun) \-\> unqi  
+* **\-6** (neka unqi) \-\> nekunqi  
+* **τ (2π)** (iwi ataka ataka) \-\> iwataka  
+* **\-τ** (neka iwataka) \-\> newataka  
 * **iposeqe / lesanqonku** \-\> jonqiseleku  
 * **7** unlenqinunqejo (unlen inun ejo) \-\> unqiqe  
+* **\-7** (neka unqiqe) \-\> nekunqiqe  
+* **√50** (ipoqen ujoseqi) \-\> iposeqi  
+* **e²** entente  
 * **√61** (ipoqen ujosekiquqe) \-\> iposeqe  
 * **8** qikon  
+* **\-8** (neka qikon) \-\> neqikon  
 * **9** qikonqejo (qikon ejo) \-\> qiqe  
+* **\-9** (neka qiqe) \-\> neqiqe  
+* **π²** atataka  
 * **10** qikonqinun (qikon inun) \-\> qiqi  
+* **\-10** (neka qiqi) \-\> neqiqi  
 * **11** qikonqinunqejo (qikon inun ejo) \-\> qiqiqe  
 * **12** qikonqunlen (qikon unlen) \-\> qiqu  
 * **13** qikonqunlenqejo (qikon unlen ejo) \-\> qiquqe  
@@ -94,7 +198,9 @@ abbr:
 * **20** elesequnlen (elese unlen) \-\> eselen  
 * **21** elesequnlenqejo (elese unlen ejo) \-\> eselenjo  
 * **22** elesequnlenqinun (elese unlen inun) \-\> eselenun  
+* **πᵉ** atakente  
 * **23** elesequnlenqinunqejo (elese unlen inun ejo) \-\> eselenunjo  
+* [**Gelfond's constant**](https://en.wikipedia.org/wiki/Gelfond%27s_constant) **(e^π)** entataka  
 * **24** eleseqikon (elese qikon) \-\> esekon  
 * **25** eleseqikonqejo (elese qikon ejo) \-\> esekonjo  
   * unqequnqe (unqe unqe) \-\> unqun  
@@ -104,6 +210,7 @@ abbr:
 * **29** eleseqiquqe (elese qikon unlen ejo) \-\> esequqe  
 * **30** eleseqiquqi (elese qikon unlen inun) \-\> esequqi  
 * **31** eleseqiquqiqe (elese qikon unlen inun ejo) \-\> esequqiqe  
+* **√1000** (ipoqen nalakeqojoki) \-\> iponalake  
 * **32** ujojo  
 * **33** ujojoqejo (ujojo ejo) \-\> ujoqe  
 * **34** ujojoqinun (ujojo inun) \-\> ujonun  
@@ -201,3 +308,162 @@ abbr:
 * **126** (qopiwin ujojo elese qikon unlen inun) \-\> qojosekiquqi  
 * **127** (qopiwin ujojo elese qikon unlen inun ejo) \-\> qojosekiquqiqe  
 * **128** aluke
+* **129** (aluke ejo) \-\> keqe  
+* **130** (aluke inun) \-\> keqi  
+* **131** (aluke inun ejo) \-\> keqiqe  
+* **132** (aluke unlen) \-\> kequ  
+* **133** (aluke unlen ejo) \-\> kequqe  
+* **134** (aluke unlen inun) \-\> kequqi  
+* **135** (aluke unlen inun ejo) \-\> kequqiqe  
+* **136** (aluke qikon) \-\> keki  
+* **137** (aluke qikon ejo) \-\> kekiqe  
+* **138** (aluke qikon inun) \-\> kekiqi  
+* **139** (aluke qikon inun ejo) \-\> kekiqiqe  
+* **140** (aluke qikon unlen) \-\> kekiqu  
+* **141** (aluke qikon unlen ejo) \-\> kekiquqe  
+* **142** (aluke qikon unlen inun) \-\> kekiquqi  
+* **143** (aluke qikon unlen inun ejo) \-\> kekiquqiqe  
+* **144** (aluke elese) \-\> kese  
+* **145** (aluke elese ejo) \-\> keseqe  
+* **146** (aluke elese inun) \-\> keseqi  
+* **147** (aluke elese inun ejo) \-\> keseqiqe  
+* **148** (aluke elese unlen) \-\> kesequ  
+* **149** (aluke elese unlen ejo) \-\> kesequqe  
+* **150** (aluke elese unlen inun) \-\> kesequqi  
+* **151** (aluke elese unlen inun ejo) \-\> kesequqiqe  
+* **152** (aluke elese qikon) \-\> keseki  
+* **153** (aluke elese qikon ejo) \-\> kesekiqe  
+* **154** (aluke elese qikon inun) \-\> kesekiqi  
+* **155** (aluke elese qikon inun ejo) \-\> kesekiqiqe  
+* **156** (aluke elese qikon unlen) \-\> kesekiqu  
+* **157** (aluke elese qikon unlen ejo) \-\> kesekiquqe  
+* **158** (aluke elese qikon unlen inun) \-\> kesekiquqi  
+* **159** (aluke elese qikon unlen inun ejo) \-\> kesekiquqiqe  
+* **160** (aluke ujojo) \-\> kejo  
+* **161** (aluke ujojo ejo) \-\> kejoqe  
+* **162** (aluke ujojo inun) \-\> kejoqi  
+* **163** (aluke ujojo inun ejo) \-\> kejoqiqe  
+* **164** (aluke ujojo unlen) \-\> kejoqu  
+* **165** (aluke ujojo unlen ejo) \-\> kejoquqe  
+* **166** (aluke ujojo unlen inun) \-\> kejoquqi  
+* **167** (aluke ujojo unlen inun ejo) \-\> kejoquqiqe  
+* **168** (aluke ujojo qikon) \-\> kejoki  
+* **169** (aluke ujojo qikon ejo) \-\> kejokiqe  
+* **170** (aluke ujojo qikon inun) \-\> kejokiqi  
+* **171** (aluke ujojo qikon inun ejo) \-\> kejokiqiqe  
+* **172** (aluke ujojo qikon unlen) \-\> kejokiqu  
+* **173** (aluke ujojo qikon unlen ejo) \-\> kejokiquqe  
+* **174** (aluke ujojo qikon unlen inun) \-\> kejokiquqi  
+* **175** (aluke ujojo qikon unlen inun ejo) \-\> kejokiquqiqe  
+* **176** (aluke ujojo elese) \-\> kejose  
+* **177** (aluke ujojo elese ejo) \-\> kejoseqe  
+* **178** (aluke ujojo elese inun) \-\> kejoseqi  
+* **179** (aluke ujojo elese inun ejo) \-\> kejoseqiqe  
+* **180** (aluke ujojo elese unlen) \-\> kejosequ  
+* **181** (aluke ujojo elese unlen ejo) \-\> kejosequqe  
+* **182** (aluke ujojo elese unlen inun) \-\> kejosequqi  
+* **183** (aluke ujojo elese unlen inun ejo) \-\> kejosequqiqe  
+* **184** (aluke ujojo elese qikon) \-\> kejoseki  
+* **185** (aluke ujojo elese qikon ejo) \-\> kejosekiqe  
+* **186** (aluke ujojo elese qikon inun) \-\> kejosekiqi  
+* **187** (aluke ujojo elese qikon inun ejo) \-\> kejosekiqiqe  
+* **188** (aluke ujojo elese qikon unlen) \-\> kejosekiqu  
+* **189** (aluke ujojo elese qikon unlen ejo) \-\> kejosekiquqe  
+* **190** (aluke ujojo elese qikon unlen inun) \-\> kejosekiquqi  
+* **191** (aluke ujojo elese qikon unlen inun ejo) \-\> kejosekiquqiqe  
+* **192** (aluke qopiwin) \-\> keqo  
+* **193** (aluke qopiwin ejo) \-\> keqoqe  
+* **194** (aluke qopiwin inun) \-\> keqoqi  
+* **195** (aluke qopiwin inun ejo) \-\> keqoqiqe  
+* **196** (aluke qopiwin unlen) \-\> keqoqu  
+* **197** (aluke qopiwin unlen ejo) \-\> keqoquqe  
+* **198** (aluke qopiwin unlen inun) \-\> keqoquqi  
+* **199** (aluke qopiwin unlen inun ejo) \-\> keqoquqiqe  
+* **200** (aluke qopiwin qikon) \-\> keqoki  
+* **201** (aluke qopiwin qikon ejo) \-\> keqokiqe  
+* **202** (aluke qopiwin qikon inun) \-\> keqokiqi  
+* **203** (aluke qopiwin qikon inun ejo) \-\> keqokiqiqe  
+* **204** (aluke qopiwin qikon unlen) \-\> keqokiqu  
+* **205** (aluke qopiwin qikon unlen ejo) \-\> keqokiquqe  
+* **206** (aluke qopiwin qikon unlen inun) \-\> keqokiquqi  
+* **207** (aluke qopiwin qikon unlen inun ejo) \-\> keqokiquqiqe  
+* **208** (aluke qopiwin elese) \-\> keqose  
+* **209** (aluke qopiwin elese ejo) \-\> keqoseqe  
+* **210** (aluke qopiwin elese inun) \-\> keqoseqi  
+* **211** (aluke qopiwin elese inun ejo) \-\> keqoseqiqe  
+* **212** (aluke qopiwin elese unlen) \-\> keqosequ  
+* **213** (aluke qopiwin elese unlen ejo) \-\> keqosequqe  
+* **214** (aluke qopiwin elese unlen inun) \-\> keqosequqi  
+* **215** (aluke qopiwin elese unlen inun ejo) \-\> keqosequqiqe  
+* **216** (aluke qopiwin elese qikon) \-\> keqoseki  
+* **217** (aluke qopiwin elese qikon ejo) \-\> keqosekiqe  
+* **218** (aluke qopiwin elese qikon inun) \-\> keqosekiqi  
+* **219** (aluke qopiwin elese qikon inun ejo) \-\> keqosekiqiqe  
+* **220** (aluke qopiwin elese qikon unlen) \-\> keqosekiqu  
+* **221** (aluke qopiwin elese qikon unlen ejo) \-\> keqosekiquqe  
+* **222** (aluke qopiwin elese qikon unlen inun) \-\> keqosekiquqi  
+* **223** (aluke qopiwin elese qikon unlen inun ejo) \-\> keqosekiquqiqe  
+* **224** (aluke qopiwin ujojo) \-\> keqojo  
+* **225** (aluke qopiwin ujojo ejo) \-\> keqojoqe  
+* **226** (aluke qopiwin ujojo inun) \-\> keqojoqi  
+* **227** (aluke qopiwin ujojo inun ejo) \-\> keqojoqiqe  
+* **228** (aluke qopiwin ujojo unlen) \-\> keqojoqu  
+* **229** (aluke qopiwin ujojo unlen ejo) \-\> keqojoquqe  
+* **230** (aluke qopiwin ujojo unlen inun) \-\> keqojoquqi  
+* **231** (aluke qopiwin ujojo unlen inun ejo) \-\> keqojoquqiqe  
+* **232** (aluke qopiwin ujojo qikon) \-\> keqojoki  
+* **233** (aluke qopiwin ujojo qikon ejo) \-\> keqojokiqe  
+* **234** (aluke qopiwin ujojo qikon inun) \-\> keqojokiqi  
+* **235** (aluke qopiwin ujojo qikon inun ejo) \-\> keqojokiqiqe  
+* **236** (aluke qopiwin ujojo qikon unlen) \-\> keqojokiqu  
+* **237** (aluke qopiwin ujojo qikon unlen ejo) \-\> keqojokiquqe  
+* **238** (aluke qopiwin ujojo qikon unlen inun) \-\> keqojokiquqi  
+* **239** (aluke qopiwin ujojo qikon unlen inun ejo) \-\> keqojokiquqiqe  
+* **240** (aluke qopiwin ujojo elese) \-\> keqojose  
+* **241** (aluke qopiwin ujojo elese ejo) \-\> keqojoseqe  
+* **242** (aluke qopiwin ujojo elese inun) \-\> keqojoseqi  
+* **243** (aluke qopiwin ujojo elese inun ejo) \-\> keqojoseqiqe  
+* **244** (aluke qopiwin ujojo elese unlen) \-\> keqojosequ  
+* **245** (aluke qopiwin ujojo elese unlen ejo) \-\> keqojosequqe  
+* **246** (aluke qopiwin ujojo elese unlen inun) \-\> keqojosequqi  
+* **247** (aluke qopiwin ujojo elese unlen inun ejo) \-\> keqojosequqiqe  
+* **248** (aluke qopiwin ujojo elese qikon) \-\> keqojoseki  
+* **249** (aluke qopiwin ujojo elese qikon ejo) \-\> keqojosekiqe  
+* **250** (aluke qopiwin ujojo elese qikon inun) \-\> keqojosekiqi  
+* **251** (aluke qopiwin ujojo elese qikon inun ejo) \-\> keqojosekiqiqe  
+* **252** (aluke qopiwin ujojo elese qikon unlen) \-\> keqojosekiqu  
+* **253** (aluke qopiwin ujojo elese qikon unlen ejo) \-\> keqojosekiquqe  
+* **254** (aluke qopiwin ujojo elese qikon unlen inun) \-\> keqojosekiquqi  
+* **255** (aluke qopiwin ujojo elese qikon unlen inun ejo) \-\> keqojosekiquqiqe  
+* **256** itela  
+* **300** (itela ujojo qikon unlen) \-\> lajokiqu  
+* **360** (itela qopiwin ujojo qikon) \-\> laqojoki  
+* **365** (itela qopiwin ujojo qikon unlen ejo) \-\> laqojokiquqe  
+* **400** (itela aluke elese) \-\> lakese  
+* **500** (itela aluke qopiwin ujojo elese unlen) \-\> lakeqojosequ  
+* **512** tujena  
+* **600** (tujena qopiwin elese qikon) \-\> naqoseki  
+* **700** (tujena aluke ujojo elese qikon unlen) \-\> nakejosekiqu  
+* **720** (tujena aluke qopiwin elese) \-\> nakeqose  
+* **800** (tujena itela ujojo) \-\> nalajo  
+* **900** (tujena itela aluke unlen) \-\> nalakequ  
+* **1000** (tujena itela aluke qopiwin ujojo qikon) \-\> nalakeqojoki  
+* **1024** qukawen  
+* **1729** (qukawen tujena aluke qopiwin ejo) \-\> wenakeqoqe  
+* **2000** (qukawen tujena itela aluke qopiwin elese) \-\> wenalakeqose  
+* **2048** sapoma  
+* **4096** tokalu  
+* **5000** (tokalu tujena itela aluke qikon) \-\> lunalakeki  
+* **8192** nesopa  
+* **10000** (nesopa qukawen tujena itela elese) \-\> pawenalase  
+* **16384** muliso  
+* **32768** kewata  
+* **65536** pajenu  
+* [**Ramanujan's constant**](https://en.wikipedia.org/wiki/Heegner_number#Almost_integers_and_Ramanujan%27s_constant) **(e^(π√163))** lamunqajo  
+
+## Non-real
+
+ordered by modulus |z| ascending, then by principal argument arg(z) ∈ (0, π) ascending (upper half-plane), with each number's negation \-z placed immediately after z (matching the real-number ordering of |x| with \-x after x).
+
+* **i (√-1)** (ipoqen nejo) \-\> iqenejo  
+* **\-i** (neka iqenejo) \-\> neqenejo
