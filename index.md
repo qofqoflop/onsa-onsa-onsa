@@ -47,3 +47,12 @@
   - [Math 3a](part-3a/math-and-numbers.md#math-3a)
   - [Numbers 3a](part-3a/math-and-numbers.md#numbers-3a)
 - [Extra 3a](part-3a/extra.md) (cultural divergence)
+
+## Part 3b *(from Part 2b)*
+
+- [Sound Changes, Orthography, and Grammar](part-3b/grammar.md)
+- [Vocab 3b](part-3b/vocab.md)
+- [Math and Numbers 3b](part-3b/math-and-numbers.md)
+  - [Math 3b](part-3b/math-and-numbers.md#math-3b)
+  - [Numbers 3b](part-3b/math-and-numbers.md#numbers-3b)
+- [Extra 3b](part-3b/extra.md) (cultural divergence)
