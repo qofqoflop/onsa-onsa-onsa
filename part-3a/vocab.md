@@ -1,0 +1,1685 @@
+# Vocab 3a
+
+## a
+
+**abo**  
+noun. cheese  
+*ergative:* **abobi**  
+*abs./acc.:* **abokõ**
+
+**abobi**  
+*see* **abo**
+
+**abokõ**  
+*see* **abo**
+
+**abonegálã**  
+*see* **aboni**
+
+**aboni**  
+modifier. melancholy, sad  
+*comparative:* **abonegálã**  
+*superlative:* **abonigahe**
+
+**abonigahe**  
+*see* **aboni**
+
+**abule**  
+verb \[2\]. \[0\] blends, mixes \[1\]  
+*present:* **abulege**  
+*past:* **abulegá**  
+*future:* **abuleme**
+
+**abulegá**  
+*see* **abule**
+
+**abulege**  
+*see* **abule**
+
+**abuleme**  
+*see* **abule**
+
+**anibelogá**  
+*see* **anibelu**
+
+**anibeloge**  
+*see* **anibelu**
+
+**anibelu**  
+verb \[2\]. \[0\] lies to \[1\]  
+*present:* **anibeloge**  
+*past:* **anibelogá**  
+*future:* **anibelume**
+
+**anibelume**  
+*see* **anibelu**
+
+**apsh**  
+verb \[1\]. \[0\] is blind, cannot see  
+*present:* **apshke**  
+*past:* **apshká**  
+*future:* **apshme**
+
+**apshká**  
+*see* **apsh**
+
+**apshke**  
+*see* **apsh**
+
+**apshme**  
+*see* **apsh**
+
+**ara**  
+or
+
+**aye**  
+noun. deep night, midnight (around 00-06)  
+*ergative:* **ayebi**  
+*abs./acc.:* **ayekõ**
+
+**ayebi**  
+*see* **aye**
+
+**ayekõ**  
+*see* **aye**
+
+## c
+
+**choda**  
+verb \[1\]. \[0\] bounds, springs, leaps  
+*present:* **chodáge**  
+*past:* **chodágá**  
+*future:* **chodame**
+
+**chodágá**  
+*see* **choda**
+
+**chodáge**  
+*see* **choda**
+
+**chodame**  
+*see* **choda**
+
+## e
+
+**ela**  
+noun. century, epoch  
+*ergative:* **elabi**  
+*abs./acc.:* **elákõ**
+
+**elabi**  
+*see* **ela**
+
+**elákõ**  
+*see* **ela**
+
+**eña**  
+verb \[1\]. \[0\] barks  
+*present:* **eñáge**  
+*past:* **eñágá**  
+*future:* **eñame**
+
+**eñachekõ**  
+*see* **eñachi**
+
+**eñachi**  
+noun*.* *life.species* Canis familiaris ; dog  
+*ergative:* **eñachibi**  
+*abs./acc.:* **eñachekõ**
+
+**eñachibi**  
+*see* **eñachi**
+
+**eñágá**  
+*see* **eña**
+
+**eñáge**  
+*see* **eña**
+
+**eñame**  
+*see* **eña**
+
+**enle**  
+*see* **ko**
+
+**enlegá**  
+*see* **ko**
+
+**ewẽ**  
+noun. early morning, dawn-shift (around 06-12)  
+*ergative:* **ewevi**  
+*abs./acc.:* **ewegõ**
+
+**ewegõ**  
+*see* **ewẽ**
+
+**ewevi**  
+*see* **ewẽ**
+
+## i
+
+**ila**  
+noun. date, appointment  
+*ergative:* **ilabi**  
+*abs./acc.:* **ilákõ**
+
+**ilã**  
+noun. building stone, masonry  
+*ergative:* **ilavi**  
+*abs./acc.:* **ilagõ**
+
+**ilabi**  
+*see* **ila**
+
+**ilagõ**  
+*see* **ilã**
+
+**ilákõ**  
+*see* **ila**
+
+**ilavi**  
+*see* **ilã**
+
+**inokõ**  
+*see* **inu**
+
+**inu**  
+noun. horse  
+*ergative:* **inubi**  
+*abs./acc.:* **inokõ**
+
+**inubi**  
+*see* **inu**
+
+**iyõ**  
+noun. scent, smell  
+*ergative:* **iyuvi**  
+*abs./acc.:* **iyugõ**
+
+**iyugõ**  
+*see* **iyõ**
+
+**iyuvi**  
+*see* **iyõ**
+
+## k
+
+**kalo**  
+modifier. old, elder  
+*comparative:* **kalogálã**  
+*superlative:* **kalogahe**
+
+**kalogahe**  
+*see* **kalo**
+
+**kalogálã**  
+*see* **kalo**
+
+**kama**  
+verb \[1\]. \[0\] comes  
+*present:* **kamáge**  
+*past:* **kamágá**  
+*future:* **kamame**
+
+**kamágá**  
+*see* **kama**
+
+**kamáge**  
+*see* **kama**
+
+**kamame**  
+*see* **kama**
+
+**kamo**  
+noun. metropolis, capital city  
+*ergative:* **kamobi**  
+*abs./acc.:* **kamokõ**
+
+**kamobi**  
+*see* **kamo**
+
+**kamokõ**  
+*see* **kamo**
+
+**kayo**  
+modifier. male  
+*comparative:* **kayogálã**  
+*superlative:* **kayogahe**
+
+**kayogahe**  
+*see* **kayo**
+
+**kayogálã**  
+*see* **kayo**
+
+**káza**  
+noun. midday, afternoon (around 12-18)  
+*ergative:* **kázabi**  
+*abs./acc.:* **kázákõ**
+
+**kázabi**  
+*see* **káza**
+
+**kázákõ**  
+*see* **káza**
+
+**kazobilogá**  
+*see* **kazobilu**
+
+**kazobiloge**  
+*see* **kazobilu**
+
+**kazobilu**  
+verb \[1\]. \[0\] is homesick  
+*present:* **kazobiloge**  
+*past:* **kazobilogá**  
+*future:* **kazobilume**
+
+**kazobilume**  
+*see* **kazobilu**
+
+**kazode**  
+noun. residence, home  
+*ergative:* **kazodebi**  
+*abs./acc.:* **kazodekõ**
+
+**kazodebi**  
+*see* **kazode**
+
+**kazodekõ**  
+*see* **kazode**
+
+**kelunegá**  
+*see* **keluni**
+
+**kelunege**  
+*see* **keluni**
+
+**keluni**  
+verb \[1\]. \[0\] stays silent  
+*present:* **kelunege**  
+*past:* **kelunegá**  
+*future:* **kelunime**
+
+**kelunime**  
+*see* **keluni**
+
+**ko**  
+verb \[2\]. \[0\] is \[1\]  
+*present:* **koge** (*part 1* **ko**)  
+*past:* **enlegá** (*part 1* **enle**)  
+*future:* **nizame** (*part 1* **niza**)  
+*passive present:* **qoqgedu**  
+*passive past:* **enleqgaantu**  
+*passive future:* **nisamedu**
+
+**koba**  
+noun. head  
+*ergative:* **kobabi**  
+*abs./acc.:* **kobákõ**
+
+**kobabi**  
+*see* **koba**
+
+**kobákõ**  
+*see* **koba**
+
+**koge**  
+*see* **ko**
+
+**kolekõ**  
+*see* **koli**
+
+**koli**  
+noun. snow  
+*ergative:* **kolibi**  
+*abs./acc.:* **kolekõ**
+
+**kolibi**  
+*see* **koli**
+
+**kolo**  
+modifier. white  
+*comparative:* **kologálã**  
+*superlative:* **kologahe**
+
+**kolõ**  
+noun. ice  
+*ergative:* **koluvi**  
+*abs./acc.:* **kolugõ**
+
+**kologahe**  
+*see* **kolo**
+
+**kologálã**  
+*see* **kolo**, **kolu**
+
+**kolu**  
+modifier. cold  
+*comparative:* **kologálã**  
+*superlative:* **kolugahe**
+
+**kolugahe**  
+*see* **kolu**
+
+**kolugõ**  
+*see* **kolõ**
+
+**koluvi**  
+*see* **kolõ**
+
+**kulegá**  
+*see* **kuli**
+
+**kulege**  
+*see* **kuli**
+
+**kuli**  
+verb \[2\]. \[0\] hears \[1\]  
+*present:* **kulege**  
+*past:* **kulegá**  
+*future:* **kulime**
+
+**kulime**  
+*see* **kuli**
+
+**kuyano**  
+verb \[1\]. \[0\] is deaf  
+*present:* **kuyanoge**  
+*past:* **kuyanogá**  
+*future:* **kuyanome**
+
+**kuyanogá**  
+*see* **kuyano**
+
+**kuyanoge**  
+*see* **kuyano**
+
+**kuyanome**  
+*see* **kuyano**
+
+## l
+
+**labegá**  
+*see* **labi**
+
+**labege**  
+*see* **labi**
+
+**labi**  
+verb \[2\]. \[0\] loves \[1\]  
+*present:* **labege**  
+*past:* **labegá**  
+*future:* **labime**
+
+**labime**  
+*see* **labi**
+
+**lamekõ**  
+*see* **lami**
+
+**lami**  
+noun. friend, companion  
+*ergative:* **lamibi**  
+*abs./acc.:* **lamekõ**
+
+**lamibi**  
+*see* **lami**
+
+**lanunshka**  
+noun. child, youth  
+*ergative:* **lanunshkabi**  
+*abs./acc.:* **lanunshkákõ**
+
+**lanunshkabi**  
+*see* **lanunshka**
+
+**lanunshkákõ**  
+*see* **lanunshka**
+
+**lapse**  
+verb \[1\]. \[0\] works the night-shift, stays awake  
+*present:* **lapsege**  
+*past:* **lapsegá**  
+*future:* **lapseme**
+
+**lapsegá**  
+*see* **lapse**
+
+**lapsege**  
+*see* **lapse**
+
+**lapseme**  
+*see* **lapse**
+
+**lara**  
+noun. sweeping-broom, ritual staff  
+*ergative:* **larabi**  
+*abs./acc.:* **larákõ**
+
+**larabi**  
+*see* **lara**
+
+**larákõ**  
+*see* **lara**
+
+**lega**  
+verb \[2\]. \[0\] reads \[1\]  
+*present:* **legáge**  
+*past:* **legágá**  
+*future:* **legame**
+
+**legágá**  
+*see* **lega**
+
+**legáge**  
+*see* **lega**
+
+**legame**  
+*see* **lega**
+
+**lewa**  
+noun. word, term  
+*ergative:* **lewabi**  
+*abs./acc.:* **lewákõ**
+
+**lewabi**  
+*see* **lewa**
+
+**lewákõ**  
+*see* **lewa**
+
+**leyo**  
+modifier. happy, content  
+*comparative:* **leyogálã**  
+*superlative:* **leyogahe**
+
+**leyogahe**  
+*see* **leyo**
+
+**leyogálã**  
+*see* **leyo**
+
+**lize**  
+modifier. different  
+*comparative:* **lizegálã**  
+*superlative:* **lizegahe**
+
+**lizegahe**  
+*see* **lize**
+
+**lizegálã**  
+*see* **lize**
+
+**lochahe**  
+*see* **losh**
+
+**lochalã**  
+*see* **losh**
+
+**logazo**  
+noun. river  
+*ergative:* **logazobi**  
+*abs./acc.:* **logazokõ**
+
+**logazobi**  
+*see* **logazo**
+
+**logazokõ**  
+*see* **logazo**
+
+**lohá**  
+verb \[2\]. \[0\] retains, keeps \[1\] *(source of habitual prefix **lo-**)*  
+*present:* **loháge**  
+*past:* **lohágá**  
+*future:* **loháme**
+
+**lohágá**  
+*see* **lohá**
+
+**loháge**  
+*see* **lohá**
+
+**loháme**  
+*see* **lohá**
+
+**lomekõ**  
+*see* **lomi**
+
+**lomi**  
+noun. water  
+*ergative:* **lomibi**  
+*abs./acc.:* **lomekõ**
+
+**lomibi**  
+*see* **lomi**
+
+**lomogá**  
+*see* **lomu**
+
+**lomoge**  
+*see* **lomu**
+
+**lomu**  
+verb \[1\]. \[0\] swims  
+*present:* **lomoge**  
+*past:* **lomogá**  
+*future:* **lomume**
+
+**lomuchekõ**  
+*see* **lomuchi**
+
+**lomuchi**  
+noun. *life.general* fish  
+*ergative:* **lomuchibi**  
+*abs./acc.:* **lomuchekõ**
+
+**lomuchibi**  
+*see* **lomuchi**
+
+**lomume**  
+*see* **lomu**
+
+**losh**  
+modifier. green  
+*comparative:* **lochalã**  
+*superlative:* **lochahe**
+
+**loza**  
+noun. rain  
+*ergative:* **lozabi**  
+*abs./acc.:* **lozákõ**
+
+**lozabi**  
+*see* **loza**
+
+**lozákõ**  
+*see* **loza**
+
+**loze**  
+noun. tree  
+*ergative:* **lozebi**  
+*abs./acc.:* **lozekõ**
+
+**lozebi**  
+*see* **loze**
+
+**lozekõ**  
+*see* **loze**
+
+**luba**  
+modifier. slow, gradual  
+*comparative:* **lubágálã**  
+*superlative:* **lubagahe**
+
+**lubagahe**  
+*see* **luba**
+
+**lubágálã**  
+*see* **luba**
+
+**lukõ**  
+*see [Part 3a](grammar.md)*
+
+**luna**  
+noun. moon  
+*ergative:* **lunabi**  
+*abs./acc.:* **lunákõ**
+
+**lunabi**  
+*see* **luna**
+
+**lunákõ**  
+*see* **luna**
+
+## m
+
+**maga**  
+noun. hand  
+*ergative:* **magabi**  
+*abs./acc.:* **magákõ**
+
+**magabi**  
+*see* **maga**
+
+**magákõ**  
+*see* **maga**
+
+**manlẽ**  
+noun. hour  
+*ergative:* **manlevi**  
+*abs./acc.:* **manlegõ**
+
+**manlegõ**  
+*see* **manlẽ**
+
+**manlevi**  
+*see* **manlẽ**
+
+**mawekõ**  
+*see* **mawi**
+
+**mawi**  
+noun. mother  
+*ergative:* **mawibi**  
+*abs./acc.:* **mawekõ**
+
+**mawibi**  
+*see* **mawi**
+
+**mela**  
+where
+
+**menega**  
+verb \[2\]. \[0\] estimates, guesses \[1\]  
+*present:* **menegáge**  
+*past:* **menegágá**  
+*future:* **menegame**
+
+**menegágá**  
+*see* **menega**
+
+**menegáge**  
+*see* **menega**
+
+**menegame**  
+*see* **menega**
+
+**mewo**  
+verb \[1\]. \[0\] thinks, reasons  
+*present:* **mewoge**  
+*past:* **mewogá**  
+*future:* **mewome**
+
+**mewogá**  
+*see* **mewo**
+
+**mewoge**  
+*see* **mewo**
+
+**mewome**  
+*see* **mewo**
+
+**milẽ**  
+noun. star  
+*ergative:* **milevi**  
+*abs./acc.:* **milegõ**
+
+**milegõ**  
+*see* **milẽ**
+
+**milevi**  
+*see* **milẽ**
+
+**mizo**  
+noun. fruit  
+*ergative:* **mizobi**  
+*abs./acc.:* **mizokõ**
+
+**mizobi**  
+*see* **mizo**
+
+**mizokõ**  
+*see* **mizo**
+
+**moza**  
+modifier. big  
+*comparative:* **mozágálã**  
+*superlative:* **mozagahe**
+
+**mozagahe**  
+*see* **moza**
+
+**mozágálã**  
+*see* **moza**
+
+**munegá**  
+*see* **muni**
+
+**munege**  
+*see* **muni**
+
+**muni**  
+verb \[2\]. \[0\] drinks \[1\]  
+*present:* **munege**  
+*past:* **munegá**  
+*future:* **munime**
+
+**munime**  
+*see* **muni**
+
+## n
+
+**na**  
+noun. rat, mouse  
+*ergative:* **nabi**  
+*abs./acc.:* **nákõ**
+
+**nabi**  
+*see* **na**
+
+**nákõ**  
+*see* **na**
+
+**nash**  
+modifier. new  
+*comparative:* **nashkálã**  
+*superlative:* **nashkahe**
+
+**nashkahe**  
+*see* **nash**
+
+**nashkálã**  
+*see* **nash**
+
+**nena**  
+modifier. hot  
+*comparative:* nenaaqgaalã  
+*superlative:* nenagaqqe
+
+**neza**  
+noun. name, title  
+*ergative:* **nezabi**  
+*abs./acc.:* **nezákõ**
+
+**nezabi**  
+*see* **neza**
+
+**nezákõ**  
+*see* **neza**
+
+**ninegá**  
+*see* **nini**
+
+**ninege**  
+*see* **nini**
+
+**nini**  
+verb \[1\]. \[0\] sleeps  
+*present:* **ninege**  
+*past:* **ninegá**  
+*future:* **ninime**
+
+**ninime**  
+*see* **nini**
+
+**niza**  
+*see* **ko**
+
+**nizame**  
+*see* **ko**
+
+**noga**  
+verb \[2\]. \[0\] recalls, remembers \[1\]  
+*present:* **nogáge**  
+*past:* **nogágá**  
+*future:* **nogame**
+
+**nogágá**  
+*see* **noga**
+
+**nogáge**  
+*see* **noga**
+
+**nogame**  
+*see* **noga**
+
+**nogobekõ**  
+*see* **nogobi**
+
+**nogobi**  
+noun. *life.regnum* Plantae  
+*ergative:* **nogobibi**  
+*abs./acc.:* **nogobekõ**
+
+**nogobibi**  
+*see* **nogobi**
+
+**nomã**  
+verb \[2\]. \[0\] greets, welcomes \[1\]  
+*present:* **nomahe**  
+*past:* **nomahá**  
+*future:* **nomanme**
+
+**nomahá**  
+*see* **nomã**
+
+**nomahe**  
+*see* **nomã**
+
+**nomanme**  
+*see* **nomã**
+
+## o
+
+**ogogõ**  
+*see* **okõ**
+
+**ogovi**  
+*see* **okõ**
+
+**okõ**  
+noun. voice  
+*ergative:* **ogovi**  
+*abs./acc.:* **ogogõ**
+
+## p
+
+**pada**  
+verb \[1\]. \[0\] walks  
+*present:* **padáge**  
+*past:* **padágá**  
+*future:* **padame**
+
+**padágá**  
+*see* **pada**
+
+**padáge**  
+*see* **pada**
+
+**padame**  
+*see* **pada**
+
+**paga**  
+modifier. foolish, naive  
+*comparative:* **pagágálã**  
+*superlative:* **pagagahe**
+
+**pagagahe**  
+*see* **paga**
+
+**pagágálã**  
+*see* **paga**
+
+**pano**  
+noun. bread  
+*ergative:* **panobi**  
+*abs./acc.:* **panokõ**
+
+**panobi**  
+*see* **pano**
+
+**panokõ**  
+*see* **pano**
+
+**paza**  
+verb \[2\]. \[0\] observes, sees \[1\]  
+*present:* **pazáge**  
+*past:* **pazágá**  
+*future:* **pazame**
+
+**pazágá**  
+*see* **paza**
+
+**pazáge**  
+*see* **paza**
+
+**pazame**  
+*see* **paza**
+
+**pazo**  
+verb \[2\]. \[0\] makes \[1\]  
+*present:* **pazoge**  
+*past:* **pazogá**  
+*future:* **pazome**
+
+**pazogá**  
+*see* **pazo**
+
+**pazoge**  
+*see* **pazo**
+
+**pazome**  
+*see* **pazo**
+
+**pebehá**  
+*see* **pepẽ**
+
+**pebehe**  
+*see* **pepẽ**
+
+**pebenme**  
+*see* **pepẽ**
+
+**pela**  
+noun. avenue, main road  
+*ergative:* **pelabi**  
+*abs./acc.:* **pelákõ**
+
+**pelabi**  
+*see* **pela**
+
+**pelákõ**  
+*see* **pela**
+
+**pelaza**  
+verb \[2\]. \[0\] pretends to \[1\]  
+*present:* **pelazáge**  
+*past:* **pelazágá**  
+*future:* **pelazame**
+
+**pelazágá**  
+*see* **pelaza**
+
+**pelazáge**  
+*see* **pelaza**
+
+**pelazame**  
+*see* **pelaza**
+
+**pepẽ**  
+verb \[2\]. \[0\] injures, hurts \[1\]  
+*present:* **pebehe**  
+*past:* **pebehá**  
+*future:* **pebenme**
+
+**pezens**  
+noun. *childish* penis  
+*ergative:* **pezenspi**  
+*abs./acc.:* **pezenskõ**
+
+**pezenskõ**  
+*see* **pezens**
+
+**pezenspi**  
+*see* **pezens**
+
+**piza**  
+noun. eye  
+*ergative:* **pizabi**  
+*abs./acc.:* **pizákõ**
+
+**pizabi**  
+*see* **piza**
+
+**pizákõ**  
+*see* **piza**
+
+**puga**  
+noun. archive, ledger, book  
+*ergative:* **pugabi**  
+*abs./acc.:* **pugákõ**
+
+**pugabi**  
+*see* **puga**
+
+**pugákõ**  
+*see* **puga**
+
+**pulokõ**  
+*see* **pulu**
+
+**pulu**  
+noun. cloud  
+*ergative:* **pulubi**  
+*abs./acc.:* **pulokõ**
+
+**pulubi**  
+*see* **pulu**
+
+**puno**  
+modifier. bad, poor  
+*comparative:* **punogálã**  
+*superlative:* **punogahe**
+
+**punogahe**  
+*see* **puno**
+
+**punogálã**  
+*see* **puno**
+
+**puze**  
+verb \[1\]. \[0\] flies  
+*present:* **puzege**  
+*past:* **puzegá**  
+*future:* **puzeme**
+
+**puzechekõ**  
+*see* **puzechi**
+
+**puzechi**  
+noun. *life.classis* Aves ; bird  
+*ergative:* **puzechibi**  
+*abs./acc.:* **puzechekõ**
+
+**puzechibi**  
+*see* **puzechi**
+
+**puzegá**  
+*see* **puze**
+
+**puzege**  
+*see* **puze**
+
+**puzeme**  
+*see* **puze**
+
+## s
+
+**sabo**  
+modifier. red, crimson  
+*comparative:* **sabogálã**  
+*superlative:* **sabogahe**
+
+**sabogahe**  
+*see* **sabo**
+
+**sabogálã**  
+*see* **sabo**
+
+**sabogõ**  
+*see* **sapõ**
+
+**sabovi**  
+*see* **sapõ**
+
+**saga**  
+modifier. fast, swift  
+*comparative:* **sagágálã**  
+*superlative:* **sagagahe**
+
+**sagagahe**  
+*see* **saga**
+
+**sagágálã**  
+*see* **saga**
+
+**salo**  
+verb \[3\]. \[0\] grants, gives \[1\] to \[2\]  
+*present:* **saloge**  
+*past:* **salogá**  
+*future:* **salome**
+
+**salogá**  
+*see* **salo**
+
+**saloge**  
+*see* **salo**
+
+**salome**  
+*see* **salo**
+
+**sama**  
+modifier. same  
+*comparative:* **samágálã**  
+*superlative:* **samagahe**
+
+**samagahe**  
+*see* **sama**
+
+**samágálã**  
+*see* **sama**
+
+**sapõ**  
+noun. fire  
+*ergative:* **sabovi**  
+*abs./acc.:* **sabogõ**
+
+**sashe**  
+noun. dream  
+*ergative:* **sashebi**  
+*abs./acc.:* **sashekõ**  
+verb \[2\]. \[0\] dreams about \[1\]  
+*present:* **sashege**  
+*past:* **sashegá**  
+*future:* **sasheme**
+
+**sashebi**  
+*see* **sashe**
+
+**sashegá**  
+*see* **sashe**
+
+**sashege**  
+*see* **sashe**
+
+**sashekõ**  
+*see* **sashe**
+
+**sasheme**  
+*see* **sashe**
+
+**sela**  
+verb \[2\]. \[0\] writes, records \[1\]  
+*present:* **seláge**  
+*past:* **selágá**  
+*future:* **selame**
+
+**selágá**  
+*see* **sela**
+
+**seláge**  
+*see* **sela**
+
+**selame**  
+*see* **sela**
+
+**selegálã**  
+*see* **seli**
+
+**seli**  
+modifier. blue  
+*comparative:* **selegálã**  
+*superlative:* **seligahe**
+
+**seligahe**  
+*see* **seli**
+
+**selo**  
+noun. sky  
+*ergative:* **selobi**  
+*abs./acc.:* **selokõ**
+
+**selobi**  
+*see* **selo**
+
+**selokõ**  
+*see* **selo**
+
+**selomekõ**  
+*see* **selomi**
+
+**selomi**  
+noun. sea, ocean  
+*ergative:* **selomibi**  
+*abs./acc.:* **selomekõ**
+
+**selomibi**  
+*see* **selomi**
+
+**senwekõ**  
+*see* **senwi**
+
+**senwi**  
+noun. prime number, prestigious house  
+*ergative:* **senwibi**  
+*abs./acc.:* **senwekõ**
+
+**senwibi**  
+*see* **senwi**
+
+**she**  
+verb \[2\]. \[0\] eats \[1\]  
+*present:* **shege**  
+*past:* **shegá**  
+*future:* **sheme**
+
+**shegá**  
+*see* **she**
+
+**shege**  
+*see* **she**
+
+**sheme**  
+*see* **she**
+
+**shga**  
+noun. anxiety  
+*ergative:* **shgabi**  
+*abs./acc.:* **shgákõ**
+
+**shgabi**  
+*see* **shga**
+
+**shgákõ**  
+*see* **shga**
+
+**shñe**  
+noun. mountain  
+*ergative:* **shñebi**  
+*abs./acc.:* **shñekõ**
+
+**shñebi**  
+*see* **shñe**
+
+**shñekõ**  
+*see* **shñe**
+
+**shpa**  
+noun. father  
+*ergative:* **shpabi**  
+*abs./acc.:* **shpákõ**
+
+**shpabi**  
+*see* **shpa**
+
+**shpákõ**  
+*see* **shpa**
+
+**shwa**  
+noun. gold, treasury  
+*ergative:* **shwabi**  
+*abs./acc.:* **shwákõ**
+
+**shwabi**  
+*see* **shwa**
+
+**shwákõ**  
+*see* **shwa**
+
+**ska**  
+verb \[1\]. \[0\] runs, sprints  
+*present:* **skáge**  
+*past:* **skágá**  
+*future:* **skame**
+
+**skágá**  
+*see* **ska**
+
+**skáge**  
+*see* **ska**
+
+**skame**  
+*see* **ska**
+
+**slekõ**  
+*see* **sli**
+
+**sli**  
+noun. heart, core  
+*ergative:* **slibi**  
+*abs./acc.:* **slekõ**
+
+**slibi**  
+*see* **sli**
+
+**soma**  
+noun. sun  
+*ergative:* **somabi**  
+*abs./acc.:* **somákõ**
+
+**somabi**  
+*see* **soma**
+
+**somákõ**  
+*see* **soma**
+
+**sona**  
+verb \[2\]. \[0\] knows \[1\]  
+*present:* **sonáge**  
+*past:* **sonágá**  
+*future:* **soname**
+
+**sonágá**  
+*see* **sona**
+
+**sonáge**  
+*see* **sona**
+
+**soname**  
+*see* **sona**
+
+**sowokõ**  
+*see* **sowu**
+
+**sowu**  
+noun. song, melody  
+*ergative:* **sowubi**  
+*abs./acc.:* **sowokõ**
+
+**sowubi**  
+*see* **sowu**
+
+## t
+
+**tachahe**  
+*see* **táge**
+
+**tachalã**  
+*see* **táge**
+
+**táge**  
+modifier. prestigious, refined  
+*comparative:* **tachalã**  
+*superlative:* **tachahe**
+
+**tala**  
+verb \[2\]. \[0\] says \[1\]  
+present: **talaaqge**  
+past: **talaaqgaa**  
+future: **talame**
+
+**tamo**  
+when
+
+**tano**  
+noun. land, soil, earth  
+*ergative:* **tanobi**  
+*abs./acc.:* **tanokõ**
+
+**tanobi**  
+*see* **tano**
+
+**tanokõ**  
+*see* **tano**
+
+**tarawichã**  
+*see* **tarawish**
+
+**tarawiche**  
+*see* **tarawish**
+
+**tarawish**  
+verb \[1\]. \[0\] broadcasts, rings out  
+*present:* **tarawiche**  
+*past:* **tarawichã**  
+*future:* **tarawishme**
+
+**tarawishme**  
+*see* **tarawish**
+
+**tebedudogolõ**  
+noun. land animal  
+*ergative:* **tebedudogoluvi**  
+*abs./acc.:* **tebedudogolugõ**
+
+**tebedudogolugõ**  
+*see* **tebedudogolõ**
+
+**tebedudogoluvi**  
+*see* **tebedudogolõ**
+
+**tezebezotstokõ**  
+*see* **tezebezotstu**
+
+**tezebezotstu**  
+noun. sea animal  
+*ergative:* **tezebezotstubi**  
+*abs./acc.:* **tezebezotstokõ**
+
+**tezebezotstubi**  
+*see* **tezebezotstu**
+
+**tozenegá**  
+*see* **tozeni**
+
+**tozenege**  
+*see* **tozeni**
+
+**tozeni**  
+verb \[2\]. \[0\] forgets \[1\]  
+*present:* **tozenege**  
+*past:* **tozenegá**  
+*future:* **tozenime**
+
+**tozenime**  
+*see* **tozeni**
+
+**tugo**  
+verb \[2\]. \[0\] holds, takes \[1\]  
+*present:* **tugoge**  
+*past:* **tugogá**  
+*future:* **tugome**
+
+**tugogá**  
+*see* **tugo**
+
+**tugoge**  
+*see* **tugo**
+
+**tugome**  
+*see* **tugo**
+
+**tunwa**  
+*see [Part 3a](grammar.md)*
+
+## u
+
+**unwe**  
+who
+
+**uvesha**  
+noun. *life.species* Felis catus ; cat  
+*ergative:* **uveshabi**  
+*abs./acc.:* **uveshákõ**
+
+**uveshabi**  
+*see* **uvesha**
+
+**uveshákõ**  
+*see* **uvesha**
+
+**uyua**  
+noun. *life.species* Bos taurus ; cattle  
+*ergative:* **uyuabi**  
+*abs./acc.:* **uyuákõ**
+
+**uyuabi**  
+*see* **uyua**
+
+**uyuákõ**  
+*see* **uyua**
+
+## v
+
+**valekõ**  
+*see* **vali**
+
+**vali**  
+noun. human, person  
+*ergative:* **valibi**  
+*abs./acc.:* **valekõ**
+
+**valibi**  
+*see* **vali**
+
+**vash**  
+modifier. female  
+*comparative:* **vashkálã**  
+*superlative:* **vashkahe**
+
+**vashkahe**  
+*see* **vash**
+
+**vashkálã**  
+*see* **vash**
+
+**veba**  
+noun. wind  
+*ergative:* **vebabi**  
+*abs./acc.:* **vebákõ**
+
+**vebabi**  
+*see* **veba**
+
+**vebákõ**  
+*see* **veba**
+
+**vegona**  
+verb \[2\]. \[0\] lacks \[1\]  
+*present:* **vegonáge**  
+*past:* **vegonágá**  
+*future:* **vegoname**
+
+**vegonágá**  
+*see* **vegona**
+
+**vegonáge**  
+*see* **vegona**
+
+**vegoname**  
+*see* **vegona**
+
+**velebekõ**  
+*see* **velebi**
+
+**velebi**  
+noun. *life.general* mushroom  
+*ergative:* **velebibi**  
+*abs./acc.:* **velebekõ**
+
+**velebibi**  
+*see* **velebi**
+
+**vena**  
+noun. bank-note, currency, finance  
+*ergative:* **venabi**  
+*abs./acc.:* **venákõ**
+
+**venabi**  
+*see* **vena**
+
+**venákõ**  
+*see* **vena**
+
+**venege**  
+verb \[2\]. \[0\] steals \[1\]  
+*present:* **venegege**  
+*past:* **venegegá**  
+*future:* **venegeme**
+
+**venegegá**  
+*see* **venege**
+
+**venegege**  
+*see* **venege**
+
+**venegeme**  
+*see* **venege**
+
+**vilegá**  
+*see* **vili**
+
+**vilege**  
+*see* **vili**
+
+**vili**  
+verb \[1\]. \[0\] weeps, cries  
+*present:* **vilege**  
+*past:* **vilegá**  
+*future:* **vilime**
+
+**vilime**  
+*see* **vili**
+
+## y
+
+**yama**  
+verb \[1\]. \[0\] leaves  
+*present:* **yamáge**  
+*past:* **yamágá**  
+*future:* **yamame**
+
+**yamágá**  
+*see* **yama**
+
+**yamáge**  
+*see* **yama**
+
+**yamame**  
+*see* **yama**
+
+**yañu**  
+noun. evening, dusk (around 18-00)  
+*ergative:* **yañubi**  
+*abs./acc.:* **yañukõ**
+
+**yañubi**  
+*see* **yañu**
+
+**yañukõ**  
+*see* **yañu**
+
+**yawogálã**  
+*see* **yawu**
+
+**yawu**  
+modifier. black  
+*comparative:* **yawogálã**  
+*superlative:* **yawugahe**
+
+**yawugahe**  
+*see* **yawu**
+
+**yaya**  
+verb \[1\]. \[0\] laughs  
+*present:* **yayáge**  
+*past:* **yayágá**  
+*future:* **yayame**
+
+**yayágá**  
+*see* **yaya**
+
+**yayáge**  
+*see* **yaya**
+
+**yayame**  
+*see* **yaya**
+
+**yeno**  
+modifier. good  
+*comparative:* **yenogálã**  
+*superlative:* **yenogahe**
+
+**yenogahe**  
+*see* **yeno**
+
+**yenogálã**  
+*see* **yeno**
+
+**yeyã**  
+noun. boulder, cliff  
+*ergative:* **yeyavi**  
+*abs./acc.:* **yeyagõ**
+
+**yeyagõ**  
+*see* **yeyã**
+
+**yeyavi**  
+*see* **yeyã**
+
+**yoba**  
+verb \[2\]. \[0\] calculates, counts \[1\]  
+*present:* **yobáge**  
+*past:* **yobágá**  
+*future:* **yobame**
+
+**yobágá**  
+*see* **yoba**
+
+**yobáge**  
+*see* **yoba**
+
+**yobame**  
+*see* **yoba**
+
+**yoheza**  
+verb \[2\]. \[0\] registers \[1\] as a house surname  
+*present:* **yohezáge**  
+*past:* **yohezágá**  
+*future:* **yohezame**
+
+**yohezágá**  
+*see* **yoheza**
+
+**yohezáge**  
+*see* **yoheza**
+
+**yohezame**  
+*see* **yoheza**
+
+**yolegá**  
+*see* **yoli**
+
+**yolege**  
+*see* **yoli**
+
+**yoli**  
+verb \[2\]. \[0\] bids farewell to \[1\]  
+*present:* **yolege**  
+*past:* **yolegá**  
+*future:* **yolime**
+
+**yolime**  
+*see* **yoli**
+
+**yubagõ**  
+*see* **yupã**
+
+**yubavi**  
+*see* **yupã**
+
+**yupã**  
+noun. second, instant  
+*ergative:* **yubavi**  
+*abs./acc.:* **yubagõ**

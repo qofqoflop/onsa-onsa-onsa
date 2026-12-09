@@ -38,3 +38,12 @@
   - [Math 2c](part-2c/math-and-numbers.md#math-2c)
   - [Numbers 2c](part-2c/math-and-numbers.md#numbers-2c)
 - [Extra 2c](part-2c/extra.md) (cultural divergence)
+
+## Part 3a *(from Part 2a)*
+
+- [Sound Changes, Orthography, and Grammar](part-3a/grammar.md)
+- [Vocab 3a](part-3a/vocab.md)
+- [Math and Numbers 3a](part-3a/math-and-numbers.md)
+  - [Math 3a](part-3a/math-and-numbers.md#math-3a)
+  - [Numbers 3a](part-3a/math-and-numbers.md#numbers-3a)
+- [Extra 3a](part-3a/extra.md) (cultural divergence)
