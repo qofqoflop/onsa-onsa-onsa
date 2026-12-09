@@ -19,6 +19,7 @@
 - [Math and Numbers 2a](part-2a/math-and-numbers.md)
   - [Math 2a](part-2a/math-and-numbers.md#math-2a)
   - [Numbers 2a](part-2a/math-and-numbers.md#numbers-2a)
+- [Extra 2a](part-2a/extra.md) (cultural divergence)
 
 ## Part 2b
 
@@ -27,6 +28,7 @@
 - [Math and Numbers 2b](part-2b/math-and-numbers.md)
   - [Math 2b](part-2b/math-and-numbers.md#math-2b)
   - [Numbers 2b](part-2b/math-and-numbers.md#numbers-2b)
+- [Extra 2b](part-2b/extra.md) (cultural divergence)
 
 ## Part 2c
 
@@ -35,3 +37,4 @@
 - [Math and Numbers 2c](part-2c/math-and-numbers.md)
   - [Math 2c](part-2c/math-and-numbers.md#math-2c)
   - [Numbers 2c](part-2c/math-and-numbers.md#numbers-2c)
+- [Extra 2c](part-2c/extra.md) (cultural divergence)
