@@ -65,3 +65,12 @@
   - [Math 3c](part-3c/math-and-numbers.md#math-3c)
   - [Numbers 3c](part-3c/math-and-numbers.md#numbers-3c)
 - [Extra 3c](part-3c/extra.md) (cultural divergence)
+
+## Part 3d *(Creole, from Part 2a + Part 2c)*
+
+- [Phonological Leveling, Orthography, and Grammar](part-3d/grammar.md)
+- [Vocab 3d](part-3d/vocab.md)
+- [Math and Numbers 3d](part-3d/math-and-numbers.md)
+  - [Math 3d](part-3d/math-and-numbers.md#math-3d-creole)
+  - [Numbers 3d](part-3d/math-and-numbers.md#numbers-3d-creole)
+- [Extra 3d](part-3d/extra.md) (harbor culture & doublets)

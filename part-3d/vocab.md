@@ -1,0 +1,659 @@
+# Vocab 3d *(Creole)*
+
+## a
+
+**abish**  
+modifier. blind ; verb. be blind  
+(from 2a *abss*)
+
+**abo**  
+noun. cheese  
+(from 2a *abo*)
+
+**aboni**  
+modifier. sad, gloomy  
+(from 2a *aboni*)
+
+**abule**  
+verb. mix, blend  
+(from 2a *abule*)
+
+**ada**  
+or  
+(from 2c *anda*)
+
+**aje**  
+noun. dawn, sunrise  
+(from 2c *azhe*)
+
+**akinji**  
+noun. plant, greenery  
+(from 2c *akinzhi*)
+
+**alan**  
+modifier. more *(comparative)*  
+(from 2a/2c *-alan*)
+
+**ambish**  
+verb. overlook, miss, ignore  
+(from 2c *ambüsh*)
+
+**anibelu**  
+verb. lie, deceive  
+(from 2a *anibelu*)
+
+**apen**  
+modifier. calm, quiet, peaceful  
+(from 2c *apön*)
+
+## c
+
+**choda**  
+verb. jump, leap  
+(from 2a *coda*)
+
+## e
+
+**ela**  
+noun. era, historical period  
+(from 2a *ela*)
+
+**enjai**  
+noun. dog  
+(from 2c *enja'i'*)
+
+**enle**  
+verb. become, turn into  
+(from 2a/2c *enle*)
+
+**enya**  
+verb. bark  
+(from 2a *enna*)
+
+**eweng**  
+noun. daytime, midday  
+(from 2c *eweng*)
+
+**ezin**  
+of *(possessive preposition)*  
+(from 2a *-esĩ* / 2c *-'ezing*)
+
+## h
+
+**haza**  
+noun. dusk, sunset  
+(from 2c *'aza*)
+
+**ho**  
+verb. be *(copula)*  
+(from 2c *'o*)
+
+## i
+
+**ila**  
+noun. day, calendar date  
+(from 2a/2c *ila*)
+
+**ilan**  
+noun. building stone, rock  
+(from 2a *ilã* / 2c *ilang*)
+
+**ilyun**  
+noun. smell, scent  
+(from 2a *illũ*)
+
+**inu**  
+noun. horse  
+(from 2a/2c *inu*)
+
+## j
+
+**jagu**  
+modifier. black, dark  
+(from 2c *janggu*)
+
+**jaja**  
+verb. laugh  
+(from 2a *jaja*)
+
+**jama**  
+verb. travel, sail, go away  
+(from 2a/2c *jama*)
+
+**janju**  
+noun. night  
+(from 2c *janju*)
+
+**jejang**  
+noun. cliff, boulder  
+(from 2c *jezhang*)
+
+**jeno**  
+modifier. good, kind  
+(from 2a/2c *jeno*)
+
+**joli**  
+verb. say bye to  
+(from 2a *joli*)
+
+**jongeza**  
+verb. honor, grant a title/surname to  
+(from 2c *jongeza*)
+
+**jopa**  
+verb. count, calculate, tally  
+(from 2c *jopa*)
+
+**jupan**  
+noun. second, instant  
+(from 2a *jupã*)
+
+## k
+
+**ka**  
+*anterior / past TMA marker*; see [Part 3d](grammar.md)  
+(from 2a *-qan/-qgaa* / 2c *-'ang*)
+
+**kajo**  
+modifier. male  
+(from 2a *kajo*)
+
+**kalo**  
+modifier. old  
+(from 2a/2c *kalo*)
+
+**kalu**  
+what  
+(from 2a *qalu* / 2c *'alu*)
+
+**kama**  
+verb. come, arrive  
+(from 2a/2c *kama*)
+
+**kamo**  
+noun. port-city, capital  
+(from 2a *kamo*)
+
+**kangi**  
+modifier. most *(superlative)*  
+(from 2a *-kanqi* / 2c *-kang*)
+
+**kasode**  
+noun. townhouse, guildhall, office  
+(from 2a *kasode*)
+
+**kazopil**  
+verb. miss, be homesick for  
+(from 2c *kazöpil*)
+
+**kazot**  
+noun. home, family house  
+(from 2c *kazot*)
+
+**ke**  
+*relative clause introducer*; see [Part 3d](grammar.md)  
+(from 2a/2c)
+
+**keni**  
+noun. prime number  
+modifier. noble, respected *(also polite title)*  
+(from 2c *kenü*)
+
+**kikota**  
+verb. hop, skip  
+(from 2c *kikota*)
+
+**kiwa**  
+noun. jewelry, treasure  
+(from 2c *kiwa*)
+
+**koba**  
+noun. head  
+(from 2a *koba*)
+
+**koke**  
+they, that other one *(obviative 3rd person)*  
+(from 2a *koqge* / 2c *ko'e*)
+
+**koli**  
+noun. snow  
+(from 2a *koli* / 2c *köli*)
+
+**kolo**  
+modifier. white  
+(from 2a/2c *kolo*)
+
+**kolu**  
+modifier. cold, cool  
+(from 2a/2c *kolu*)
+
+**kolung**  
+noun. ice  
+(from 2c *kolung*)
+
+**kuda**  
+verb. find  
+(from 2a *kuda*)
+
+**kujano**  
+verb. ignore, be deaf to  
+(from 2a *kujano* / 2c *kuzhano*)
+
+**kuli**  
+verb. hear, listen to  
+(from 2a *kuli* / 2c *küli*)
+
+**kushga**  
+noun. fear, dread  
+(from 2a *kssga*)
+
+## l
+
+**labi**  
+verb. love  
+(from 2a *labi*)
+
+**lambus**  
+verb. stay awake, keep night-watch  
+(from 2c *lambus*)
+
+**lami**  
+noun. friend, mate  
+(from 2a/2c *lami*)
+
+**lanunshka**  
+noun. child, kid  
+(from 2a *lanunsska*)
+
+**lega**  
+verb. read  
+(from 2a *lega*)
+
+**lejo**  
+modifier. happy, glad  
+(from 2a *lejo* / 2c *lezho*)
+
+**lemi**  
+noun. water, fresh water  
+(from 2c *lömi*)
+
+**lemiulun**  
+noun. drink, beverage (any drink except water)  
+(from 2c *lömi'ulung*)
+
+**lewa**  
+noun. word, speech  
+(from 2a/2c *lewa*)
+
+**lize**  
+modifier. different, other  
+(from 2c *lize*)
+
+**lo**  
+*progressive / habitual TMA marker*; see [Part 3d](grammar.md)  
+(from 2a *loqqaa*)
+
+**lokazo**  
+noun. river, estuary  
+(from 2c *lokazo*)
+
+**loke**  
+noun. tree, timber  
+(from 2a/2c *loke*)
+
+**loki**  
+modifier. green  
+(from 2c *löki*)
+
+**lomu**  
+verb. swim  
+(from 2a/2c *lomu*)
+
+**lomui**  
+noun. fish  
+(from 2c *lomü'i'*)
+
+**longa**  
+verb. have, own, keep  
+(from 2c *longa*)
+
+**loza**  
+noun. rain, squall  
+(from 2c *loza*)
+
+**luba**  
+modifier. slow  
+(from 2a *luba*)
+
+**lukon**  
+the *(definite article)*  
+(from 2a *lukõ* / 2c *lukong*)
+
+**luna**  
+noun. moon, month  
+(from 2a/2c *luna*)
+
+## m
+
+**maga**  
+noun. hand  
+(from 2a *maga*)
+
+**manlen**  
+noun. hour, watch  
+(from 2a *manlẽ*)
+
+**mawi**  
+noun. mother  
+(from 2a/2c *mawi*)
+
+**me**  
+*irrealis / future TMA marker*; see [Part 3d](grammar.md)  
+(from 2a/2c *-me*)
+
+**mela**  
+where  
+(from 2a/2c *mela*)
+
+**menggo**  
+verb. think, reckon  
+(from 2c *menggo*)
+
+**milen**  
+noun. star  
+(from 2a *milẽ* / 2c *mileng*)
+
+**min**  
+*relative pronoun / placeholder*  
+(from 2a *mĩ* / 2c *ming*)
+
+**miso**  
+noun. fruit  
+(from 2a *miso*)
+
+**moza**  
+modifier. big, large, great  
+(from 2c *moza*)
+
+**muni**  
+verb. drink  
+(from 2a *muni* / 2c *müni*)
+
+## n
+
+**na**  
+noun. rat, mouse  
+(from 2a *na*)
+
+**naji**  
+modifier. new, fresh, young  
+(from 2c *nazhi*)
+
+**nena**  
+modifier. hot, warm  
+(from 2a/2c *nena*)
+
+**neza**  
+noun. name  
+(from 2c *neza*)
+
+**nini**  
+verb. sleep, rest  
+(from 2a/2c *nini*)
+
+**niza**  
+verb. live in, dwell at  
+(from 2c *niza*)
+
+**noman**  
+verb. greet, welcome  
+(from 2a *nomã* / 2c *nomang*)
+
+## o
+
+**oko**  
+they, it *(proximate 3rd person)*  
+(from 2a *oqgo* / 2c *o'o*)
+
+**ole**  
+I, me *(1st person)*  
+(from 2a/2c *ole*)
+
+**ona**  
+verb. lack, need, not have  
+(from 2c *ö'ona*)
+
+**ong**  
+noun. sound, voice, noise  
+(from 2c *o'ong*)
+
+**onwi**  
+and  
+(from 2a *onwi*)
+
+**onza**  
+*punctuation* question mark ; *clause-final question particle*  
+(from 2c *onza*)
+
+**onza-onza**  
+noun. *language* Part 3d creole (“??”)  
+(from 2a *onsa onsa onsa* + 2c *onza onza onza*)
+
+**oza**  
+you *(2nd person)*  
+(from 2c *oza*)
+
+## p
+
+**pada**  
+verb. walk  
+(from 2a *pada*)
+
+**paka**  
+modifier. foolish, silly  
+(from 2a *paga*)
+
+**pano**  
+noun. bread, hardtack  
+(from 2a *pano*)
+
+**paza**  
+verb. see, watch ; verb. surpass *(comparative)*  
+(from 2c *paza*)
+
+**pazo**  
+verb. make, build ; *causative serial verb*  
+(from 2c *pazo*)
+
+**pela**  
+noun. road, street  
+(from 2a *pela*)
+
+**pelaza**  
+verb. pretend, act  
+(from 2c *pelaza*)
+
+**pisa**  
+noun. eye  
+(from 2a *pisa*)
+
+**po**  
+*desiderative preverbal marker (“want to”)*  
+(from 2a/2c *-po*)
+
+**puga**  
+noun. ledger, book, chronicle  
+(from 2a *puga*)
+
+**puke**  
+verb. fly  
+(from 2c *puke*)
+
+**pukei**  
+noun. bird, seabird  
+(from 2c *puke'i'*)
+
+**pulu**  
+noun. cloud, fog  
+(from 2a/2c *pulu*)
+
+**puno**  
+modifier. bad, poor  
+(from 2a/2c *puno*)
+
+## s
+
+**saka**  
+modifier. fast, quick  
+(from 2c *saka*)
+
+**salo**  
+verb. give  
+(from 2a/2c *salo*)
+
+**sama**  
+modifier. same  
+(from 2a/2c *sama*)
+
+**sapo**  
+modifier. red  
+(from 2c *sapo*)
+
+**sapong**  
+noun. fire, hearth  
+(from 2a *sapõ* / 2c *sapong*)
+
+**sazuk**  
+noun. dream ; verb. dream  
+(from 2c *sazuk*)
+
+**sela**  
+verb. write officially, register  
+(from 2a *sela*)
+
+**selem**  
+noun. sea, ocean, harbor  
+(from 2c *selöm*)
+
+**seli**  
+modifier. blue  
+(from 2a/2c *seli*)
+
+**selo**  
+noun. sky  
+(from 2a/2c *selo*)
+
+**shike**  
+verb. eat  
+(from 2c *shike*)
+
+**shinje**  
+noun. mountain  
+(from 2c *shinje*)
+
+**shipa**  
+noun. father  
+(from 2c *shipa*)
+
+**shwa**  
+noun. gold bullion  
+(from 2a *sswa*)
+
+**sli**  
+noun. heart, core  
+(from 2a *sli*)
+
+**soma**  
+noun. sun  
+(from 2a/2c *soma*)
+
+**sona**  
+verb. know, understand  
+(from 2a/2c *sona*)
+
+**songgu**  
+noun. song, shanty, music  
+(from 2c *songgu*)
+
+**suka**  
+verb. run, hurry  
+(from 2c *suka*)
+
+## t
+
+**tadawish**  
+verb. ring, announce, call out  
+(from 2a *tattawiss*)
+
+**tala**  
+verb. say, speak, tell  
+(from 2a/2c *tala*)
+
+**tamo**  
+when, if  
+(from 2a/2c *tamo*)
+
+**tano**  
+noun. land, shore, earth  
+(from 2a/2c *tano*)
+
+**tapa**  
+noun. people, folk  
+*postnominal pluralizer*; see [Part 3d](grammar.md)  
+(from 2c *tapawal*)
+
+**tini**  
+modifier. small, humble  
+(from 2c *tüni*)
+
+**token**  
+verb. forget, lose  
+(from 2c *token*)
+
+**tugo**  
+verb. take, hold  
+(from 2a *tugo*)
+
+**tuni**  
+modifier. young, junior  
+(from 2a *tuni*)
+
+**tunwa**  
+a, an *(indefinite article)*  
+(from 2a/2c *tunwa*)
+
+## u
+
+**ulun**  
+not *(preverbal negation)*  
+(from 2a *ulũ* / 2c *ulung*)
+
+**une**  
+who  
+(from 2a *unwe* / 2c *unö*)
+
+**upesha**  
+noun. cat  
+(from 2a *uppessa*)
+
+## w
+
+**wali**  
+noun. person, human  
+(from 2a/2c *wali*)
+
+**wash**  
+modifier. female  
+(from 2a *wass*)
+
+**wena**  
+noun. currency, money, pay  
+(from 2a *wena*)
+
+**wepa**  
+noun. wind, sea-breeze  
+(from 2a *weba* / 2c *öpa*)
+
+**wili**  
+verb. cry, weep  
+(from 2a *wili*)

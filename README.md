@@ -1,6 +1,6 @@
 # onsa onsa onsa
 
-Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages (Part 2a–2c and Part 3a–3c). All varieties use Latin-script orthographies.
+Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages (Part 2a–2c and Part 3a–3d). All varieties use Latin-script orthographies.
 
 See [index.md](index.md) for the full table of contents.
 
@@ -13,7 +13,4 @@ See [index.md](index.md) for the full table of contents.
 - `part-3a/` — Part 3a, evolved from Part 2a ([sound changes & grammar](part-3a/grammar.md), [vocab](part-3a/vocab.md), [math & numbers](part-3a/math-and-numbers.md), [extra](part-3a/extra.md))
 - `part-3b/` — Part 3b, evolved from Part 2b ([sound changes & grammar](part-3b/grammar.md), [vocab](part-3b/vocab.md), [math & numbers](part-3b/math-and-numbers.md), [extra](part-3b/extra.md))
 - `part-3c/` — Part 3c, evolved from Part 2c ([sound changes & grammar](part-3c/grammar.md), [vocab](part-3c/vocab.md), [math & numbers](part-3c/math-and-numbers.md), [extra](part-3c/extra.md))
-
-## Planned
-
-- Contact / creole variety formed where two branches meet (TBD).
+- `part-3d/` — Part 3d, creole from Part 2a + Part 2c ([leveling & grammar](part-3d/grammar.md), [vocab](part-3d/vocab.md), [math & numbers](part-3d/math-and-numbers.md), [extra](part-3d/extra.md))
