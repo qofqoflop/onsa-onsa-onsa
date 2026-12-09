@@ -21,3 +21,8 @@
 
 - [Sound Changes, Orthography, and Grammar](part-2b/grammar.md)
 - [Vocab 2b](part-2b/vocab.md)
+
+## Part 2c
+
+- [Sound Changes, Orthography, and Grammar](part-2c/grammar.md)
+- [Vocab 2c](part-2c/vocab.md)
