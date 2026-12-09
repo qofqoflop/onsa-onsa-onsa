@@ -56,3 +56,12 @@
   - [Math 3b](part-3b/math-and-numbers.md#math-3b)
   - [Numbers 3b](part-3b/math-and-numbers.md#numbers-3b)
 - [Extra 3b](part-3b/extra.md) (cultural divergence)
+
+## Part 3c *(from Part 2c)*
+
+- [Sound Changes, Orthography, and Grammar](part-3c/grammar.md)
+- [Vocab 3c](part-3c/vocab.md)
+- [Math and Numbers 3c](part-3c/math-and-numbers.md)
+  - [Math 3c](part-3c/math-and-numbers.md#math-3c)
+  - [Numbers 3c](part-3c/math-and-numbers.md#numbers-3c)
+- [Extra 3c](part-3c/extra.md) (cultural divergence)
