@@ -199,6 +199,9 @@ ewilu
 interjection. oh  
 interjection. \[filler word\]
 
+**ijulosa**  
+\-\> **ilijunqelosaqon**
+
 **ijunqaquqon**  
 \-\> ilijunqeqaqiqusoqon
 
@@ -221,6 +224,9 @@ noun. rock
 **ilijun**  
 noun. smell  
 noun \[1\]. smell of \[0\]
+
+**ilijunqelosaqon**  
+noun. petrichor ; the smell of rain
 
 **ilijunqeqaqiqusoqon**  
 noun. smell of concrete mixer
@@ -425,6 +431,9 @@ noun. one that does *w*; believe \-\> believer
 
 ## j
 
+**jaja**  
+verb \[1\]. \[0\] laughs
+
 **jama**  
 verb \[1\]. \[0\] goes away  
 *part 2a:* **jama**  
@@ -434,6 +443,12 @@ verb \[1\]. \[0\] goes away
 noun. night (around 00-06)  
 *part 2a:* **jannu**  
 *part 2b:* **janju**
+
+**janku**  
+modifier. black
+
+**japa**  
+*punctuation* exclamation mark
 
 **jawe**  
 noun. 0.5 meters
@@ -472,6 +487,9 @@ verb \[2\]. \[0\] adopts \[1\] as a surname
 *part 2a:* **joqqesa**  
 *part 2b:* **jôqêha**
 
+**jonqesapujon**  
+verb \[1\]. \[0\] brags about having a natural-number surname
+
 **jonqeteqa**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -480,6 +498,15 @@ verb \[2\]. \[0\] adopts \[1\] as a surname
 
 **jonqunqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
+
+**jopa**  
+verb \[2\]. \[0\] counts, calculates \[1\]
+
+**jopanini**  
+verb \[1\]. \[0\] falls asleep while counting
+
+**jopujon**  
+\-\> **jonqesapujon**
 
 **jununo**  
 verb \[2\]. *underogatory* \-\> weneqe
@@ -495,6 +522,9 @@ modifier. male (sex)
 **kalinkun**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**kalo**  
+modifier. old
+
 **kama**  
 verb \[1\]. \[0\] comes  
 *part 2a:* **kama**  
@@ -503,8 +533,17 @@ verb \[1\]. \[0\] comes
 **kamelon**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**kamo**  
+noun. city, town
+
+**kanpa**  
+verb \[2\]. \[0\] builds \[1\]
+
 **\-kanqi**  
 modifier. *makes the superlative*
+
+**kaqaku**  
+noun. *life.genus* Corvus ; crow
 
 **kaqisa**  
 *see* **Numbers**
@@ -519,8 +558,14 @@ noun. home
 *part 2a:* **kasode**  
 *part 2b:* **kahotse**
 
+**kasotokeni**  
+verb \[1\]. \[0\] walks into a room and immediately forgets why they went there
+
 **kasulen**  
 *see [Numbers](math-and-numbers.md#numbers)*
+
+**katoni**  
+\-\> **kasotokeni**
 
 **kawilu**  
 *see* **Numbers**
@@ -644,6 +689,9 @@ noun. home
 
 **kekiquqiqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
+
+**kela**  
+verb \[2\]. \[0\] writes \[1\]
 
 **kemunqin**  
 noun. *life.regnum* Animalia
@@ -952,16 +1000,34 @@ noun. gold
 **kiwapujo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**kokepa**  
+noun. *life.ordo* Anura ; frog
+
+**koli**  
+noun. snow
+
+**kolo**  
+modifier. white
+
 **kolu**  
 modifier. cold  
 *part 2a:* **kolu**  
 *part 2b:* **koru**
 
+**kolun**  
+noun. ice
+
 **konwajo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**kopa**  
+noun. head
+
 **koqe**  
 *see [Grammar](grammar.md#grammar)*
+
+**kose**  
+*punctuation* colon
 
 **kujano**  
 verb \[2\]. \[0\] doesn’t hear \[1\]  
@@ -983,6 +1049,9 @@ noun \[1\]. fear of \[0\]
 modifier. scared  
 modifier \[1\]. scared of \[0\]
 
+**kuta**  
+verb \[2\]. \[0\] finds \[1\]
+
 ## l
 
 **lajokiqu**  
@@ -996,6 +1065,12 @@ modifier \[1\]. scared of \[0\]
 
 **lala**  
 *punctuation* period
+
+**lalala**  
+*punctuation* ellipsis
+
+**lami**  
+noun. friend
 
 **lamunqajo**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1030,11 +1105,20 @@ verb \[2\]. \[0\] loves \[1\]
 **laqojokiquqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**lejo**  
+modifier. happy
+
+**leka**  
+verb \[2\]. \[0\] reads \[1\]
+
 **lesanin**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **lesanqonku**  
 *see* **Numbers**
+
+**lewa**  
+noun. word
 
 **lise**  
 modifier. different  
@@ -1054,15 +1138,34 @@ noun. tree
 *part 2a:* **lose**  
 *part 2b:* **loke**
 
+**loki**  
+modifier. green
+
 **lomi**  
 noun. water  
 *part 2a:* **lomi**  
 *part 2b:* **lomi**
 
+**lomiqulun**  
+noun. *NOT* \-\> lomi (any drink except for water)
+
+**lomu**  
+verb \[1\]. \[0\] swims
+
+**lomuqiqi**  
+noun. *life.general* fish
+
+**lono**  
+verb \[1\]. \[0\] waits  
+verb \[2\]. \[0\] waits for \[1\]
+
 **lonqa**  
 *verb \[2\].* \[0\] has/owns \[1\]  
 *part 2a:* **loqqaa**  
 *part 2b:* **lôqa**
+
+**losa**  
+noun. rain
 
 **losoka**  
 \-\> **lokasolokaso**
@@ -1080,7 +1183,13 @@ noun. moon
 **lunalakeki**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**lupa**  
+modifier. slow
+
 ## m
+
+**maka**  
+noun. hand
 
 **manlen**  
 noun. hour
@@ -1098,8 +1207,21 @@ where
 *part 2a:* **mela**  
 *part 2b:* **mera**
 
+**melo**  
+noun. shadow
+
+**melu**  
+modifier. dark
+
 **meneka**  
 verb \[2\]. \[0\] guesses \[1\]
+
+**menko**  
+verb \[1\]. \[0\] thinks  
+verb \[2\]. \[0\] thinks about \[1\]
+
+**milen**  
+noun. star
 
 **mimamin**  
 *see* **Numbers**
@@ -1109,6 +1231,9 @@ verb \[2\]. \[0\] guesses \[1\]
 
 **minlusa**  
 verb \[2\]. *derogatory* \-\> weneqe
+
+**miso**  
+noun. fruit
 
 **mosa**  
 modifier. big  
@@ -1122,6 +1247,9 @@ modifier. big
 verb \[2\]. \[0\] drinks \[1\]  
 *part 2a:* **muni**  
 *part 2b:* **muni**
+
+**mupaso**  
+verb \[2\]. \[0\] doesn’t eat \[1\]
 
 ## n
 
@@ -1249,6 +1377,9 @@ noun. *life.dominium* Archaea
 **neqiqi**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**nesa**  
+noun. name
+
 **nesaliqon**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -1276,12 +1407,21 @@ noun. *life.dominium* Archaea
 **newepeqen**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**nilo**  
+modifier. quiet
+
 **nini**  
 verb \[1\]. \[0\] sleeps
+
+**ninu**  
+modifier. tired, sleepy
 
 **nisa**  
 verb \[2\]. \[0\] dwells in \[1\]  
 *part 2a:* merged into **qo**
+
+**noka**  
+verb \[2\]. \[0\] remembers \[1\]
 
 **noman**  
 *see [Grammar](grammar.md#grammar)*  
@@ -1343,8 +1483,14 @@ modifier. idiot
 **pakenpo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**paku**  
+verb \[2\]. \[0\] breaks \[1\]
+
 **palasijo**  
 *see [Numbers](math-and-numbers.md#numbers)*
+
+**pano**  
+noun. bread
 
 **panqelun**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1359,19 +1505,34 @@ verb \[2\]. \[0\] makes \[1\]
 *part 2a:* **paso**  
 *part 2b:* **paho**
 
+**pata**  
+verb \[1\]. \[0\] walks
+
 **pawenalase**  
 *see [Numbers](math-and-numbers.md#numbers)*
+
+**pela**  
+noun. road, path
 
 **pelasa**  
 verb \[2\]. \[0\] pretends to \[1\]  
 *part 2a:* **pelasa**  
 *part 2b:* **peraa**
 
+**pelasona**  
+verb \[2\]. \[0\] pretends to understand \[1\] (especially a math explanation)
+
+**pelu**  
+modifier. false, fake
+
 **pepen**  
 verb \[2\]. \[0\] hurts \[1\]
 
 **pepeqen**  
 *see* **Numbers**
+
+**pesako**  
+verb \[1\]. \[0\] doesn’t walk, refuses to move
 
 **pesenusu**  
 noun. *childish* penis  
@@ -1380,6 +1541,12 @@ noun. *childish* penis
 
 **pi**  
 *see [Grammar](grammar.md#grammar)*
+
+**pilu**  
+modifier. sad
+
+**pisa**  
+noun. eye
 
 **\-po**  
 *see [Grammar](grammar.md#grammar)*
@@ -1396,6 +1563,21 @@ noun. *language* Toki Pona
 **\-pujon**  
 modifier. the most *w* ever
 
+**puka**  
+noun. book
+
+**puke**  
+verb \[1\]. \[0\] flies
+
+**pukeqiqi**  
+noun. *life.classis* Aves ; bird
+
+**pulu**  
+noun. cloud
+
+**puno**  
+modifier. bad
+
 ## q
 
 **qalu**  
@@ -1404,6 +1586,9 @@ what
 **\-qan**  
 verb. *makes verbs past tense*
 
+**qansa**  
+modifier. weird, strange
+
 **qaqintan**  
 *see* **Numbers**
 
@@ -1411,6 +1596,10 @@ verb. *makes verbs past tense*
 noun. evening (around 18-00)  
 *part 2a:* **qaasa**  
 *part 2b:* **haa**
+
+**qeluni**  
+verb \[1\]. \[0\] doesn’t speak, stays silent  
+verb \[2\]. \[0\] doesn’t say \[1\]
 
 **qikon**  
 *see [Grammar](grammar.md#grammar)*
@@ -1564,6 +1753,12 @@ verb \[2\]. \[0\] is \[1\]
 **qokiquqiqe**  
 *see* **Numbers**
 
+**qole**  
+noun. voice
+
+**qona**  
+modifier. loud
+
 **qopiwin**  
 *see [Grammar](grammar.md#grammar)*
 
@@ -1641,8 +1836,14 @@ verb \[2\]. \[0\] is \[1\]
 
 ## s
 
+**saka**  
+modifier. fast, quick
+
 **saliqon**  
 *see [Numbers](math-and-numbers.md#numbers)*
+
+**salo**  
+verb \[3\]. \[0\] gives \[1\] to \[2\]
 
 **sama**  
 modifier. same  
@@ -1654,6 +1855,12 @@ modifier. same
 
 **\-sapi**  
 *see [Grammar](grammar.md#grammar)*
+
+**sapo**  
+modifier. red
+
+**sapoke**  
+verb \[2\]. \[0\] cooks \[1\]
 
 **sapoma**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1669,13 +1876,28 @@ noun. dream
 verb \[1\]. \[0\] dreams  
 *part 2a:* **sasse**
 
+**seka**  
+verb \[2\]. \[0\] looks for, searches for \[1\]
+
 **selenqa**  
 *see [Numbers](math-and-numbers.md#numbers)*
+
+**seli**  
+modifier. blue
+
+**selo**  
+noun. sky
+
+**selomi**  
+noun. sea, ocean
 
 **selunqa**  
 verb \[1\]. \[0\] doesn’t jump  
 *part 2a:* Ø  
 *part 2b:* **serqâ**
+
+**sena**  
+modifier. true, real
 
 **sike**  
 verb \[2\]. \[0\] eats \[1\]  
@@ -1692,6 +1914,9 @@ noun. father
 *part 2a:* **sspa**  
 *part 2b:* **sipa**
 
+**sola**  
+noun. year
+
 **soma**  
 noun. sun  
 *part 2a:* **soma**  
@@ -1700,10 +1925,26 @@ noun. sun
 **somenka**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**somi**  
+modifier. bright, light
+
 **sona**  
 verb \[2\]. \[0\] knows \[1\]  
 *part 2a:* **sona**  
 *part 2b:* **sona**
+
+**sonku**  
+noun. song, music
+
+**sonkupa**  
+verb \[1\]. \[0\] sings  
+verb \[2\]. \[0\] sings \[1\]
+
+**suka**  
+verb \[1\]. \[0\] runs
+
+**suli**  
+noun. heart
 
 ## t
 
@@ -1716,6 +1957,12 @@ verb \[2\]. \[0\] says \[1\]
 when  
 *part 2a:* **tamo**  
 *part 2b:* Ø
+
+**tano**  
+noun. earth, ground, soil
+
+**tanqelo**  
+verb \[2\]. \[0\] doesn’t love \[1\]
 
 **tantawiki**  
 verb \[1\]. \[0\] emits sound  
@@ -1757,6 +2004,9 @@ noun. language
 **temamin**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**temo**  
+noun. time
+
 **tena**  
 *see [Grammar](grammar.md#grammar)*
 
@@ -1780,6 +2030,9 @@ noun. language
 
 **tenpeqen**  
 *see [Numbers](math-and-numbers.md#numbers)*
+
+**tense**  
+*punctuation* hyphen, dash
 
 **tepetutu**  
 \-\> tekepesotusutu
@@ -1810,6 +2063,9 @@ verb \[2\]. \[0\] forgets \[1\]
 
 **tujena**  
 *see [Grammar](grammar.md#grammar)*
+
+**tuko**  
+verb \[2\]. \[0\] takes, holds \[1\]
 
 **tuni**  
 modifier. small  
@@ -1992,6 +2248,9 @@ noun. *life.general* mushroom
 **welepiqulun**  
 noun. *NOT* \-\> welepi (any life being that isn’t a mushroom)
 
+**wena**  
+noun. money, wealth
+
 **wenakeqoqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -2001,6 +2260,9 @@ noun. *NOT* \-\> welepi (any life being that isn’t a mushroom)
 **weneqe**  
 verb \[2\]. \[0\] steals \[1\]
 
+**wepa**  
+noun. wind
+
 **wepilun**  
 \-\> welepiqulun
 
@@ -2008,6 +2270,9 @@ verb \[2\]. \[0\] steals \[1\]
 verb \[2\]. \[0\] doesn’t have \[1\]  
 *part 2a:* **weqgona**  
 *part 2b:* **vehona**
+
+**wili**  
+verb \[1\]. \[0\] cries
 
 **winqatonpo**  
 verb \[2\]. \[0\] cuts unnecessary expenses, waste, or clutter from \[1\] (e.g. a budget, business, or project)
