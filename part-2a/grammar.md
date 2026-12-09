@@ -93,3 +93,11 @@ VSO
 **verb phrases**  
 btw in verb phrases both verbs are conjugated and agree in conjugation unless otherwise stated.  
 *verb* \+ **loqqaa** : habitual.
+
+**edge cases**  
+* **suffix stacking:** valency (`-tu`, `-san`, `-po`, `-en`) → manner (`-adu` “accidentally”) → tense (`-e`, `-qan`, `-me`) → question (`-awi`).  
+* **questions:** attach **\-awi** (intervocalically `-qgaawi`) to the conjugated verb, or leave wh-words (**qalu**, **unwe**, **mela**, **tamo**) in their argument slot with case marking intact.  
+* **possession:** attach **\-esĩ** (from Part 1 `-esin`) to the possessor and place it after the possessed noun as a modifier (e.g. `kasode oleqgesĩ` \= my home).  
+* **relative & nested clauses:** relative clauses follow the head noun using the gap placeholder **mĩ** (from Part 1 `min`); complement clauses take absolutive marking on the subordinate verb or follow the main clause directly.  
+* **negation:** suppletive negative verbs remain common (e.g. `abss`, `labse`, `weqgona`); other verbs negate with **ulũ** (from Part 1 `ulun`).  
+* **numbers & surnames:** numbers inflect for ergative/absolutive like ordinary nouns when used as standalone NPs or surnames (*see [Math and Numbers 2a](math-and-numbers.md)*).

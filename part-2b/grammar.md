@@ -79,3 +79,11 @@ digraphs representing single consonants are distinguished from actual consonant 
 as of now, mostly the same of Part 1\.
 
 habitual is made by reduplication of the verb, which is just writing/saying it twice.
+
+**edge cases (inherited from Part 1)**  
+Part 2b preserves Part 1’s bracketed `e ... on` argument lists and `en ... ki` modifier phrases, so nested complement clauses, **mii** (`< min`) relative clauses, `-en` conditionals, and inside-out suffix stacking work the same way as in Part 1, with sound-changed morphemes:  
+* **questions:** **\-avi** (`< -awi`) on the verb, or in-situ wh-words.  
+* **possession:** **\-ehii** (`< -esin`) on the possessor inside `en ... ki`.  
+* **manner:** **\-atu** (“accidentally”) before tense.  
+* **coordination:** **onvi** (`< onwi` “and”), **atha** (`< anta` “or else”).  
+* **numbers & surnames:** *see [Math and Numbers 2b](math-and-numbers.md)*.

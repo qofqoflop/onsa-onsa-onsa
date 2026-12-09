@@ -96,3 +96,12 @@ a single modifier follows its noun directly (*noun mod*); multiple modifiers are
 
 **lukong:** definite article  
 **tunwa:** indefinite article
+
+**edge cases**  
+* **suffix stacking:** valency (`-tu`, `-zang`/`-sang`, `-po`, `-eng`) → manner (`-'atu` “accidentally”) → tense (`-'ang`, `-me`) → question (`-'awi`).  
+* **questions:** attach **\-'awi** to the verb or place **onza** (`< onsa`) at the end of the clause; wh-words (**'alu**, **unö**, **mela**, **tamo**) stay in situ (e.g. `oza paza pi 'alu` \= what do you see?).  
+* **possession:** attach **\-'ezing** (`< -esin`) to the possessor directly after the noun (`kazot ole'ezing` \= my house).  
+* **coordination:** **onü** (`< onwi` “and”) and **anda** (`< anta` “or”).  
+* **relative & complement clauses:** complement clauses follow `pi` (`ole sona pi oza paza pi enja'i'` \= I know that you see the dog); relative clauses follow the head noun with **eng** and use **ming** (`< min`) in the gap slot (`wali eng ole paza pi ming` \= the person whom I see).  
+* **conditionals:** fronted **tamo** (“when/if”) clause followed by the main clause (`tamo loza kama, ole nini` \= if rain comes, I sleep).  
+* **numbers & surnames:** *see [Math and Numbers 2c](math-and-numbers.md)*.
