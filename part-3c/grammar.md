@@ -84,3 +84,13 @@ regular verbs negate with preverbal **ulung** (`ole ulung sona fi oho`); high-fr
 * **relative & complement clauses:** complement clauses follow **fi**; relative clauses follow the noun with **eng** and gap placeholder **ming** (`vali eng ole faza fi ming` \= the person whom I see).  
 * **conditionals:** fronted **tamo** clause (`tamo loza kama, ole nini` \= if rain comes, I sleep).  
 * **numbers & surnames:** *see [Math and Numbers 3c](math-and-numbers.md)*.
+
+**discourse particles, 5-slot pronouns & Part 1 quirks**
+
+* **spoken punctuation → discourse particles:**
+  * **lala** (`< lala` “period”): polite finality / agreement marker (“settled, as agreed”); triplicated **lalala** marks tactful trailing-off (“well… let us leave it at that”).
+  * **nanze** (`< nanse` “comma”): polite topic-shift or hesitation filler (“now then…, pardon me…”).
+  * **onza** (`< onsa` “question mark”): primary clause-final yes/no question marker; doubled **onza onza** expresses courtly disbelief (“surely not?”).
+* **5-slot 3rd-person pronouns (`oho`, `ugang`, `higung`, `kohe`, `ape`):** aligned with **social rank** in polite trade-league speech—**oho** (Slot 1) is reserved for the highest-ranking or prime-house noble in the discourse, **ugang** and **higung** track peers and merchants, **kohe** typically tracks ships, cargoes, or inanimate referents, and **ape** (Slot 5) drifted into a dismissive/pejorative pronoun (“that nobody, some unranked commoner”).
+* **`-qulun` complement nouns (`-hulung`):** preserved productively from `< -'ulung` in maritime understatement and trade slang—e.g. **lömihulung** (“brine, wine, or spirits; any drink except fresh water”), **apohulung** (“non-dairy rations”), **selömhulung** (“dry land; anywhere except the sea”), and **vepahulung** (“dead calm; any weather except wind”).
+* **suppletive negative verbs → maritime & diplomatic nuances:** retained high-frequency suppletives specialized around vigilance and tact (**abüsh** “overlooks, fails to sight”, **kuzhano** “disregards orders”, **labus** “keeps night-watch, stays awake”, **öhona** “runs short of”, **helün** “keeps a secret, stays silent”, **mupazo** “declines a dish, abstains from”).

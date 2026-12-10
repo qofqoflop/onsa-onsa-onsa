@@ -10,6 +10,10 @@ modifier. blind ; verb. be blind
 noun. cheese  
 (from 2a *abo*)
 
+**abogolun**  
+noun. plain ship-rations, non-cheese food  
+(from 2a *aboqgolũ*)
+
 **aboni**  
 modifier. sad, gloomy  
 (from 2a *aboni*)
@@ -41,6 +45,10 @@ verb. overlook, miss, ignore
 **anibelu**  
 verb. lie, deceive  
 (from 2a *anibelu*)
+
+**ape**  
+noun. *slang* some random guy, a nobody, stranger  
+(from 2c *ape*)
 
 **apen**  
 modifier. calm, quiet, peaceful  
@@ -83,6 +91,10 @@ of *(possessive preposition)*
 **haza**  
 noun. dusk, sunset  
 (from 2c *'aza*)
+
+**helun**  
+verb. hush up, keep quiet, keep a secret  
+(from 2c *'elün*)
 
 **ho**  
 verb. be *(copula)*  
@@ -253,6 +265,14 @@ noun. fear, dread
 verb. love  
 (from 2a *labi*)
 
+**labis**  
+verb. stay up all night, pull a night-shift  
+(from 2a *labse* / 2c *lambus*)
+
+**lala**  
+*particle* blunt finality (“done deal!, end of story!”)  
+(from 2a/2c *lala*)
+
 **lambus**  
 verb. stay awake, keep night-watch  
 (from 2c *lambus*)
@@ -276,6 +296,10 @@ modifier. happy, glad
 **lemi**  
 noun. water, fresh water  
 (from 2c *lömi*)
+
+**lemigolun**  
+noun. *slang* booze, dockside liquor (lit. any drink except water)  
+(from 2a *lomeqgolũ* / 2c *lömi'ulung*)
 
 **lemiulun**  
 noun. drink, beverage (any drink except water)  
@@ -388,6 +412,10 @@ noun. rat, mouse
 **naji**  
 modifier. new, fresh, young  
 (from 2c *nazhi*)
+
+**nanze**  
+*particle* conversational filler, topic-holder (“anyway, so, y’know”)  
+(from 2c *nanze* / 2a *nanse*)
 
 **nena**  
 modifier. hot, warm  
@@ -645,6 +673,10 @@ noun. person, human
 **wash**  
 modifier. female  
 (from 2a *wass*)
+
+**wegona**  
+modifier. broke, out of stock, lacking  
+(from 2a *weqgona*)
 
 **wena**  
 noun. currency, money, pay  

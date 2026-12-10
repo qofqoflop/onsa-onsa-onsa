@@ -11,9 +11,6 @@ noun. cheese
 **abobi**  
 *see* **abo**
 
-**aboqõ**  
-*see* **abo**
-
 **aboneqgaalã**  
 *see* **aboni**
 
@@ -25,6 +22,21 @@ modifier. sad
 
 **abonigaqqe**  
 *see* **aboni**
+
+**aboqgolũ**  
+noun. any food except cheese  
+*ergative:* **aboqgoluppi**  
+*absolutive:* **aboqgoluqgõ**  
+*part 3a:* **abogolõ**
+
+**aboqgoluppi**  
+*see* **aboqgolũ**
+
+**aboqgoluqgõ**  
+*see* **aboqgolũ**
+
+**aboqõ**  
+*see* **abo**
 
 **abss**  
 verb \[1\]. \[0\] is blind  
@@ -255,10 +267,10 @@ verb \[1\]. \[0\] leaves
 *future:* **jamame**  
 *part 3a:* **yama**
 
-**jamaqge**  
+**jamaaqgaa**  
 *see* **jama**
 
-**jamaqgaa**  
+**jamaaqge**  
 *see* **jama**
 
 **jamame**  
@@ -577,6 +589,10 @@ verb \[1\]. \[0\] is sleepless
 **labseqge**  
 *see* **labse**
 
+**lala**  
+*particle* finality marker (“period, settled”)  
+*part 3a:* **lala**
+
 **lameqõ**  
 *see* **lami**
 
@@ -698,6 +714,18 @@ noun. river
 
 **logasoqõ**  
 *see* **logaso**
+
+**lomeqgolũ**  
+noun. any drink except water  
+*ergative:* **lomeqgoluppi**  
+*absolutive:* **lomeqgoluqgõ**  
+*part 3a:* **lomegolõ**
+
+**lomeqgoluppi**  
+*see* **lomeqgolũ**
+
+**lomeqgoluqgõ**  
+*see* **lomeqgolũ**
 
 **lomeqõ**  
 *see* **lomi**
@@ -928,7 +956,7 @@ verb \[2\]. \[0\] abstains from, doesn’t eat \[1\]
 *present:* **mubasoqge**  
 *past:* **mubasoqgaa**  
 *future:* **mubasome**  
-*part 3a:* Ø
+*part 3a:* **mubazo**
 
 **mubasome**  
 *see* **mubaso**
@@ -968,6 +996,10 @@ noun. rat, mouse
 
 **nabi**  
 *see* **na**
+
+**nanse**  
+*particle* discourse linker (“moreover, well then”)  
+*part 3a:* **nanse**
 
 **nass**  
 modifier. new  
@@ -1072,6 +1104,10 @@ verb \[2\]. \[0\] greets, welcomes \[1\]
 *see* **nomã**
 
 ## o
+
+**onsa**  
+*particle* rhetorical question / disbelief tag  
+*part 3a:* **onsa**
 
 **oqgoppi**  
 *see* **oqõ**
@@ -1697,6 +1733,22 @@ noun. sea animal
 
 **tesebesotstubi**  
 *see* **tesebesotstu**
+
+**tessawa**  
+verb \[2\]. \[0\] is ignorant of, doesn’t know \[1\]  
+*present:* **tessawaaqge**  
+*past:* **tessawaaqgaa**  
+*future:* **tessawame**  
+*part 3a:* **teshawa**
+
+**tessawaaqgaa**  
+*see* **tessawa**
+
+**tessawaaqge**  
+*see* **tessawa**
+
+**tessawame**  
+*see* **tessawa**
 
 **toseneqgaa**  
 *see* **toseni**

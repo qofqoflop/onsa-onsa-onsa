@@ -10,6 +10,17 @@ noun. cheese
 **abobi**  
 *see* **abo**
 
+**abogolõ**  
+noun. any food except cheese  
+*ergative:* **abogolovi**  
+*abs./acc.:* **abogologõ**
+
+**abogologõ**  
+*see* **abogolõ**
+
+**abogolovi**  
+*see* **abogolõ**
+
 **abokõ**  
 *see* **abo**
 
@@ -145,6 +156,9 @@ noun*.* *life.species* Canis familiaris ; dog
 **enlegá**  
 *see* **ko**
 
+**enlegántu**  
+*see* **ko**
+
 **ewẽ**  
 noun. early morning, dawn-shift (around 06-12)  
 *ergative:* **ewevi**  
@@ -173,6 +187,17 @@ noun. building stone, masonry
 
 **ilagõ**  
 *see* **ilã**
+
+**ilagolõ**  
+noun. off-schedule day; any day except an appointment day  
+*ergative:* **ilagolovi**  
+*abs./acc.:* **ilagologõ**
+
+**ilagologõ**  
+*see* **ilagolõ**
+
+**ilagolovi**  
+*see* **ilagolõ**
 
 **ilákõ**  
 *see* **ila**
@@ -306,12 +331,12 @@ verb \[1\]. \[0\] stays silent
 
 **ko**  
 verb \[2\]. \[0\] is \[1\]  
-*present:* **koge** (*part 1* **ko**)  
+*present:* **koge** (*part 1* **qo**)  
 *past:* **enlegá** (*part 1* **enle**)  
-*future:* **nizame** (*part 1* **niza**)  
-*passive present:* **qoqgedu**  
-*passive past:* **enleqgaantu**  
-*passive future:* **nisamedu**
+*future:* **nizame** (*part 1* **nisa**)  
+*passive present:* **kogedu**  
+*passive past:* **enlegántu**  
+*passive future:* **nizamedu**
 
 **koba**  
 noun. head  
@@ -325,6 +350,9 @@ noun. head
 *see* **koba**
 
 **koge**  
+*see* **ko**
+
+**kogedu**  
 *see* **ko**
 
 **kolekõ**  
@@ -414,6 +442,9 @@ verb \[2\]. \[0\] loves \[1\]
 
 **labime**  
 *see* **labi**
+
+**lala**  
+*particle* legal/rhetorical finality (“period, ratified, case closed”)
 
 **lamekõ**  
 *see* **lami**
@@ -542,6 +573,17 @@ verb \[2\]. \[0\] retains, keeps \[1\] *(source of habitual prefix **lo-**)*
 
 **loháme**  
 *see* **lohá**
+
+**lomegolõ**  
+noun. any drink except water  
+*ergative:* **lomegolovi**  
+*abs./acc.:* **lomegologõ**
+
+**lomegologõ**  
+*see* **lomegolõ**
+
+**lomegolovi**  
+*see* **lomegolõ**
 
 **lomekõ**  
 *see* **lomi**
@@ -733,6 +775,21 @@ modifier. big
 **mozágálã**  
 *see* **moza**
 
+**mubazo**  
+verb \[2\]. \[0\] fasts from, abstains from \[1\]  
+*present:* **mubazoge**  
+*past:* **mubazogá**  
+*future:* **mubazome**
+
+**mubazogá**  
+*see* **mubazo**
+
+**mubazoge**  
+*see* **mubazo**
+
+**mubazome**  
+*see* **mubazo**
+
 **munegá**  
 *see* **muni**
 
@@ -760,6 +817,9 @@ noun. rat, mouse
 
 **nákõ**  
 *see* **na**
+
+**nanse**  
+*particle* discourse linker (“moreover, next item, well then”)
 
 **nash**  
 modifier. new  
@@ -807,6 +867,9 @@ verb \[1\]. \[0\] sleeps
 *see* **ko**
 
 **nizame**  
+*see* **ko**
+
+**nizamedu**  
 *see* **ko**
 
 **noga**  
@@ -862,6 +925,9 @@ verb \[2\]. \[0\] greets, welcomes \[1\]
 noun. voice  
 *ergative:* **ogovi**  
 *abs./acc.:* **ogogõ**
+
+**onsa**  
+*particle* rhetorical question / incredulity tag (“really?!”)
 
 ## p
 
@@ -1379,6 +1445,21 @@ noun. land animal
 **tebedudogoluvi**  
 *see* **tebedudogolõ**
 
+**teshawa**  
+verb \[2\]. \[0\] is ignorant of, lacks knowledge of \[1\]  
+*present:* **teshawáge**  
+*past:* **teshawágá**  
+*future:* **teshawame**
+
+**teshawágá**  
+*see* **teshawa**
+
+**teshawáge**  
+*see* **teshawa**
+
+**teshawame**  
+*see* **teshawa**
+
 **tezebezotstokõ**  
 *see* **tezebezotstu**
 
@@ -1551,6 +1632,19 @@ verb \[1\]. \[0\] weeps, cries
 
 **vilime**  
 *see* **vili**
+
+## w
+
+**wenagolõ**  
+noun. in-kind payment; any asset except cash/currency  
+*ergative:* **wenagolovi**  
+*abs./acc.:* **wenagologõ**
+
+**wenagologõ**  
+*see* **wenagolõ**
+
+**wenagolovi**  
+*see* **wenagolõ**
 
 ## y
 

@@ -75,14 +75,16 @@ noun. cheese
 *part 2b:* **apo**  
 *part 2c:* **apo**
 
-**apoqulun**  
-noun. *NOT* \-\> apo (any food except for cheese)
-
 **aponi**  
 modifier. lonely  
 *part 2a:* **aboni**  
 *part 2b:* **aponi**  
 *part 2c:* **apön**
+
+**apoqulun**  
+noun. *NOT* \-\> apo (any food except for cheese)  
+*part 2a:* **aboqgolũ**  
+*part 2c:* **apo'ulung**
 
 **apule**  
 verb \[2\]. \[0\] mixes \[1\]  
@@ -133,10 +135,10 @@ noun. era; big time period
 **eme**  
 yes
 
-**en**  
+**\-en**  
 *see [Grammar](grammar.md#grammar)*
 
-**\-en**  
+**en**  
 *see [Grammar](grammar.md#grammar)*
 
 **enja**  
@@ -254,17 +256,17 @@ noun. day (24 hour period)
 **ilame**  
 noun. today
 
-**ilaqa**  
-noun. yesterday
-
-**ilaqenqaponiki**  
-noun. lonely day
-
 **ilan**  
 noun. rock  
 *part 2a:* **ilã**  
 *part 2b:* **iraa**  
 *part 2c:* **ilang**
+
+**ilaqa**  
+noun. yesterday
+
+**ilaqenqaponiki**  
+noun. lonely day
 
 **ilaso**  
 noun. tomorrow
@@ -560,11 +562,11 @@ modifier. good
 **jeqanwan**  
 noun. *life.dominium* Bacteria
 
-**jo**  
-noun. number
-
 **\-jo**  
 *makes numbers*
+
+**jo**  
+noun. number
 
 **jolewa**  
 noun. equation, formula
@@ -1329,7 +1331,10 @@ verb \[2\]. \[0\] finds \[1\]
 noun. milk
 
 **lala**  
-*punctuation* period
+*punctuation* period  
+*part 2a:* **lala**  
+*part 2b:* **lara**  
+*part 2c:* **lala**
 
 **lalala**  
 *punctuation* ellipsis
@@ -1478,6 +1483,7 @@ verb \[2\]. \[0\] pours \[1\]
 
 **lomiqulun**  
 noun. *NOT* \-\> lomi (any drink except for water)  
+*part 2a:* **lomeqgolũ**  
 *part 2c:* **lömi'ulung**
 
 **lomu**  
@@ -1712,7 +1718,10 @@ noun. *life.dominium* Eukaryota
 *punctuation* semicolon
 
 **nanse**  
-*punctuation* comma
+*punctuation* comma  
+*part 2a:* **nanse**  
+*part 2b:* **nanse**  
+*part 2c:* **nanze**
 
 **naqoseki**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1898,18 +1907,18 @@ verb \[2\]. \[0\] remembers \[1\]
 *part 2a:* **noga**  
 *part 2b:* **noka**
 
+**nokopi**  
+\-\> **akinsi**  
+*part 2a:* **nogobi**  
+*part 2b:* Ø  
+*part 2c:* Ø
+
 **noman**  
 *see [Grammar](grammar.md#grammar)*  
 verb \[2\]. \[0\] says hi to \[1\]  
 *part 2a:* **nomã**  
 *part 2b:* **nomaa**  
 *part 2c:* **nomang**
-
-**nokopi**  
-\-\> **akinsi**  
-*part 2a:* **nogobi**  
-*part 2b:* Ø  
-*part 2c:* Ø
 
 **nu**  
 *see [Grammar](grammar.md#grammar)*
@@ -1939,7 +1948,10 @@ noun. *life.regnum* Protista
 *punctuation* interrobang (?!), from *onsa* + *japa*
 
 **onsa**  
-*punctuation* question mark
+*punctuation* question mark  
+*part 2a:* **onsa**  
+*part 2b:* **onsa**  
+*part 2c:* **onza**
 
 **onsa onsa onsa**  
 noun. *language*.*this*
@@ -2783,7 +2795,10 @@ noun. any sea animal
 *part 2c:* Ø
 
 **tekijawa**  
-verb \[2\]. \[0\] doesn’t know \[1\]
+verb \[2\]. \[0\] doesn’t know \[1\]  
+*part 2a:* **tessawa**  
+*part 2b:* **tsechjava**  
+*part 2c:* **tekizhawa**
 
 **tekinjeta**  
 noun. lie

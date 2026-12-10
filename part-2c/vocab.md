@@ -28,13 +28,13 @@ noun. *life.regnum* Plantae ; plant
 verb \[2\]. \[0\] overlooks, misses, fails to notice \[1\]  
 *part 3c:* **abüsh**
 
-**anipel**  
-verb \[2\]. \[0\] tricks, deceives \[1\]  
-*part 3c:* **aniper**
-
 **anda**  
 or  
 *part 3c:* **ada**
+
+**anipel**  
+verb \[2\]. \[0\] tricks, deceives \[1\]  
+*part 3c:* **aniper**
 
 **ape**  
 *see [Part 2c](grammar.md)*  
@@ -43,6 +43,10 @@ or
 **apo**  
 noun. cheese, dairy  
 *part 3c:* **apo**
+
+**apo'ulung**  
+noun. non-dairy rations; any food except cheese  
+*part 3c:* **apohulung**
 
 **apön**  
 modifier. quiet, peaceful, solitary  
@@ -86,13 +90,13 @@ noun. stone, pebble
 verb \[1\]. \[0\] travels, leaves  
 *part 3c:* **jama**
 
-**janju**  
-noun. night  
-*part 3c:* **janju**
-
 **janggu**  
 modifier. black, dark  
 *part 3c:* **jagu**
+
+**janju**  
+noun. night  
+*part 3c:* **janju**
 
 **jeno**  
 modifier. kind, gentle, good  
@@ -102,6 +106,10 @@ modifier. kind, gentle, good
 noun. cliff, boulder  
 *part 3c:* **jezhang**
 
+**jöli**  
+verb \[2\]. \[0\] bids farewell to \[1\]  
+*part 3c:* **jöli**
+
 **jongeza**  
 verb \[2\]. \[0\] honors, gives a title to \[1\]  
 *part 3c:* **jongeza**
@@ -109,10 +117,6 @@ verb \[2\]. \[0\] honors, gives a title to \[1\]
 **jopa**  
 verb \[2\]. \[0\] counts, reckons \[1\]  
 *part 3c:* **jopa**
-
-**jöli**  
-verb \[2\]. \[0\] bids farewell to \[1\]  
-*part 3c:* **jöli**
 
 ## k
 
@@ -124,13 +128,13 @@ modifier. old, ancient
 verb \[1\]. \[0\] comes, arrives  
 *part 3c:* **kama**
 
-**kazot**  
-noun. house, home  
-*part 3c:* **kazot**
-
 **kazöpil**  
 verb \[2\]. \[0\] longs for, yearns for \[1\]  
 *part 3c:* **kazöpir**
+
+**kazot**  
+noun. house, home  
+*part 3c:* **kazot**
 
 **kenü**  
 noun. prime number  
@@ -149,6 +153,10 @@ noun. gold, treasure
 *see [Part 2c](grammar.md)*  
 *part 3c:* **kohe**
 
+**köli**  
+noun. snow, frost  
+*part 3c:* **köli**
+
 **kolo**  
 modifier. white, pale  
 *part 3c:* **kolo**
@@ -161,17 +169,13 @@ modifier. cold, cool
 noun. ice  
 *part 3c:* **kolung**
 
-**köli**  
-noun. snow, frost  
-*part 3c:* **köli**
+**küli**  
+verb \[2\]. \[0\] hears, listens to \[1\]  
+*part 3c:* **küli**
 
 **kuzhano**  
 verb \[2\]. \[0\] is deaf to, ignores \[1\]  
 *part 3c:* **kuzhano**
-
-**küli**  
-verb \[2\]. \[0\] hears, listens to \[1\]  
-*part 3c:* **küli**
 
 **küzhingga**  
 noun. fear, dread, awe  
@@ -179,6 +183,10 @@ noun \[1\]. fear of \[0\]
 *part 3c:* **küzhiga**
 
 ## l
+
+**lala**  
+*particle* polite finality marker (“settled, period”)  
+*part 3c:* **lala**
 
 **lambus**  
 verb \[1\]. \[0\] stays awake, keeps watch  
@@ -208,6 +216,18 @@ noun. river, stream
 noun. tree, forest  
 *part 3c:* **loke**
 
+**löki**  
+modifier. green  
+*part 3c:* **löki**
+
+**lömi**  
+noun. water, lake  
+*part 3c:* **lömi**
+
+**lömi'ulung**  
+noun. beverage, brew (any drink except water)  
+*part 3c:* **lömihulung**
+
 **lomu**  
 verb \[1\]. \[0\] swims  
 *part 3c:* **lomu**
@@ -223,18 +243,6 @@ verb \[2\]. \[0\] holds, owns, keeps \[1\]
 **loza**  
 noun. rain, storm  
 *part 3c:* **loza**
-
-**löki**  
-modifier. green  
-*part 3c:* **löki**
-
-**lömi**  
-noun. water, lake  
-*part 3c:* **lömi**
-
-**lömi'ulung**  
-noun. beverage, brew (any drink except water)  
-*part 3c:* **lömihulung**
 
 **lukong**  
 *see [Part 2c](grammar.md)*  
@@ -267,15 +275,19 @@ noun. star
 modifier. big, tall, great  
 *part 3c:* **moza**
 
-**mupazo**  
-verb \[2\]. \[0\] fasts from, refuses to eat \[1\]  
-*part 3c:* **mupazo**
-
 **müni**  
 verb \[2\]. \[0\] drinks \[1\]  
 *part 3c:* **müni**
 
+**mupazo**  
+verb \[2\]. \[0\] fasts from, refuses to eat \[1\]  
+*part 3c:* **mupazo**
+
 ## n
+
+**nanze**  
+*particle* topic-shift / hesitation filler (“now then, well”)  
+*part 3c:* **nanze**
 
 **nazhi**  
 modifier. young, fresh, new  
@@ -307,6 +319,10 @@ verb \[2\]. \[0\] greets \[1\]
 *see [Part 2c](grammar.md)*  
 *part 3c:* **oho**
 
+**ö'ona**  
+verb \[2\]. \[0\] lacks, needs \[1\]  
+*part 3c:* **öhona**
+
 **o'ong**  
 noun. sound, voice, noise  
 *part 3c:* **ohong**
@@ -315,19 +331,17 @@ noun. sound, voice, noise
 *see [Part 2c](grammar.md)*  
 *part 3c:* **ole**
 
-**oza**  
-*see [Part 2c](grammar.md)*  
-*part 3c:* **oza**
-
-## ö
-
-**ö'ona**  
-verb \[2\]. \[0\] lacks, needs \[1\]  
-*part 3c:* **öhona**
+**onza**  
+*particle* clause-final question marker  
+*part 3c:* **onza**
 
 **öpa**  
 noun. wind, breeze  
 *part 3c:* **öpa**
+
+**oza**  
+*see [Part 2c](grammar.md)*  
+*part 3c:* **oza**
 
 ## p
 
@@ -407,6 +421,18 @@ noun. sea, ocean
 verb \[1\]. \[0\] stays grounded, refuses to budge  
 *part 3c:* Ø
 
+**shike**  
+verb \[2\]. \[0\] eats, feeds on \[1\]  
+*part 3c:* **shike**
+
+**shinje**  
+noun. mountain  
+*part 3c:* **shinje**
+
+**shipa**  
+noun. father  
+*part 3c:* **shipa**
+
 **soma**  
 noun. sun, sunlight  
 *part 3c:* **soma**
@@ -423,18 +449,6 @@ noun. song, music
 verb \[1\]. \[0\] runs, hurries  
 *part 3c:* **suka**
 
-**shike**  
-verb \[2\]. \[0\] eats, feeds on \[1\]  
-*part 3c:* **shike**
-
-**shinje**  
-noun. mountain  
-*part 3c:* **shinje**
-
-**shipa**  
-noun. father  
-*part 3c:* **shipa**
-
 ## t
 
 **tala**  
@@ -445,29 +459,33 @@ verb \[2\]. \[0\] speaks, tells \[1\]
 when  
 *part 3c:* **tamo**
 
-**tano**  
-noun. land, earth, soil  
-*part 3c:* **tano**
-
 **tandawik**  
 verb \[1\]. \[0\] rings, echoes, resounds  
 *part 3c:* **tadavik**
+
+**tano**  
+noun. land, earth, soil  
+*part 3c:* **tano**
 
 **tapawal**  
 noun. crowd, people, nation  
 *part 3c:* **tapavar**
 
+**tekizhawa**  
+verb \[2\]. \[0\] doesn’t know, is unfamiliar with \[1\]  
+*part 3c:* **tekizhava**
+
 **token**  
 verb \[2\]. \[0\] forgets, loses \[1\]  
 *part 3c:* **token**
 
-**tunwa**  
-*see [Part 2c](grammar.md)*  
-*part 3c:* **tunva**
-
 **tüni**  
 modifier. small, short, humble  
 *part 3c:* **tüni**
+
+**tunwa**  
+*see [Part 2c](grammar.md)*  
+*part 3c:* **tunva**
 
 ## u
 
@@ -475,13 +493,13 @@ modifier. small, short, humble
 *see [Part 2c](grammar.md)*  
 *part 3c:* **ulung**
 
-**unö**  
-who  
-*part 3c:* **unö**
-
 **unggang**  
 *see [Part 2c](grammar.md)*  
 *part 3c:* **ugang**
+
+**unö**  
+who  
+*part 3c:* **unö**
 
 ## w
 

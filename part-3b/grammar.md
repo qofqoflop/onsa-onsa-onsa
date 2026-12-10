@@ -86,3 +86,13 @@ modifiers now precede the noun, linked by **ki** (from Part 1/2b `en ... ki`):
 * **relative & complement clauses:** relative clauses precede the head noun with **ki**, using **mai** (`< min > mii > mai`) in the gap slot (`ore mai pi paha ki taba` \= the person whom I see); complement clauses occupy the preverbal object slot before `pi`.  
 * **coordination:** **onvi** (“and”) and **atha** (“or else”).  
 * **numbers & surnames:** *see [Math and Numbers 3b](math-and-numbers.md)*.
+
+**discourse particles, 5-slot pronouns & Part 1 quirks**
+
+* **spoken punctuation → discourse particles:**
+  * **lara** (`< lala` “period”): blunt clause-final finality / imperative particle (“done!, enough!, drop it!”).
+  * **nanse** (`< nanse` “comma”): oral storytelling floor-holder (“and then…, so…”), linking episodes without closing the turn.
+  * **onsa** (`< onsa` “question mark”): clause-final mirative / disbelief particle (“huh?! what on earth?!”), commonly paired with non-witnessed clauses (omitting `ou`).
+* **5-slot 3rd-person pronouns (`oho`, `ukhå`, `hikhau`, `kohe`, `abe`):** organized by **narrative prominence** in highland storytelling—**oho** tracks the protagonist, **ukhå** the main interlocutor or rival, **hikhau** and **kohe** secondary companions or objects, while **abe** (Slot 5) narrowed toward a distant, backgrounded outsider (“somebody, that stranger”).
+* **`-qulun` complement nouns (`-horau`):** survived from `< -qulun` (`> 2b -huruu > 3b -horau`) in highland proverbs and wry euphemisms—most famously **lomihorau** (“strong drink, spirits; lit. any drink except water”, pairing with **muni** “drink alcohol”), **abohorau** (“non-cheese fare”), and **yeyåhorau** (“lowlands; lit. any land except mountains”).
+* **suppletive negative verbs → character & moral verbs:** surviving Part 1 negative verbs shifted into character traits and social breaches (**afhi** “snubs”, **kuyano** “disobeys”, **lafhe** “worries, frets”, **serqa** “is stubborn”, **vehona** “is poor”, **herni** “holds one’s tongue, refuses to speak”).

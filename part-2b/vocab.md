@@ -238,6 +238,10 @@ noun. kid, child
 verb \[2\]. \[0\] likes \[1\]  
 *part 3b:* **labi**
 
+**lara**  
+*particle* finality / imperative marker (“period, done”)  
+*part 3b:* **lara**
+
 **lathafke**  
 verb \[1\]. \[0\] flies  
 *part 3b:* **lathafke**
@@ -346,6 +350,10 @@ noun. mouse, rodent
 modifier. young  
 *part 3b:* **nahi**
 
+**nanse**  
+*particle* narrative continuation marker (“and then, so”)  
+*part 3b:* **nanse**
+
 **neha**  
 noun. name  
 *part 3b:* **neha**
@@ -371,6 +379,10 @@ verb \[2\]. \[0\] greets \[1\]
 **ohoo**  
 noun. noise  
 *part 3b:* **ohou**
+
+**onsa**  
+*particle* mirative / disbelief question tag  
+*part 3b:* **onsa**
 
 ## p
 
@@ -509,6 +521,10 @@ verb \[2\]. \[0\] commands \[1\]
 **tokeni**  
 verb \[2\]. \[0\] forgives \[1\]  
 *part 3b:* **togeni**
+
+**tsechjava**  
+verb \[2\]. \[0\] is unaware of, doesn’t know \[1\]  
+*part 3b:* **zeshyava**
 
 **tuko**  
 verb \[2\]. \[0\] grabs, takes \[1\]  

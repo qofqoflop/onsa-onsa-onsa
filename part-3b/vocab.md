@@ -8,6 +8,9 @@
 **abo**  
 noun. cheese
 
+**abohorau**  
+noun. non-cheese fare; any food except cheese
+
 **aboni**  
 modifier. self-reliant, independent
 
@@ -153,6 +156,9 @@ noun. friend, ally
 **lanunska**  
 noun. kid, child
 
+**lara**  
+*particle* blunt finality / command particle (“done!, enough!”)
+
 **lathafke**  
 verb \[1\]. \[0\] flies
 
@@ -176,6 +182,9 @@ noun. rain
 
 **lomi**  
 noun. rain
+
+**lomihorau**  
+noun. strong drink, spirits (lit. any drink except water)
 
 **lomu**  
 verb \[1\]. \[0\] swims
@@ -241,6 +250,9 @@ noun. mouse, rodent
 **nahi**  
 modifier. young
 
+**nanse**  
+*particle* oral storytelling floor-holder (“and then…, so…”)
+
 **neha**  
 noun. name
 
@@ -266,6 +278,9 @@ verb \[2\]. \[0\] greets \[1\]
 
 **ohou**  
 noun. noise
+
+**onsa**  
+*particle* mirative / disbelief particle (“huh?! what on earth?!”)
 
 **onvi**  
 *see [Part 3b](grammar.md)*
@@ -456,6 +471,9 @@ modifier. steadfast, loyal
 **yeyå**  
 noun. peak, mountain ridge
 
+**yeyåhorau**  
+noun. lowlands, flat country (lit. any land except mountains)
+
 **yoba**  
 verb \[2\]. \[0\] counts \[1\]
 
@@ -467,3 +485,8 @@ verb \[2\]. \[0\] says bye to \[1\]
 
 **yubå**  
 noun. second
+
+## z
+
+**zeshyava**  
+verb \[2\]. \[0\] is unaware of, misses \[1\]

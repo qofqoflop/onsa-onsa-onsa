@@ -102,5 +102,15 @@ sound changes from Part 2a split nouns into two regular declension classes:
 * **possession:** attach **\-gezẽ** (`< -qgesĩ`) to the possessor after the possessed noun (`kazode olegezẽ` \= my home).  
 * **coordination:** **onwi** (“and”) and **ara** (`< atta` “or”).  
 * **relative & complement clauses:** relative clauses follow the noun using the gap placeholder **mẽ** (`< mĩ`); complement clauses follow the main verb directly.  
-* **negation:** **ulõ** (`< ulũ`) before regular verbs, alongside retained suppletive negative verbs (**apsh**, **lapse**, **vegona**, **mubazo**).  
+* **negation:** **ulõ** (`< ulũ`) before regular verbs, alongside retained suppletive negative verbs (**apsh**, **lapse**, **kuyano**, **vegona**, **mubazo**, **keluni**).  
 * **numbers & surnames:** numbers decline in Class I or Class II when used as NPs or surnames (*see [Math and Numbers 3a](math-and-numbers.md)*).
+
+**discourse particles, 5-slot pronouns & Part 1 quirks**
+
+* **spoken punctuation → discourse particles:**
+  * **lala** (`< lala` “period”): clause-final legal/rhetorical finality particle (“period; case closed; ratified”), used to seal contracts and end debates.
+  * **nanse** (`< nanse` “comma”): discourse linker (“moreover, next item, well then”).
+  * **onsa** (`< onsa` “question mark”): clause-final incredulity/rhetorical-question tag (“really?! are you serious?”), contrasting with the neutral interrogative suffix `-gáwi`.
+* **5-slot 3rd-person pronouns (`ogo`, `ugã`, `kegõ`, `koge`, `abe`):** retained as a precision reference-tracking device in metropolitan courts and ledgers—**ogo** (Slot 1) tracks the first party / plaintiff / creditor, **ugã** (Slot 2) the second party / defendant / debtor, **kegõ** (Slot 3) a broker or witness, **koge** (Slot 4; homophonous with copula present `koge` “is”, disambiguated by VSO position) the disputed asset or sum, and **abe** (Slot 5) any unspecified third party.
+* **`-qulun` complement nouns (`-golõ`):** fused into a semi-productive suffix for formal or dry bureaucratic exclusions (e.g. **abogolõ** “any food except cheese”, **lomegolõ** “any drink except water”, **wenagolõ** “in-kind payment; any asset except cash”, **ilagolõ** “off-schedule day; any day except an appointment day”).
+* **suppletive negative verbs → formal states:** surviving Part 1 suppletive negatives drifted from plain negated actions into permanent or formal conditions (**apsh** “is blind”, **kuyano** “is deaf”, **lapse** “is insomniac/sleepless”, **mubazo** “fasts, abstains from”, **keluni** “withholds testimony, stays silent”, **vegona** “lacks, is in deficit of”).

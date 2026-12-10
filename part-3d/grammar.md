@@ -84,3 +84,13 @@ instead of valency-changing suffixes, Part 3d chains verbs serially:
 * **relative clauses:** introduced by **ke** or **min** (`wali min ole ka paza` \= the person whom I saw).  
 * **conditionals:** **tamo** (“when/if”) at the start of the condition clause (`tamo loza kama, ole nini` \= if rain comes, I sleep).  
 * **numbers & surnames:** *see [Math and Numbers 3d](math-and-numbers.md)*.
+
+**discourse particles & creole leveling of Part 1 quirks**
+
+* **spoken punctuation → harbor discourse tags:**
+  * **lala**: blunt dockside finality (“done deal! end of story!”).
+  * **nanze** *(2a variant `nanse`)*: casual topic-holder and filler (“anyway, so, you know”).
+  * **onza**: primary clause-final yes/no question marker; reduplicated **onza-onza** doubles as both the creole’s clipped name and a startled exclamation (“what the—?!”).
+* **leveling of the 5-slot pronouns:** harbor contact collapsed the middle slots (`ugang`, `higung`) into the two-way **oko** (proximate) / **koke** (obviative) contrast with pluralizer **tapa**; the old Slot 5 pronoun **ape** survives only as informal slang meaning “some random guy, a nobody, a stranger”.
+* **`-qulun` complement nouns:** unproductive as a bound suffix in Part 3d—speakers normally paraphrase with analytic **ulun** (“not”), while a few lively harbor compounds fossilized from `2a`/`2c` inputs, notably **abogolun** (“plain ship-rations; any food except cheese”) and **lemigolun** (“booze, dockside liquor; lit. any drink except water”).
+* **leveling of suppletive negative verbs:** productive negation is uniformly preverbal **ulun + verb** (`ole ulun paza` = I don’t see), freeing the old suppletive stems to become standalone verbs, adjectives, and `2a`/`2c` semantic doublets: **abish** (*2a*: blind) vs. **ambish** (*2c*: overlook, miss), **labis** (“stay up all night, pull a night-shift”), **kuyano** (“deaf; tune someone out”), **wegona** (“broke, out of stock”), and **helun** (“hush up, keep quiet”).

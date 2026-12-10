@@ -20,6 +20,9 @@ verb \[2\]. \[0\] swindles, deceives \[1\]
 **apo**  
 noun. cheese, dairy
 
+**apohulung**  
+noun. non-dairy rations; any food except cheese
+
 **apön**  
 modifier. serene, tranquil, solitary
 
@@ -114,14 +117,14 @@ modifier. kind, gentle, good
 **jezhang**  
 noun. headland, cliff, boulder
 
+**jöli**  
+verb \[2\]. \[0\] bids farewell to \[1\]
+
 **jongeza**  
 verb \[2\]. \[0\] ennobles, grants a title to \[1\]
 
 **jopa**  
 verb \[2\]. \[0\] counts, reckons \[1\]
-
-**jöli**  
-verb \[2\]. \[0\] bids farewell to \[1\]
 
 ## k
 
@@ -132,11 +135,11 @@ modifier. old, ancient
 **kama**  
 verb \[1\]. \[0\] comes, arrives
 
-**kazot**  
-noun. estate, house, home
-
 **kazöpir**  
 verb \[2\]. \[0\] longs for, yearns for \[1\]
+
+**kazot**  
+noun. estate, house, home
 
 **kenü**  
 noun. prime number  
@@ -152,6 +155,9 @@ noun. gold, treasure
 **kohe**  
 *see [Part 3c](grammar.md)*
 
+**köli**  
+noun. snow, frost
+
 **kolo**  
 modifier. white, pale
 
@@ -161,14 +167,11 @@ modifier. cold, cool
 **kolung**  
 noun. ice
 
-**köli**  
-noun. snow, frost
+**küli**  
+verb \[2\]. \[0\] hears, listens to \[1\]
 
 **kuzhano**  
 verb \[2\]. \[0\] is deaf to, ignores \[1\]
-
-**küli**  
-verb \[2\]. \[0\] hears, listens to \[1\]
 
 **küzhiga**  
 noun. fear, dread, awe  
@@ -178,6 +181,9 @@ noun \[1\]. fear of \[0\]
 
 **labus**  
 verb \[1\]. \[0\] stands watch, stays awake
+
+**lala**  
+*particle* polite finality / agreement marker (“settled, as agreed”)
 
 **lapi**  
 verb \[2\]. \[0\] loves, cherishes \[1\]
@@ -194,6 +200,15 @@ noun. river, stream
 **loke**  
 noun. tree, forest
 
+**löki**  
+modifier. green
+
+**lömi**  
+noun. water, lake
+
+**lömihulung**  
+noun. spiced drink, brew, wine (any drink except water)
+
 **lomu**  
 verb \[1\]. \[0\] swims
 
@@ -205,15 +220,6 @@ verb \[2\]. \[0\] holds, owns, keeps \[1\]
 
 **loza**  
 noun. rain, storm
-
-**löki**  
-modifier. green
-
-**lömi**  
-noun. water, lake
-
-**lömihulung**  
-noun. spiced drink, brew, wine (any drink except water)
 
 **lukong**  
 *see [Part 3c](grammar.md)*
@@ -245,13 +251,16 @@ noun. star
 **moza**  
 modifier. big, tall, great
 
-**mupazo**  
-verb \[2\]. \[0\] fasts from, refuses to eat \[1\]
-
 **müni**  
 verb \[2\]. \[0\] drinks \[1\]
 
+**mupazo**  
+verb \[2\]. \[0\] fasts from, refuses to eat \[1\]
+
 ## n
+
+**nanze**  
+*particle* polite topic-shift / hesitation filler (“now then…, pardon me…”)
 
 **nazhi**  
 modifier. young, fresh, new
@@ -276,6 +285,9 @@ verb \[2\]. \[0\] greets \[1\]
 **oho**  
 *see [Part 3c](grammar.md)*
 
+**öhona**  
+verb \[2\]. \[0\] lacks, needs \[1\]
+
 **ohong**  
 noun. sound, voice, noise
 
@@ -288,16 +300,11 @@ noun. sound, voice, noise
 **onza**  
 *see [Part 3c](grammar.md)*
 
-**oza**  
-*see [Part 3c](grammar.md)*
-
-## ö
-
-**öhona**  
-verb \[2\]. \[0\] lacks, needs \[1\]
-
 **öpa**  
 noun. wind, breeze
+
+**oza**  
+*see [Part 3c](grammar.md)*
 
 ## s
 
@@ -323,6 +330,9 @@ noun. sky, heaven
 
 **selöm**  
 noun. sea, ocean, trade-route
+
+**selömhulung**  
+noun. dry land, shore (lit. anywhere except the sea)
 
 **shike**  
 verb \[2\]. \[0\] eats, feeds on \[1\]
@@ -362,14 +372,17 @@ noun. land, earth, soil
 **tapavar**  
 noun. commonwealth, nation, people
 
+**tekizhava**  
+verb \[2\]. \[0\] is unfamiliar with, doesn’t know \[1\]
+
 **token**  
 verb \[2\]. \[0\] forgets, loses \[1\]
 
-**tunva**  
-*see [Part 3c](grammar.md)*
-
 **tüni**  
 modifier. small, short, humble
+
+**tunva**  
+*see [Part 3c](grammar.md)*
 
 ## u
 
@@ -386,3 +399,6 @@ who
 
 **vali**  
 noun. human, person
+
+**vepahulung**  
+noun. dead calm, doldrums (lit. any weather except wind)
