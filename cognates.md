@@ -8,14 +8,14 @@ Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a
 
 | Stage | Tracked Cognate Reflexes | Total Lemmas in Vocab |
 | :--- | ---: | ---: |
-| **Part 1** | 160 | 895 |
-| **Part 2a** | 140 | 141 |
-| **Part 3a** | 138 | 139 |
-| **Part 2b** | 134 | 134 |
-| **Part 3b** | 133 | 145 |
-| **Part 2c** | 113 | 113 |
-| **Part 3c** | 111 | 116 |
-| **Part 3d** *(Creole)* | 141 | 156 |
+| **Part 1** | 193 | 895 |
+| **Part 2a** | 174 | 175 |
+| **Part 3a** | 173 | 181 |
+| **Part 2b** | 166 | 166 |
+| **Part 3b** | 165 | 183 |
+| **Part 2c** | 162 | 162 |
+| **Part 3c** | 160 | 169 |
+| **Part 3d** *(Creole)* | 181 | 194 |
 
 ## Cognate Sets
 
@@ -23,23 +23,26 @@ Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **aje** | morning (around 06-12) | **aje** | **aye** | **aje** | **aye** | **azhe** | **azhe** | **aje** |
 | **akinsi** | Plantae | Ø | Ø | Ø | Ø | **akinzhi** | **akinzhi** | **akinji** |
+| **amalu** | bitter | **amalu** | **amalu** | **amaru** | **amaru** | **amal** | **amar** | **amalu** |
 | **anipelu** | [0] lies to [1] | **anibelu** | **anibelu** | **anperu** | **anperu** | **anipel** | **aniper** | **anibelu** |
 | **anpusi** | [0] doesn’t see [1] | **abss** | **apsh** | **afhi** | **afhi** | **ambüsh** | **abüsh** | **abish**, **ambish** |
 | **anta** | or | **atta** | **ara** | **atha** | **atha** | **anda** | **ada** | **ada** |
-| **ape** | — | — | — | — | — | **ape** | **ape** | — |
+| **ape** | — | — | — | — | — | **ape** | **ape** | **ape** |
 | **apo** | cheese | **abo** | **abo** | **apo** | **abo** | **apo** | **apo** | **abo** |
 | **aponi** | lonely | **aboni** | **aboni** | **aponi** | **aboni** | **apön** | **apön** | **aboni**, **apen** |
-| **apule** | [0] mixes [1] | **abule** | **abule** | **afre** | **afre** | — | — | **abule** |
+| **apoqulun** | NOT -\> apo (any food except for cheese) | **aboqgolũ** | **abogolõ** | — | — | **apo'ulung** | **apohulung** | **abogolun** |
+| **apule** | [0] mixes [1] | **abule** | **abule** | **afre** | **afre** | **apul** | **apur** | **abule** |
 | **ela** | era; big time period | **ela** | **ela** | **era** | **era** | **ela** | **ela** | **ela** |
-| **enja** | [0] barks | **enna** | **eña** | **enja** | **eña** | — | — | **enya** |
+| **enja** | [0] barks | **enna** | **eña** | **enja** | **eña** | **enja** | **enja** | **enya** |
 | **enjaqiqi** | Canis familiaris ; dog | **ennaci** | **eñachi** | **enjahhi** | **eñakhi** | **enja'i'** | **enjahí** | **enjai** |
 | **enle** | [0] becomes [1] | *merged into **qo*** | — | — | — | **enle** | **enle** | **enle** |
 | **ewen** | afternoon (around 12-18) | **ewẽ** | **ewẽ** | **evee** | **evei** | **eweng** | **eveng** | **eweng** |
 | **ila** | day (24 hour period) | **ila** | **ila** | **ira** | **ira** | **ila** | **ila** | **ila** |
 | **ilan** | rock | **ilã** | **ilã** | **iraa** | **irå** | **ilang** | **ilang** | **ilan** |
 | **ilijun** | smell | **illũ** | **iyõ** | **irijn** | **iriyn** | — | — | **ilyun** |
-| **inu** | horse | **inu** | **inu** | **inu** | **inu** | — | — | **inu** |
-| **jaja** | [0] laughs | **jaja** | **yaya** | **jaja** | **yaya** | — | — | **jaja** |
+| **imanqo** | -\> iqemanlenqoqon | **imaqqo** | **imaho** | **imâqô** | **imaqo** | **imango** | **imango** | **imaro**, **imango** |
+| **inu** | horse | **inu** | **inu** | **inu** | **inu** | **inu** | **inu** | **inu** |
+| **jaja** | [0] laughs | **jaja** | **yaya** | **jaja** | **yaya** | **jazha** | **jazha** | **jaja** |
 | **jama** | [0] goes away | **jama** | **yama** | **jama** | **yama** | **jama** | **jama** | **jama** |
 | **janju** | night (around 00-06) | **jannu** | **yañu** | **janju** | **yañu** | **janju** | **janju** | **janju** |
 | **janku** | black | **jakku** | **yawu** | **jakhu** | **yakhu** | **janggu** | **jagu** | **jagu** |
@@ -53,27 +56,34 @@ Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a
 | **kalo** | old | **kalo** | **kalo** | **karo** | **karo** | **kalo** | **kalo** | **kalo** |
 | **kama** | [0] comes | **kama** | **kama** | **kama** | **kama** | **kama** | **kama** | **kama** |
 | **kamo** | city, town | **kamo** | **kamo** | **kamo** | **kamo** | — | — | **kamo** |
+| **kanu** | meat, flesh | **kanu** | **kanu** | **kanu** | **kanu** | **kanu** | **kanu** | **kanu** |
 | **kasopilu** | [0] is homesick | **kasobilu** | **kazobilu** | **kahopru** | **kahopru** | **kazöpil** | **kazöpir** | **kazopil** |
 | **kasote** | home | **kasode** | **kazode** | **kahotse** | **kahoze** | **kazot** | **kazot** | **kasode**, **kazot** |
 | **kela** | [0] writes [1] | **sela** | **sela** | **kera** | **kera** | — | — | **sela** |
+| **kema** | hair, fur | **sema** | **sema** | **kema** | **kema** | **kema** | **kema** | **kema** |
 | **kenwi** | prime number | **senwi** | **senwi** | **kenvi** | **kenvi** | **kenü** | **kenü** | **keni** |
 | **kikota** | [0] jumps | **coda** | **choda** | **chikota** | **shigoda** | **kikota** | **kikota** | **choda**, **kikota** |
+| **kison** | sharp | **sssõ** | **shõ** | **chihoo** | **shihou** | **kizong** | **kizong** | **kizong** |
 | **kiwa** | gold | **sswa** | **shwa** | **chiva** | **shiva** | **kiwa** | **kiva** | **shwa**, **kiwa** |
 | **koli** | snow | **koli** | **koli** | **kori** | **kori** | **köli** | **köli** | **koli** |
 | **kolo** | white | **kolo** | **kolo** | **koro** | **koro** | **kolo** | **kolo** | **kolo** |
 | **kolu** | cold | **kolu** | **kolu** | **koru** | **koru** | **kolu** | **kolu** | **kolu** |
 | **kolun** | ice | **kolũ** | **kolõ** | **korn** | **korn** | **kolung** | **kolung** | **kolung** |
-| **kopa** | head | **koba** | **koba** | **kopa** | **koba** | — | — | **koba** |
+| **kopa** | head | **koba** | **koba** | **kopa** | **koba** | **kopa** | **kopa** | **koba** |
 | **koqe** | — | — | — | — | — | **ko'e** | **kohe** | **koke** |
+| **kosa** | brave, bold | **kosa** | **koza** | **koha** | **koha** | **koza** | **koza** | **koza** |
 | **kujano** | [0] doesn’t hear [1] | **kujano** | **kuyano** | **kujano** | **kuyano** | **kuzhano** | **kuzhano** | **kujano** |
 | **kuli** | [0] hears [1] | **kuli** | **kuli** | **kuri** | **kuri** | **küli** | **küli** | **kuli** |
 | **kusinka** | fear | **kssga** | **shga** | **kuhkha** | **kuhkha** | **küzhingga** | **küzhiga** | **kushga** |
-| **lami** | friend | **lami** | **lami** | **lami** | **lami** | — | — | **lami** |
-| **lanpuse** | [0] doesn’t sleep | **labse** | **lapse** | **lafhe** | **lafhe** | **lambus** | **labus** | **lambus** |
+| **laku** | milk | **lagu** | **lagu** | **laku** | **lagu** | **laku** | **laku** | **laku** |
+| **lala** | punctuation period | **lala** | **lala** | **lara** | **lara** | **lala** | **lala** | **lala** |
+| **lami** | friend | **lami** | **lami** | **lami** | **lami** | **lami** | **lami** | **lami** |
+| **lanpuse** | [0] doesn’t sleep | **labse** | **lapse** | **lafhe** | **lafhe** | **lambus** | **labus** | **labis**, **lambus** |
 | **lanta** | broom witch connotation | **latta** | **lara** | Ø | Ø | — | — | — |
 | **lantapuke** | [0] flies on a broom | **lattabuse** | Ø | **lathafke** | **lathafke** | **landapuk** | Ø | — |
 | **lanunsika** | kid | **lanunsska** | **lanunshka** | **lanunska** | **lanunska** | — | — | **lanunshka** |
 | **lapi** | [0] loves [1] | **labi** | **labi** | **lapi** | **labi** | **lapi** | **lapi** | **labi** |
+| **lawa** | [0] washes, cleans [1] | **lawa** | **lawa** | **lava** | **lava** | **lawa** | **lava** | **lawa** |
 | **lejo** | happy | **lejo** | **leyo** | **lejo** | **leyo** | **lezho** | **lezho** | **lejo** |
 | **leka** | [0] reads [1] | **lega** | **lega** | **leka** | **lega** | — | — | **lega** |
 | **lewa** | word | **lewa** | **lewa** | **leva** | **leva** | — | — | **lewa** |
@@ -82,27 +92,33 @@ Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a
 | **loke** | tree | **lose** | **loze** | **loke** | **loge** | **loke** | **loke** | **loke** |
 | **loki** | green | **loss** | **losh** | **lochi** | **loshi** | **löki** | **löki** | **loki** |
 | **lomi** | water | **lomi** | **lomi** | **lomi** | **lomi** | **lömi** | **lömi** | **lemi** |
-| **lomiqulun** | NOT -\> lomi (any drink except for water) | — | — | — | — | **lömi'ulung** | **lömihulung** | **lemiulun** |
+| **lomiqulun** | NOT -\> lomi (any drink except for water) | **lomeqgolũ** | **lomegolõ** | — | — | **lömi'ulung** | **lömihulung** | **lemigolun**, **lemiulun** |
 | **lomu** | [0] swims | **lomu** | **lomu** | **lomu** | **lomu** | **lomu** | **lomu** | **lomu** |
 | **lomuqiqi** | fish | **lomuci** | **lomuchi** | **lomuhhi** | **lomukhi** | **lomü'i'** | **lomühí** | **lomui** |
 | **lonqa** | [0] has/owns [1] | **loqqaa** | **lohá** | **lôqa** | **loqa** | **longa** | **longa** | **lo**, **longa** |
 | **losa** | rain | **losa** | **loza** | **loha** | **loha** | **loza** | **loza** | **loza** |
 | **lukon** | definite article | **lukõ** | **lukõ** | Ø | Ø | **lukong** | **lukong** | **lukon** |
 | **luna** | moon | **luna** | **luna** | **luna** | **luna** | **luna** | **luna** | **luna** |
-| **lupa** | slow | **luba** | **luba** | **lupa** | **luba** | — | — | **luba** |
-| **maka** | hand | **maga** | **maga** | **maka** | **maga** | — | — | **maga** |
+| **lupa** | slow | **luba** | **luba** | **lupa** | **luba** | **lupa** | **lupa** | **luba** |
+| **maka** | hand | **maga** | **maga** | **maka** | **maga** | **maka** | **maka** | **maga** |
 | **manlen** | hour | **manlẽ** | **manlẽ** | **manlee** | **manlei** | — | — | **manlen** |
 | **mawi** | mother | **mawi** | **mawi** | **mavi** | **mavi** | **mawi** | **mavi** | **mawi** |
 | **mela** | where | **mela** | **mela** | **mera** | **mera** | **mela** | **mela** | **mela** |
+| **meloki** | sweet | **meloss** | **melosh** | **merochi** | **meroshi** | **melök** | **melök** | **melosh** |
+| **melu** | dark | **melu** | **melu** | **meru** | **meru** | **melu** | **melu** | **melu** |
 | **meneka** | [0] guesses [1] | **menega** | **menega** | **meneka** | **menega** | — | — | — |
 | **menko** | [0] thinks | **mekko** | **mewo** | **mekho** | **mekho** | **menggo** | **mego** | **menggo** |
 | **milen** | star | **milẽ** | **milẽ** | **miree** | **mirei** | **mileng** | **mileng** | **milen** |
 | **miso** | fruit | **miso** | **mizo** | **miho** | **miho** | — | — | **miso** |
+| **moku** | mouth | **mogu** | **mogu** | **moku** | **mogu** | **moku** | **moku** | **moku** |
 | **mosa** | big | **mosa** | **moza** | **moha** | **moha** | **moza** | **moza** | **moza** |
 | **muni** | [0] drinks [1] | **muni** | **muni** | **muni** | **muni** | **müni** | **müni** | **muni** |
-| **mupaso** | [0] doesn’t eat [1] | **mubaso** | Ø | Ø | Ø | **mupazo** | **mupazo** | — |
+| **mupaso** | [0] doesn’t eat [1] | **mubaso** | **mubazo** | Ø | Ø | **mupazo** | **mupazo** | — |
 | **na** | rat, mouse | **na** | **na** | **na** | **na** | — | — | **na** |
+| **nanse** | punctuation comma | **nanse** | **nanse** | **nanse** | **nanse** | **nanze** | **nanze** | **nanze** |
 | **nasi** | new | **nass** | **nash** | **nahi** | **nahi** | **nazhi** | **nazhi** | **naji** |
+| **nasiwi** | younger sibling | **nasswi** | **nashwi** | **nahvi** | **nahvi** | **nazhiw** | **nazhiv** | **nashwi** |
+| **nawi** | ship, boat | **nawi** | **nawi** | **navi** | **navi** | **nawi** | **navi** | **nawi** |
 | **nena** | hot | **nena** | **nena** | **nena** | **nena** | **nena** | **nena** | **nena** |
 | **nesa** | name | **nesa** | **neza** | **neha** | **neha** | **neza** | **neza** | **neza** |
 | **nini** | [0] sleeps | **nini** | **nini** | **nini** | **nini** | **nini** | **nini** | **nini** |
@@ -111,32 +127,44 @@ Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a
 | **nokopi** | -\> *akinsi* | **nogobi** | **nogobi** | Ø | Ø | Ø | Ø | — |
 | **noman** | [0] says hi to [1] | **nomã** | **nomã** | **nomaa** | **nomå** | **nomang** | **nomang** | **noman** |
 | **ole** | — | — | — | — | — | **ole** | **ole** | **ole** |
+| **onsa** | punctuation question mark | **onsa** | **onsa** | **onsa** | **onsa** | **onza** | **onza** | **onza** |
 | **oqo** | — | — | — | — | — | **o'o** | **oho** | **oko** |
 | **oqon** | sound | **oqõ** | **okõ** | **ohoo** | **ohou** | **o'ong** | **ohong** | **ong** |
 | **osa** | — | — | — | — | — | **oza** | **oza** | **oza** |
+| **oson** | bone | **osõ** | **ozõ** | **oon** | **oun** | **ozong** | **ozong** | **oson** |
 | **paka** | idiot | **paga** | **paga** | **paka** | **paga** | — | — | **paka** |
-| **pano** | bread | **pano** | **pano** | **pano** | **pano** | — | — | **pano** |
+| **pano** | bread | **pano** | **pano** | **pano** | **pano** | **pano** | **fano** | **pano** |
 | **pasa** | [0] sees [1] | **pasa** | **paza** | **paa** | **på** | **paza** | **faza** | **paza** |
 | **paso** | [0] makes [1] | **paso** | **pazo** | **paho** | **paho** | **pazo** | **fazo** | **pazo** |
 | **pata** | [0] walks | **pada** | **pada** | **pata** | **pada** | **pata** | **fata** | **pada** |
-| **pela** | road, path | **pela** | **pela** | **pera** | **pera** | — | — | **pela** |
+| **peku** | foot, leg | **pegu** | **pegu** | **peku** | **pegu** | **peku** | **feku** | **peku** |
+| **pela** | road, path | **pela** | **pela** | **pera** | **pera** | **pela** | **fela** | **pela** |
 | **pelasa** | [0] pretends to [1] | **pelasa** | **pelaza** | **peraa** | **perå** | **pelaza** | **felaza** | **pelaza** |
+| **pelen** | skin, bark | **pelẽ** | **pelẽ** | **peree** | **perei** | **peleng** | **feleng** | **pelen** |
 | **pepen** | [0] hurts [1] | **pepẽ** | **pepẽ** | **pepee** | **pebei** | — | — | — |
 | **pesenusu** | childish penis | **pesens** | **pezens** | **peenuu** | **peinau** | Ø | Ø | — |
+| **pesu** | heavy | **pes** | **pes** | **pehu** | **pehu** | **pezu** | **fezu** | **pezu** |
 | **pilu** | sad | Ø | Ø | **piru** | **piru** | **pilu** | **filu** | — |
-| **pisa** | eye | **pisa** | **piza** | **piha** | **piha** | — | — | **pisa** |
+| **pisa** | eye | **pisa** | **piza** | **piha** | **piha** | **piza** | **fiza** | **pisa** |
+| **pontu** | bridge | **pottu** | **poru** | **pothu** | **pothu** | **pondu** | **fodu** | **pondu** |
+| **potan** | door, gate | **potã** | **potã** | **potaa** | **podå** | **potang** | **fotang** | **potan** |
 | **puka** | book | **puga** | **puga** | **fuka** | **fuga** | **puka** | **fuka** | **puga** |
 | **puke** | [0] flies | **puse** | **puze** | **fuke** | **fuge** | **puke** | **fuke** | **puke** |
 | **pukeqiqi** | Aves ; bird | **puseci** | **puzechi** | **fukehhi** | **fugekhi** | **puke'i'** | **fukehí** | **pukei** |
 | **pulu** | cloud | **pulu** | **pulu** | **furu** | **furu** | **pulu** | **fulu** | **pulu** |
 | **puno** | bad | **puno** | **puno** | **funo** | **funo** | **puno** | **funo** | **puno** |
+| **punowi** | enemy, rival | **punowi** | **punowi** | **funovi** | **funovi** | **punöw** | **funöv** | **punowi** |
 | **qasa** | evening (around 18-00) | **qaasa** | **káza** | **haa** | **hå** | **'aza** | **haza** | **haza** |
-| **qeluni** | [0] doesn’t speak, stays silent | **qeluni** | **keluni** | **herni** | **herni** | **'elün** | **helün** | — |
+| **qeluni** | [0] doesn’t speak, stays silent | **qeluni** | **keluni** | **herni** | **herni** | **'elün** | **helün** | **helun** |
+| **qila** | lightning | **qela** | **kela** | **hira** | **hira** | **'ila** | **hila** | **kela**, **hila** |
 | **qinkun** | — | — | — | — | — | **'inggung** | **higung** | — |
 | **qo** | [0] is [1] | **qo** | **ko** | **ho** | **ho** | **'o** | **ho** | **ho** |
-| **saka** | fast, quick | **saga** | **saga** | **saka** | **saga** | — | — | — |
-| **salo** | [0] gives [1] to [2] | **salo** | **salo** | **saro** | **saro** | — | — | **salo** |
+| **saka** | fast, quick | **saga** | **saga** | **saka** | **saga** | **saka** | **saka** | **saka** |
+| **saku** | sour | **sagu** | **sagu** | **saku** | **sagu** | **saku** | **saku** | **saku** |
+| **salo** | [0] gives [1] to [2] | **salo** | **salo** | **saro** | **saro** | **salo** | **salo** | **salo** |
+| **salu** | salt | **salu** | **salu** | **saru** | **saru** | **salu** | **salu** | **salu** |
 | **sama** | same | **sama** | **sama** | **sama** | **sama** | **sama** | **sama** | **sama** |
+| **sanku** | blood | **sakku** | **sawu** | **sakhu** | **sakhu** | **sanggu** | **sagu** | **sangu** |
 | **sapo** | red | **sabo** | **sabo** | **sapo** | **sabo** | **sapo** | **sapo** | **sapo** |
 | **sapon** | fire | **sapõ** | **sapõ** | **sapoo** | **sabou** | **sapong** | **sapong** | **sapong** |
 | **sasuke** | dream | **sasse** | **sashe** | — | — | **sazuk** | **sazuk** | **sazuk** |
@@ -148,10 +176,12 @@ Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a
 | **sinje** | mountain | **ssnne** | **shñe** | Ø | Ø | **shinje** | **shinje** | **shinje** |
 | **sipa** | father | **sspa** | **shpa** | **sipa** | **siba** | **shipa** | **shipa** | **shipa** |
 | **soma** | sun | **soma** | **soma** | **soma** | **soma** | **soma** | **soma** | **soma** |
+| **somi** | bright, light | **somi** | **somi** | **somi** | **somi** | **sömi** | **sömi** | **somi** |
 | **sona** | [0] knows [1] | **sona** | **sona** | **sona** | **sona** | **sona** | **sona** | **sona** |
 | **sonku** | song, music | **sokku** | **sowu** | **sokhu** | **sokhu** | **songgu** | **sogu** | **songgu** |
+| **sonkupa** | [0] sings | **sokkuba** | **sowuba** | **sokhpa** | **sokhpa** | **songgupa** | **sogupa** | **songupa** |
 | **suka** | [0] runs | **ska** | **ska** | **suka** | **suga** | **suka** | **suka** | **suka** |
-| **suli** | heart | **sli** | **sli** | **suri** | **suri** | — | — | **sli** |
+| **suli** | heart | **sli** | **sli** | **suri** | **suri** | **süli** | **süli** | **sli** |
 | **tala** | [0] says [1] | **tala** | **tala** | **tara** | **tara** | **tala** | **tala** | **tala** |
 | **tamo** | when | **tamo** | **tamo** | Ø | Ø | **tamo** | **tamo** | **tamo** |
 | **tano** | earth, ground, soil | **tano** | **tano** | **tano** | **tano** | **tano** | **tano** | **tano** |
@@ -160,9 +190,10 @@ Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a
 | **tapawali** | -\> *wali* | Ø | Ø | **tapavari** | **tabavari** | **tapawal** | **tapavar** | **tapa** |
 | **taqi** | cool | **taaqge** | **táge** | **tahi** | **tahi** | — | — | — |
 | **tekepesotusutu** | any sea animal | **tesebesotstu** | **tezebezotstu** | — | — | Ø | Ø | — |
+| **tekijawa** | [0] doesn’t know [1] | **tessawa** | **teshawa** | **tsechjava** | **zeshyava** | **tekizhawa** | **tekizhava** | — |
 | **tepetutuqulun** | NOT -\> tepetutu (any animal except for sea a… | **tebedudoqgolũ** | **tebedudogolõ** | — | — | Ø | Ø | — |
 | **tokeni** | [0] forgets [1] | **toseni** | **tozeni** | **tokeni** | **togeni** | **token** | **token** | **token** |
-| **tuko** | [0] takes, holds [1] | **tugo** | **tugo** | **tuko** | **tugo** | — | — | **tugo** |
+| **tuko** | [0] takes, holds [1] | **tugo** | **tugo** | **tuko** | **tugo** | **tuko** | **tuko** | **tugo** |
 | **tuni** | small | Ø | Ø | **tuni** | **tuni** | **tüni** | **tüni** | **tini** |
 | **tunwa** | indefinite article | **tunwa** | **tunwa** | Ø | Ø | **tunwa** | **tunva** | **tunwa** |
 | **ujunka** | Bos taurus | **ujukka** | **uyua** | **ujkha** | **uykha** | — | — | — |
@@ -176,8 +207,10 @@ Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a
 | **wali** | human, person | **wali** | **vali** | Ø | Ø | **wali** | **vali** | **wali** |
 | **wasi** | female (sex) | **wass** | **vash** | **vahi** | **vahi** | — | — | **wash** |
 | **welepi** | mushroom | **welebi** | **velebi** | **verepi** | **verebi** | — | — | — |
-| **wena** | money, wealth | **wena** | **vena** | **vena** | **vena** | — | — | **wena** |
+| **wena** | money, wealth | **wena** | **vena** | **vena** | **vena** | **öna** | **öna** | **wena** |
+| **wenasa** | [0] sells [1] | **wenasa** | **venaza** | **venaa** | **venå** | **önaza** | **önaza** | **wenasa** |
+| **wenatu** | [0] buys [1] | **wenadu** | **venadu** | **venatu** | **venadu** | **önat** | **önat** | **wenadu** |
 | **weneqe** | [0] steals [1] | **weneqge** | **venege** | **venehe** | **venehe** | — | — | — |
 | **wepa** | wind | **weba** | **veba** | **vepa** | **veba** | **öpa** | **öpa** | **wepa** |
-| **weqona** | [0] doesn’t have [1] | **weqgona** | **vegona** | **vehona** | **vehona** | **ö'ona** | **öhona** | **ona** |
+| **weqona** | [0] doesn’t have [1] | **weqgona** | **vegona** | **vehona** | **vehona** | **ö'ona** | **öhona** | **wegona**, **ona** |
 | **wili** | [0] cries | **wili** | **vili** | **viri** | **viri** | — | — | **wili** |

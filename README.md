@@ -14,3 +14,28 @@ See [index.md](index.md) for the full table of contents.
 - `part-3b/` — Part 3b, evolved from Part 2b ([sound changes & grammar](part-3b/grammar.md), [vocab](part-3b/vocab.md), [math & numbers](part-3b/math-and-numbers.md), [extra](part-3b/extra.md))
 - `part-3c/` — Part 3c, evolved from Part 2c ([sound changes & grammar](part-3c/grammar.md), [vocab](part-3c/vocab.md), [math & numbers](part-3c/math-and-numbers.md), [extra](part-3c/extra.md))
 - `part-3d/` — Part 3d, creole from Part 2a + Part 2c ([leveling & grammar](part-3d/grammar.md), [vocab](part-3d/vocab.md), [math & numbers](part-3d/math-and-numbers.md), [extra](part-3d/extra.md))
+
+## Cross-Family Guides & Reference
+
+- [history.md](history.md) — family tree diagram, chronology, typological comparison, and mutual intelligibility matrix
+- [idioms-and-contact.md](idioms-and-contact.md) — 12-hour `aje`/`aye` watch clash, math-culture idioms, and cross-branch loanword doublets
+- [binary-tallies.md](binary-tallies.md) — 8-bit binary spine numeral glyph system and regional epigraphic styles
+- [cognates.md](cognates.md) — auto-generated cognate table tracking Part 1 roots across all 8 varieties
+
+## Tooling (`tools/`)
+
+Zero-dependency Python 3 utilities driven directly by the live `SCA²` blocks and Markdown dictionaries:
+
+```bash
+# Evolve any Part 1 root across all branches (optionally with 2a/3a inflections)
+python3 tools/sca.py kasote enjaqiqi --pos noun
+
+# Convert integers or named constants across all 8 stages + render 8-bit tally glyphs
+python3 tools/numbers.py 7 48 100 pi
+
+# Audit cross-references, phonotactics, Markdown links, and SCA² consistency
+python3 tools/audit.py -v --show-warnings
+
+# Regenerate cognates.md after editing part-*/vocab.md
+python3 tools/cognates.py --write
+```
