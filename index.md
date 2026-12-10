@@ -47,6 +47,15 @@
   - [Numbers 2c](part-2c/math-and-numbers.md#numbers-2c)
 - [Extra 2c](part-2c/extra.md) (cultural divergence)
 
+## Part 2d *(Steppe / Oasis)*
+
+- [Sound Changes, Orthography, and Grammar](part-2d/grammar.md)
+- [Vocab 2d](part-2d/vocab.md)
+- [Math and Numbers 2d](part-2d/math-and-numbers.md)
+  - [Math 2d](part-2d/math-and-numbers.md#math-2d)
+  - [Numbers 2d](part-2d/math-and-numbers.md#numbers-2d)
+- [Extra 2d](part-2d/extra.md) (steppe & star-caravan culture)
+
 ## Part 3a *(from Part 2a)*
 
 - [Sound Changes, Orthography, and Grammar](part-3a/grammar.md)
@@ -82,3 +91,21 @@
   - [Math 3d](part-3d/math-and-numbers.md#math-3d-creole)
   - [Numbers 3d](part-3d/math-and-numbers.md#numbers-3d-creole)
 - [Extra 3d](part-3d/extra.md) (harbor culture & doublets)
+
+## Part 3e *(from Part 2d)*
+
+- [Sound Changes, Orthography, and Grammar](part-3e/grammar.md)
+- [Vocab 3e](part-3e/vocab.md)
+- [Math and Numbers 3e](part-3e/math-and-numbers.md)
+  - [Math 3e](part-3e/math-and-numbers.md#math-3e)
+  - [Numbers 3e](part-3e/math-and-numbers.md#numbers-3e)
+- [Extra 3e](part-3e/extra.md) (oasis observatories & classifiers)
+
+## Part 3f *(Valley-Pass Mixed, from Part 2a + Part 2b)*
+
+- [Phonological Leveling, Orthography, and Grammar](part-3f/grammar.md)
+- [Vocab 3f](part-3f/vocab.md)
+- [Math and Numbers 3f](part-3f/math-and-numbers.md)
+  - [Math 3f](part-3f/math-and-numbers.md#math-3f-valley-pass-mixed)
+  - [Numbers 3f](part-3f/math-and-numbers.md#numbers-3f-valley-pass-mixed)
+- [Extra 3f](part-3f/extra.md) (valley-pass markets & double-clock watches)

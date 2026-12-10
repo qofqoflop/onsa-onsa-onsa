@@ -1,11 +1,11 @@
 # Rosetta Text: *The First House Zero (`iwinwa`)*
 
-This 8-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
+This 11-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
 
-The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all eight stages of the **onsa onsa onsa** family:
-- **Syntax & alignment:** bracketed V-first (`1`, `2b`) → VSO ergative (`2a`) → split-ergative VSO (`3a`) → head-final SOV with evidentiality (`3b`) → SVO (`2c`) → SVO with differential object marking (`3c`) → analytic SVO with serial verbs (`3d`).
-- **Time-of-day shifts:** `janju`/`aje` (`1`) vs. `-6h` `aye`/`ewẽ` (`2a`/`3a`) vs. `+6h` `hå`/`yañu` (`2b`/`3b`) vs. solar `janju`/`azhe` (`2c`/`3c`/`3d`).
-- **Habitual aspect:** unmarked (`1`), `V + loqqaa` (`2a`), `lo-` prefix (`3a`), full reduplication (`2b`), `CV-` reduplication (`3b`), `sama + V` (`2c`/`3c`), `lo + V` (`3d`).
+The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all eleven stages of the **onsa onsa onsa** family:
+- **Syntax & alignment:** bracketed V-first (`1`, `2b`) → VSO ergative (`2a`) → split-ergative VSO (`3a`) → head-final SOV with evidentiality (`3b`) → SVO (`2c`) → SVO with DOM (`3c`) → tonal VOS symmetrical voice (`2d`, `3e`) → analytic SVO creole (`3d`) → mixed SOV/evidential trade tongue (`3f`).
+- **Time-of-day shifts:** `janju`/`aje` (`1`) vs. `-6h` `aye`/`ewẽ` (`2a`/`3a`) vs. `+6h` `hå`/`yañu` (`2b`/`3b`) vs. solar `janju`/`azhe` (`2c`/`3c`/`3d`) vs. `-3h` star-watch `dzàyu`/`aye` (`2d`/`3e`) vs. double-clock `lunaje`/`ewenja` (`3f`).
+- **Habitual aspect:** unmarked (`1`), `V + loqqaa` (`2a`), `lo-` prefix (`3a`), full reduplication (`2b`), `CV-` reduplication (`3b`), `sama + V` (`2c`/`3c`), `themò + V` (`2d`/`3e`), `lo + V` (`3d`), redup./`lo-` (`3f`).
 - **Signature quirks:** binary prime `7` vs. `0`, 3 a.m. clatter (`imanqo`), suppletive negative verbs (`lanpuse`), 5-slot pronouns, `-qulun` complement nouns (`lomiqulun`), and spoken punctuation (`onsa`, `lala`).
 
 ---
@@ -171,6 +171,56 @@ The seven sentences are designed to showcase the major grammatical, phonological
 
 ---
 
+## 9. Part 2d *(Steppe Caravans — 3 Tones, VOS Proto-Symmetrical Voice)*
+
+> **[1]** rógá'à pi kiwa òwi kasothe è mosa ò bari è úgí'e kèwi, era è karo.  
+> **[2]** themò ràbushé'à zàju ò ó'o, òwi themò kurí'à pi imágo ò ó'o.  
+> **[3]** soná'à pi [urù paso pi ó'o rejo ò kiwa] ò ó'o, òwi tará'à pi rami ò ó'o: “'ó pi pesu ò kasothe oré'eshì; zamafo ò ore.”  
+> **[4]** tará'à ò ugà: “àbushí'awi pi bena osá'eshì ò osa, òsa?”  
+> **[5]** sarothú'à pi ó'o pi bari è rishe aje ò kiwa ó'ó'eshì, òwi zógesá'à pi iwìwa ò ó'o.  
+> **[6]** pathá'à pera shìje ò ó'o, muni pi romi urù romí'urù ò ó'o, òwi shixe pi pano ò ó'o.  
+> **[7]** sona pi ó'o ò bari è ruxò: 'ó pi iwìwa è ejo ò ó'o, òwi 'ó pi rejo ò ó'o. rara!
+
+**Notes & gloss highlights:**
+- **VOS & proto-symmetrical voice:** the promoted pivot always appears clause-finally after **`ò`** (`< on`). Notice `[5]` uses **Patient Voice (`sarothú'à`)** to promote the gift (`ò kiwa ó'ó'eshì`, “their gold”) into the final pivot!
+- **3-tone system:** high tone (`á é í ó ú` `< q`), mid (unmarked), low (`à è ì ò ù` `< coda n`).
+- **Habitual `themò` (`[2]`):** `themò ràbushé'à` (“habitually kept star-watch”).
+
+---
+
+## 10. Part 3e *(Oasis Federations — 4 Tones, 4-Way Symmetrical Voice & Classifiers)*
+
+> **[1]** rógâ pi kiva òvi eyo ka kazodhe è moza ò eyo ba bari è úgîe kèvi, era è karo.  
+> **[2]** themò ràbuzhêâ dzàyu ò ôo, òvi themò kurîâ pi imágo ò ôo.  
+> **[3]** sonâ pi [urù pazo pi ôo reyo ò kiva] ò ôo, òvi tarâ pi rami ò ôo: “ó pi pezu ò kazodhe orêzhì; dzamavo ò ore.”  
+> **[4]** tarâ ò ugà: “àbuzhîâvi pi bena ozâzhì ò oza, òza?”  
+> **[5]** sarodhûâ pi ôo pi bari è rizhe aye ò kiva ôôzhì, òvi dzógezâ pi ivìva ò ôo.  
+> **[6]** padhâ eyo pe pera shìye ò ôo, muni pi romi urù romîurù ò ôo, òvi shihe pi pano ò ôo.  
+> **[7]** sona pi ôo ò bari è ruhò: ó pi ivìva è eyo ò ôo, òvi ó pi reyo ò ôo. rara!
+
+**Notes & gloss highlights:**
+- **4 tones including Falling (`â ê î ô û`):** past `-â` and coalesced glottal stops produce falling-tone contours (`rógâ`, `sonâ`, `úgîe`, `sarodhûâ`).
+- **Obligatory numeral classifiers:** `eyo ka kazodhe` (`ka` shelter classifier, `[1]`), `eyo ba bari` (`ba` human classifier, `[1]`), `eyo pe pera` (`pe` linear road classifier, `[6]`).
+- **Oasis courtesy via Patient Voice (`[5]`):** presenting the gift uses Patient Voice **`sarodhûâ`** to spotlight `ò kiva ôôzhì`.
+
+---
+
+## 11. Part 3f *(Valley-Pass Mixed `kamo-onsa` — SOV + Evidential `oo` + Double-Clock)*
+
+> **[1]** karo ki ela, lenohe ki senwi ki walibi shwa onvi moza ki kasode pi lokha-haa meneka.  
+> **[2]** lunaje, oho lafhe-lafhe-haa onvi imakho pi paa-haa.  
+> **[3]** oho shwa oho pi lejo paho uruu paa-haa, onvi lami pi tara-haa: “oreehii ki kasode pes ho oo; ore pata-po oo.”  
+> **[4]** ukhaa tara-haa: “osa osaehii ki wena pi afhi-avi, onsa!”  
+> **[5]** ewenja, oho ohoehii ki shwa pi lise ki wali pi saro-haa, onvi oho ivnva pi jokheha-haa.  
+> **[6]** oho pela onvi jejaa pi pata-haa; oho lomegolun pi uruu muni-haa, onvi pano pi sike-haa.  
+> **[7]** lukon wali oho pi paa oo: oho ejo ki ivnva ho oo, onvi oho aponi onvi lejo ho oo. lara!
+
+**Notes & gloss highlights:**
+- **Mixed-language split:** `2b` supplies the **SOV frame, `mod ki noun` modifiers, verbs (`lokha`, `lafhe`, `saro`, `pata`, `sike`), and evidential `oo` / `meneka`**, while `2a` supplies **urban nouns (`walibi`, `shwa`, `kasode`, `wena`, `lomegolun`) and optional `-bi` contract ergative** (`[1]`).
+- **Double-clock compounds:** **`lunaje`** (“moon-aje”, 00–06 night, `[2]`) and **`ewenja`** (06–12 morning, `[5]`) prevent any 12-hour lowland/highland confusion!
+
+---
+
 ## Side-by-Side Spotlight: Sentence 5 (*“At dawn, they gave away their wealth and adopted Zero”*)
 
 | Stage | Sentence 5 | Notable Grammatical Shift |
@@ -179,7 +229,10 @@ The seven sentences are designed to showcase the major grammatical, phonological
 | **Part 2a** | `saloqgaa eweppi oqgobi sswaaqõ waleqõ lise, onwi joqqesaaqgaa oqgobi iwinwaaqõ.` | VSO, ergative `-bi`/`-ppi` + absolutive `-qõ`, `-6h` `ewẽ` = morning |
 | **Part 2b** | `saroqenhaa e janju pi oho pi vena en ohohii ki pi tapa en vehona ki on, onvi jôqêhahaa e oho pi ivnva on.` | Conservative syntax, `+6h` `janju` = morning, `vehona` = poor |
 | **Part 2c** | `azhe, o'o salo'ang pi kiwa o'o'ezing pi tapawal, onü o'o jongeza'ang pi iwinwa.` | SVO with `pi` object marker, solar `azhe` = dawn |
+| **Part 2d** | `sarothú'à pi ó'o pi bari è rishe aje ò kiwa ó'ó'eshì, òwi zógesá'à pi iwìwa ò ó'o.` | 3 tones, VOS Patient Voice (`-thu`) promoting gift to `ò`-pivot |
 | **Part 3a** | `salogá ewevi ogobi shwákõ valekõ lize, onwi yohezágá ogobi iwinwákõ.` | Split-ergative past (`ewevi` Class II, `ogobi` Class I), `-6h` `ewẽ` |
 | **Part 3b** | `yañu, oho ohoehai ki vena pi vehona ki taba pi saro-hå, onvi oho ivnva pi yoqeha-hå.` | Head-final SOV, prenominal `ki`, `+6h` `yañu` = morning |
 | **Part 3c** | `azhe, oho salo-hang fi kiva ohohezing fi tapavar, onü oho jongeza-hang fi ivinva.` | SVO + DOM `fi` on definite objects, solar `azhe` = dawn |
 | **Part 3d** | `aje, oko ka tugo shwa ezin oko salo wali tapa, onwi oko ka jongeza iwinwa.` | Analytic SVO, benefactive SVC `tugo ... salo`, pluralizer `tapa` |
+| **Part 3e** | `sarodhûâ pi ôo pi bari è rizhe aye ò kiva ôôzhì, òvi dzógezâ pi ivìva ò ôo.` | 4 tones (falling `ûâ`), 4-way symmetrical voice, `-3h` `aye` = dawn |
+| **Part 3f** | `ewenja, oho ohoehii ki shwa pi lise ki wali pi saro-haa, onvi oho ivnva pi jokheha-haa.` | Mixed SOV (`2b` verbs + `2a` nouns), double-clock `ewenja` = morning |

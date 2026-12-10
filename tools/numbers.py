@@ -11,11 +11,11 @@ from pathlib import Path
 
 from sca import ROOT
 
-PARTS = ["part-1", "part-2a", "part-2b", "part-2c", "part-3a", "part-3b", "part-3c", "part-3d"]
+PARTS = ["part-1", "part-2a", "part-2b", "part-2c", "part-2d", "part-3a", "part-3b", "part-3c", "part-3d", "part-3e", "part-3f"]
 
 # Power-of-two tables parsed straight from part-*/math-and-numbers.md
-POW_RE = re.compile(r"^([a-z'áéíóúűőãẽĩõũåâêôüö]+):?\s+2\^(\d+)(?:\s+\\-\\>\s+([a-z]+))?\s*$")
-ZERO_RE = re.compile(r"^([a-z'áéíóúűőãẽĩõũåâêôüö]+):\s+0\s*$")
+POW_RE = re.compile(r"^([a-z'áéíóúàèìòùâêîôûűőãẽĩõũåüö]+):?\s+2\^(\d+)(?:\s+\\-\\>\s+([a-z'áéíóúàèìòùâêîôû]+))?\s*$")
+ZERO_RE = re.compile(r"^([a-z'áéíóúàèìòùâêîôûűőãẽĩõũåüö]+):\s+0\s*$")
 LIST_ENTRY_RE = re.compile(r"^\*\s+(?:\*\*)?([^*\[\]]+?)(?:\*\*)?(?:\s+\[[^\]]+\]\([^)]+\)\s*(?:\*\*[^*]+\*\*)?)?\s+([a-z'áéíóúűőãẽĩõũåâêôüö -]+?)\s*$")
 
 
@@ -105,7 +105,7 @@ def compose_integer(part: str, n: int, zero: str, powers: dict[int, tuple[str, s
         return lookup[key]
     if n < 0:
         pos = compose_integer(part, -n, zero, powers, lookup)
-        neg_word = {"part-1": "neka", "part-2a": "nega", "part-2b": "neka", "part-2c": "neka", "part-3a": "nega", "part-3b": "nega", "part-3c": "neka", "part-3d": "nega"}[part]
+        neg_word = {"part-1": "neka", "part-2a": "nega", "part-2b": "neka", "part-2c": "neka", "part-2d": "nexa", "part-3a": "nega", "part-3b": "nega", "part-3c": "neka", "part-3d": "nega", "part-3e": "neha", "part-3f": "neka"}[part]
         return f"{neg_word} {pos}"
     if n == 0:
         return zero
@@ -241,6 +241,10 @@ def convert(query: str) -> None:
             extra = f"  [Noble title: kenü {form}]"
         elif part == "part-3b" and int_val is not None and is_prime(int_val):
             extra = "  [kenvi — auspicious prime clan]"
+        elif part == "part-3e" and int_val is not None and int_val > 0:
+            extra = f"  [with abstract classifier: {form} zo]"
+        elif part == "part-3f" and int_val == 48:
+            extra = "  [market bale/crate: swe]"
         print(f"  {part:7s}: {form}{extra}")
 
     if int_val is not None and -255 <= int_val <= 65535:

@@ -1,6 +1,6 @@
 # onsa onsa onsa
 
-Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages (Part 2a–2c and Part 3a–3d). All varieties use Latin-script orthographies.
+Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages (Part 2a–2d and Part 3a–3f). All varieties use Latin-script orthographies.
 
 See [index.md](index.md) for the full table of contents.
 
@@ -10,18 +10,21 @@ See [index.md](index.md) for the full table of contents.
 - `part-2a/` — Part 2a ([sound changes & grammar](part-2a/grammar.md), [vocab](part-2a/vocab.md), [math & numbers](part-2a/math-and-numbers.md), [extra](part-2a/extra.md))
 - `part-2b/` — Part 2b ([sound changes & grammar](part-2b/grammar.md), [vocab](part-2b/vocab.md), [math & numbers](part-2b/math-and-numbers.md), [extra](part-2b/extra.md))
 - `part-2c/` — Part 2c ([sound changes & grammar](part-2c/grammar.md), [vocab](part-2c/vocab.md), [math & numbers](part-2c/math-and-numbers.md), [extra](part-2c/extra.md))
+- `part-2d/` — Part 2d, tonal steppe/oasis branch ([sound changes & grammar](part-2d/grammar.md), [vocab](part-2d/vocab.md), [math & numbers](part-2d/math-and-numbers.md), [extra](part-2d/extra.md))
 - `part-3a/` — Part 3a, evolved from Part 2a ([sound changes & grammar](part-3a/grammar.md), [vocab](part-3a/vocab.md), [math & numbers](part-3a/math-and-numbers.md), [extra](part-3a/extra.md))
 - `part-3b/` — Part 3b, evolved from Part 2b ([sound changes & grammar](part-3b/grammar.md), [vocab](part-3b/vocab.md), [math & numbers](part-3b/math-and-numbers.md), [extra](part-3b/extra.md))
 - `part-3c/` — Part 3c, evolved from Part 2c ([sound changes & grammar](part-3c/grammar.md), [vocab](part-3c/vocab.md), [math & numbers](part-3c/math-and-numbers.md), [extra](part-3c/extra.md))
-- `part-3d/` — Part 3d, creole from Part 2a + Part 2c ([leveling & grammar](part-3d/grammar.md), [vocab](part-3d/vocab.md), [math & numbers](part-3d/math-and-numbers.md), [extra](part-3d/extra.md))
+- `part-3d/` — Part 3d, harbor creole from Part 2a + Part 2c ([leveling & grammar](part-3d/grammar.md), [vocab](part-3d/vocab.md), [math & numbers](part-3d/math-and-numbers.md), [extra](part-3d/extra.md))
+- `part-3e/` — Part 3e, evolved from Part 2d with symmetrical voice & classifiers ([sound changes & grammar](part-3e/grammar.md), [vocab](part-3e/vocab.md), [math & numbers](part-3e/math-and-numbers.md), [extra](part-3e/extra.md))
+- `part-3f/` — Part 3f, valley-pass mixed language from Part 2a + Part 2b ([leveling & grammar](part-3f/grammar.md), [vocab](part-3f/vocab.md), [math & numbers](part-3f/math-and-numbers.md), [extra](part-3f/extra.md))
 
 ## Cross-Family Guides & Reference
 
-- [rosetta-iwinwa.md](rosetta-iwinwa.md) — 8-way parallel Rosetta text (*The First House Zero*) with interlinear notes across all stages
+- [rosetta-iwinwa.md](rosetta-iwinwa.md) — 11-way parallel Rosetta text (*The First House Zero*) with interlinear notes across all stages
 - [history.md](history.md) — family tree diagram, chronology, typological comparison, and mutual intelligibility matrix
 - [idioms-and-contact.md](idioms-and-contact.md) — 12-hour `aje`/`aye` watch clash, math-culture idioms, and cross-branch loanword doublets
 - [binary-tallies.md](binary-tallies.md) — 8-bit binary spine numeral glyph system and regional epigraphic styles
-- [cognates.md](cognates.md) — auto-generated cognate table tracking Part 1 roots across all 8 varieties
+- [cognates.md](cognates.md) — auto-generated cognate table tracking Part 1 roots across all 11 varieties
 
 ## Tooling (`tools/`)
 

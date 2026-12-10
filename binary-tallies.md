@@ -63,3 +63,5 @@ Each glyph encodes **one byte (`0`–`255`)** on a vertical spine (`│`) divide
 | **Part 3b** *(Highland)* | Chisel notches on cedar & slate (`kera`, `fuga`) | Angular V-notches cut directly into wooden tally-staves and clan boundary stones—favoring compact binary words over long analytic strings. |
 | **Part 3c** *(Maritime)* | Wax seals & stamped brass on ship charters (`fuka`) | Circular compass-rose seals around the spine; prime-number aristocratic houses (**kenü**) add a top star above the spine. |
 | **Part 3d** *(Harbor Creole)* | White chalk on wharves & shipping crates | Fast freehand spines; a diagonal slash through the `48` glyph (`swe`) counts whole crates, followed by loose remainder units. |
+| **Part 3e** *(Oasis Federation)* | Engraved brass astrolabe rings & star-tablets | Radial spine glyphs paired with classifier dots (`ba`/`rà`/`ro`/`pe`/`ka`/`zo`), used to index prime constellations and desert caravan manifests. |
+| **Part 3f** *(Valley-Pass Mixed)* | Split cedar tally-staves with inked wax seals | Hybrid market tallies: highland `2b` chisel-notches on the left half of the stave paired with lowland `2a` ink contract seals on the right. |

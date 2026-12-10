@@ -28,7 +28,7 @@ def _extract_gloss(definition: str) -> str:
 def build_cognates_md(root: Path = ROOT) -> str:
     vocabs = {p: parse_vocab(root / p / "vocab.md") for p in PARTS}
 
-    # Index Part 3d entries back to their 2a / 2c parents
+    # Index Part 3d (2a+2c) and Part 3f (2a+2b) entries back to their parents
     p3d_by_2a: dict[str, list[str]] = {}
     p3d_by_2c: dict[str, list[str]] = {}
     for hw3d, ent3d in vocabs["part-3d"].items():
@@ -42,7 +42,20 @@ def build_cognates_md(root: Path = ROOT) -> str:
             p3d_by_2a.setdefault(m.group(1), []).append(hw3d)
             p3d_by_2c.setdefault(m.group(1), []).append(hw3d)
 
-    rows: list[tuple[str, str, str, str, str, str, str, str, str]] = []
+    p3f_by_2a: dict[str, list[str]] = {}
+    p3f_by_2b: dict[str, list[str]] = {}
+    for hw3f, ent3f in vocabs["part-3f"].items():
+        if not ent3f.from_3d:
+            continue
+        for m in re.finditer(r"2a\s+\*([^*]+)\*", ent3f.from_3d):
+            p3f_by_2a.setdefault(m.group(1), []).append(hw3f)
+        for m in re.finditer(r"2b\s+\*([^*]+)\*", ent3f.from_3d):
+            p3f_by_2b.setdefault(m.group(1), []).append(hw3f)
+        for m in re.finditer(r"2a/2b\s+\*([^*]+)\*", ent3f.from_3d):
+            p3f_by_2a.setdefault(m.group(1), []).append(hw3f)
+            p3f_by_2b.setdefault(m.group(1), []).append(hw3f)
+
+    rows: list[tuple[str, ...]] = []
     for hw1 in sorted(vocabs["part-1"].keys(), key=lambda x: x.lstrip("-")):
         ent1 = vocabs["part-1"][hw1]
         if not ent1.part_refs:
@@ -51,34 +64,24 @@ def build_cognates_md(root: Path = ROOT) -> str:
         r2a = ent1.part_refs.get("2a", "—")
         r2b = ent1.part_refs.get("2b", "—")
         r2c = ent1.part_refs.get("2c", "—")
+        r2d = ent1.part_refs.get("2d", "—")
 
-        r3a = "—"
-        if r2a in vocabs["part-2a"]:
-            r3a = vocabs["part-2a"][r2a].part_refs.get("3a", "—")
-        elif r2a == "Ø":
-            r3a = "Ø"
+        r3a = vocabs["part-2a"][r2a].part_refs.get("3a", "—") if r2a in vocabs["part-2a"] else ("Ø" if r2a == "Ø" else "—")
+        r3b = vocabs["part-2b"][r2b].part_refs.get("3b", "—") if r2b in vocabs["part-2b"] else ("Ø" if r2b == "Ø" else "—")
+        r3c = vocabs["part-2c"][r2c].part_refs.get("3c", "—") if r2c in vocabs["part-2c"] else ("Ø" if r2c == "Ø" else "—")
+        r3e = vocabs["part-2d"][r2d].part_refs.get("3e", "—") if r2d in vocabs["part-2d"] else ("Ø" if r2d == "Ø" else "—")
 
-        r3b = "—"
-        if r2b in vocabs["part-2b"]:
-            r3b = vocabs["part-2b"][r2b].part_refs.get("3b", "—")
-        elif r2b == "Ø":
-            r3b = "Ø"
-
-        r3c = "—"
-        if r2c in vocabs["part-2c"]:
-            r3c = vocabs["part-2c"][r2c].part_refs.get("3c", "—")
-        elif r2c == "Ø":
-            r3c = "Ø"
-
-        # Gather any 3d reflexes linked from 2a or 2c (including doublets!)
         d3_forms: list[str] = []
-        for f in p3d_by_2a.get(r2a, []):
-            if f not in d3_forms:
-                d3_forms.append(f)
-        for f in p3d_by_2c.get(r2c, []):
+        for f in p3d_by_2a.get(r2a, []) + p3d_by_2c.get(r2c, []):
             if f not in d3_forms:
                 d3_forms.append(f)
         r3d = ", ".join(f"**{w}**" for w in d3_forms) if d3_forms else "—"
+
+        f3_forms: list[str] = []
+        for f in p3f_by_2a.get(r2a, []) + p3f_by_2b.get(r2b, []):
+            if f not in f3_forms:
+                f3_forms.append(f)
+        r3f = ", ".join(f"**{w}**" for w in f3_forms) if f3_forms else "—"
 
         def fmt(val: str) -> str:
             if val in ("—", "Ø"):
@@ -88,7 +91,7 @@ def build_cognates_md(root: Path = ROOT) -> str:
             return f"**{val}**"
 
         gloss = _extract_gloss(ent1.definition)
-        rows.append((f"**{hw1}**", gloss, fmt(r2a), fmt(r3a), fmt(r2b), fmt(r3b), fmt(r2c), fmt(r3c), r3d))
+        rows.append((f"**{hw1}**", gloss, fmt(r2a), fmt(r3a), fmt(r2b), fmt(r3b), fmt(r2c), fmt(r3c), fmt(r2d), fmt(r3e), r3d, r3f))
 
     # Count unique evolved reflexes per column
     def count_present(col_idx: int) -> int:
@@ -106,7 +109,7 @@ def build_cognates_md(root: Path = ROOT) -> str:
         "",
         "Auto-generated from `part-*/vocab.md` via `python3 tools/cognates.py --write`.",
         "",
-        "Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a`, `2b → 3b`, `2c → 3c`) and the harbor creole (**Part 3d**, showing semantic doublets when both `2a` and `2c` reflexes survived).",
+        "Each row tracks a **Part 1** root across all four daughter branches (`2a → 3a`, `2b → 3b`, `2c → 3c`, `2d → 3e`) and the two contact languages (**Part 3d** harbor creole `2a+2c` and **Part 3f** valley-pass mixed language `2a+2b`, showing semantic doublets when both parents survived).",
         "",
         "## Coverage Summary",
         "",
@@ -119,12 +122,15 @@ def build_cognates_md(root: Path = ROOT) -> str:
         f"| **Part 3b** | {count_present(5)} | {sum(1 for e in vocabs['part-3b'].values() if not e.see_target)} |",
         f"| **Part 2c** | {count_present(6)} | {sum(1 for e in vocabs['part-2c'].values() if not e.see_target)} |",
         f"| **Part 3c** | {count_present(7)} | {sum(1 for e in vocabs['part-3c'].values() if not e.see_target)} |",
-        f"| **Part 3d** *(Creole)* | {count_present(8)} | {sum(1 for e in vocabs['part-3d'].values() if not e.see_target)} |",
+        f"| **Part 2d** | {count_present(8)} | {sum(1 for e in vocabs['part-2d'].values() if not e.see_target)} |",
+        f"| **Part 3e** | {count_present(9)} | {sum(1 for e in vocabs['part-3e'].values() if not e.see_target)} |",
+        f"| **Part 3d** *(Creole 2a+2c)* | {count_present(10)} | {sum(1 for e in vocabs['part-3d'].values() if not e.see_target)} |",
+        f"| **Part 3f** *(Mixed 2a+2b)* | {count_present(11)} | {sum(1 for e in vocabs['part-3f'].values() if not e.see_target)} |",
         "",
         "## Cognate Sets",
         "",
-        "| Part 1 | Gloss (Part 1) | 2a | 3a | 2b | 3b | 2c | 3c | 3d *(Creole)* |",
-        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
+        "| Part 1 | Gloss (Part 1) | 2a | 3a | 2b | 3b | 2c | 3c | 2d | 3e | 3d *(2a+2c)* | 3f *(2a+2b)* |",
+        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
     ]
     for r in rows:
         lines.append("| " + " | ".join(r) + " |")

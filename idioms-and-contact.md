@@ -8,17 +8,18 @@ Across three generations of divergence, the shared **onsa onsa onsa** cultural q
 
 Because **Part 2a → 3a** rotated Part 1’s 6-hour clock watches **backward (-6h)** while **Part 2b → 3b** rotated them **forward (+6h)**—and **Part 2c → 3c / 3d** re-anchored them to **solar events**—cognates of the exact same time words drifted up to 12 hours apart:
 
-| Part 1 (Original) | Part 3a (`-6h` Metropolitan) | Part 3b (`+6h` Highland) | Part 3c / 3d (Solar) |
-| :--- | :--- | :--- | :--- |
-| **aje** (morning, 06–12) | **aye** (midnight, 00–06) | **aye** (afternoon, 12–18) | **azhe** / **aje** (dawn) |
-| **ewen** (afternoon, 12–18) | **ewẽ** (early morning, 06–12) | **evei** (evening, 18–00) | **eveng** / **eweng** (daytime) |
-| **qasa** (evening, 18–00) | **káza** (afternoon, 12–18) | **hå** (night, 00–06) | **haza** (dusk) |
-| **janju** (night, 00–06) | **yañu** (evening, 18–00) | **yañu** (morning, 06–12) | **janju** (night) |
+| Part 1 (Original) | Part 3a (`-6h` Metropolitan) | Part 3b (`+6h` Highland) | Part 3c / 3d (Solar) | Part 3e (`-3h` Desert/Star) | Part 3f (Double-Clock) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **aje** (morning, 06–12) | **aye** (midnight, 00–06) | **aye** (afternoon, 12–18) | **azhe** / **aje** (dawn) | **aye** (cool dawn, 03–09) | **lunaje** (00–06) vs. **somaje** (12–18) |
+| **ewen** (afternoon, 12–18) | **ewẽ** (early morning, 06–12) | **evei** (evening, 18–00) | **eveng** / **eweng** (daytime) | **evè** (scorching heat, 09–15) | **ewenja** (morning, 06–12) |
+| **qasa** (evening, 18–00) | **káza** (afternoon, 12–18) | **hå** (night, 00–06) | **haza** (dusk) | **áza** (dusk departure, 15–21) | **kaaseve** (evening, 18–00) |
+| **janju** (night, 00–06) | **yañu** (evening, 18–00) | **yañu** (morning, 06–12) | **janju** (night) | **dzàyu** (star-watch, 21–03) | **lunaje** (night, 00–06) |
 
 **Resulting traveler humor & idioms:**
 - **In Part 3a:** *“scheduling at highland `aye`”* = two people missing each other completely by twelve hours.
 - **In Part 3b:** *“a city `aye`”* = suspicious midnight dealings or absurdly late hours.
 - **In Part 3d (Harbor Creole):** port brokers explicitly specify solar anchors (`aje` dawn, `eweng` midday) when writing shipping contracts between `3a` guild clerks and `3b` highland drovers.
+- **In Part 3f (Valley-Pass Mixed):** merchants completely abandoned bare `aje` in favor of **`lunaje`** (*moon-aje*, 00–06) vs. **`somaje`** (*sun-aje*, 12–18); saying bare `aje` at a valley market is a standing joke meaning *“whenever I feel like showing up!”*
 
 ---
 
