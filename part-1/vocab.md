@@ -142,6 +142,9 @@ verb. *makes verbs questions*
 **ejo**  
 *see [Grammar](grammar.md#grammar)*
 
+**ejopisa**  
+verb \[2\]. \[0\] winks at \[1\]
+
 **ejoqulun**  
 noun. *NOT* \-\> ejo (any number other than 1)
 
@@ -174,6 +177,9 @@ verb \[1\]. \[0\] barks
 *part 2a:* **enna**  
 *part 2b:* **enja**  
 *part 2c:* **enja**
+
+**enjaqatu**  
+verb \[1\]. \[0\] accidentally steps on a dog’s paw and spends ten minutes apologizing to it
 
 **enjaqiqi**  
 noun*.* *life.species* Canis familiaris ; dog  
@@ -306,6 +312,9 @@ modifier. rough, coarse
 **ilanpo**  
 modifier. stubborn, obstinate
 
+**ilanselomi**  
+noun. reef, shoal
+
 **ilanwali**  
 noun. statue, monument
 
@@ -369,6 +378,15 @@ noun. horse
 
 **inunjo**  
 noun. even number (multiple of 2)
+
+**inunkama**  
+verb \[1\]. \[0\] never wins, perpetually finishes in second place *(suppletive negative of supakama)*
+
+**inunpa**  
+verb \[2\]. \[0\] folds \[1\] in half
+
+**inunpaqo**  
+noun. binary digit, bit
 
 **inunqulun**  
 noun. *NOT* \-\> inunjo (odd number)
@@ -591,6 +609,9 @@ noun. joke, jest
 *part 2b:* **jaju**  
 *part 2c:* **jazhu**
 
+**jajuqiqi**  
+noun. jester, comedian
+
 **jajusonasan**  
 verb \[1\]. \[0\] tries to tell a quick joke and accidentally turns it into a long math lecture
 
@@ -624,17 +645,29 @@ noun. night (around 00-06)
 **janjujopa**  
 verb \[1\]. \[0\] stays awake way too late trying to factor a huge number in their head
 
+**janjukolo**  
+noun. aurora, northern lights
+
 **janjupuke**  
 noun. *life.ordo* Strigiformes ; owl
 
 **janjuqala**  
 noun. *life.ordo* Chiroptera ; bat
 
+**janjusonku**  
+verb \[1\]. \[0\] gets a catchy song stuck in their head at 3 a.m.
+
 **janku**  
 modifier. black  
 *part 2a:* **jakku**  
 *part 2b:* **jakhu**  
 *part 2c:* **janggu**
+
+**jankulan**  
+noun. coal, charcoal
+
+**jankulomi**  
+noun. ink
 
 **japa**  
 *punctuation* exclamation mark  
@@ -691,6 +724,9 @@ verb \[2\]. \[0\] says bye to \[1\]
 **jolipata**  
 verb \[1\]. \[0\] says bye and then awkwardly walks in the exact same direction as the other person
 
+**joneqelun**  
+noun. the dramatic pause right before someone announces an absurdly long composite surname
+
 **jonesa**  
 noun. surname, family name  
 *part 2a:* **jonesa**  
@@ -705,6 +741,9 @@ noun. rational number
 *part 2a:* **jonllo**  
 *part 2b:* **jonljo**  
 *part 2c:* **jönlizho**
+
+**jonliko**  
+noun. ratio, proportion
 
 **jonlipa**  
 noun. remainder, modulo
@@ -772,6 +811,9 @@ noun. mathematician, scholar
 **jopela**  
 noun. mathematical sequence, series
 
+**jopelaqi**  
+noun. function, mathematical map
+
 **jopujon**  
 \-\> **jonqesapujon**
 
@@ -827,6 +869,9 @@ noun. beer, ale
 
 **kalanomi**  
 noun. porridge, gruel
+
+**kalanqiqi**  
+noun. farmer, cultivator
 
 **kalanta**  
 verb \[2\]. \[0\] harvests, reaps \[1\]
@@ -885,6 +930,9 @@ noun. city, town
 **kanpa**  
 verb \[2\]. \[0\] builds \[1\]
 
+**kanpaqiqi**  
+noun. architect, mason
+
 **\-kanqi**  
 modifier. *makes the superlative*
 
@@ -893,6 +941,12 @@ noun. grass
 *part 2a:* **kansa**  
 *part 2b:* **kansa**  
 *part 2c:* **kanza**
+
+**kansatano**  
+noun. meadow, field
+
+**kansatela**  
+noun. linen, hemp cloth
 
 **kanu**  
 noun. meat, flesh  
@@ -911,6 +965,9 @@ noun. grandparent
 *part 2a:* **kabaaqge**  
 *part 2b:* **kapahi**  
 *part 2c:* **kapa'**
+
+**kapaqiqi**  
+noun. hunter, trapper
 
 **kapo**  
 noun. hat, cap  
@@ -1113,6 +1170,12 @@ verb \[2\]. \[0\] writes \[1\]
 **kelan**  
 noun. pen, brush
 
+**kelaqiqi**  
+noun. scribe, clerk
+
+**kelatokeni**  
+verb \[1\]. \[0\] writes a long letter and completely forgets to include the main reason for writing
+
 **kelawa**  
 noun. letter, message  
 *part 2a:* **selawa**  
@@ -1133,6 +1196,9 @@ noun. hair, fur
 *part 2a:* **sema**  
 *part 2b:* **kema**  
 *part 2c:* **kema**
+
+**kematela**  
+noun. wool
 
 **kemi**  
 also, too
@@ -1479,6 +1545,9 @@ noun. gold
 **kiwajo**  
 *see* **Numbers**
 
+**kiwapelo**  
+noun. bronze, brass
+
 **kiwapujo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -1490,6 +1559,9 @@ verb \[2\]. \[0\] opens \[1\]
 *part 2a:* **koga**  
 *part 2b:* **koka**  
 *part 2c:* **koka**
+
+**kokalewa**  
+verb \[2\]. \[0\] decrypts, decodes \[1\]
 
 **kokaqon**  
 verb \[1\]. \[0\] coughs
@@ -1509,6 +1581,9 @@ noun. snow
 **kolikaju**  
 noun. hail, sleet
 
+**kolikajupa**  
+noun. avalanche, snowslide
+
 **kolipelen**  
 noun. frost, rime
 
@@ -1523,6 +1598,12 @@ modifier. white
 
 **koloja**  
 noun. neck, throat
+
+**kololan**  
+noun. chalk, limestone
+
+**kolopelo**  
+noun. tin
 
 **kolu**  
 modifier. cold  
@@ -1542,6 +1623,9 @@ verb \[1\]. \[0\] freezes
 *part 2b:* **korno**  
 *part 2c:* **koluno**
 
+**kolunsinje**  
+noun. glacier
+
 **konte**  
 noun. story, tale  
 *part 2a:* **kotte**  
@@ -1556,6 +1640,12 @@ noun. head
 *part 2a:* **koba**  
 *part 2b:* **kopa**  
 *part 2c:* **kopa**
+
+**kopakaju**  
+verb \[1\]. \[0\] nods
+
+**kopanipa**  
+verb \[2\]. \[0\] bows to \[1\]
 
 **koqe**  
 *see [Grammar](grammar.md#grammar)*  
@@ -1585,6 +1675,9 @@ verb \[2\]. \[0\] doesn’t hear \[1\]
 *part 2b:* **kujano**  
 *part 2c:* **kuzhano**
 
+**kujanokopa**  
+verb \[1\]. \[0\] just nods and smiles after asking “what?” twice and still not hearing
+
 **kulanlomu**  
 verb \[1\]. \[0\] doesn’t swim, sinks like a rock *(suppletive negative of lomu)*
 
@@ -1611,6 +1704,9 @@ noun. cup, bowl
 
 **kupaqi**  
 noun. belly, stomach
+
+**kupaqiqi**  
+noun. potter
 
 **kusinka**  
 noun. fear  
@@ -1693,6 +1789,9 @@ noun. broom *witch connotation*
 *part 2a:* **latta**  
 *part 2b:* Ø
 
+**lantapa**  
+verb \[2\]. \[0\] sweeps \[1\]
+
 **lantapuke**  
 verb \[1\]. \[0\] flies on a broom  
 *part 2a:* **lattabuse**  
@@ -1731,6 +1830,12 @@ verb \[2\]. \[0\] hides \[1\]
 *part 2b:* **latu**  
 *part 2c:* **latu**
 
+**latukela**  
+verb \[2\]. \[0\] encrypts, encodes \[1\]
+
+**latulewa**  
+noun. cipher, secret code
+
 **lawa**  
 verb \[2\]. \[0\] washes, cleans \[1\]  
 *part 2a:* **lawa**  
@@ -1767,6 +1872,9 @@ verb \[1\]. \[0\] lies down
 **leku**  
 left
 
+**lekutesa**  
+verb \[1\]. \[0\] performs the awkward left-right sidewalk shuffle trying to pass another walker
+
 **leno**  
 noun. wood, timber
 
@@ -1775,6 +1883,9 @@ verb \[2\]. \[0\] carves, whittles \[1\]
 
 **lenokupa**  
 noun. barrel, cask
+
+**lenoqiqi**  
+noun. carpenter, woodworker
 
 **lenwa**  
 noun. tongue
@@ -1799,6 +1910,9 @@ modifier. light (in weight)
 
 **lina**  
 noun. line, ray
+
+**linajo**  
+noun. vector
 
 **lise**  
 modifier. different  
@@ -1842,6 +1956,9 @@ modifier. green
 *part 2b:* **lochi**  
 *part 2c:* **löki**
 
+**lokilan**  
+noun. jade, emerald
+
 **lomi**  
 noun. water  
 *part 2a:* **lomi**  
@@ -1857,6 +1974,9 @@ noun. waterfall
 **lomiki**  
 modifier. wet, damp
 
+**lominipa**  
+verb \[1\]. \[0\] dives, plunges
+
 **lomino**  
 verb \[1\]. \[0\] melts  
 *part 2a:* **lomino**  
@@ -1865,6 +1985,9 @@ verb \[1\]. \[0\] melts
 
 **lomipa**  
 verb \[2\]. \[0\] pours \[1\]
+
+**lomipakaju**  
+verb \[2\]. \[0\] spills \[1\]
 
 **lomiqulun**  
 noun. *NOT* \-\> lomi (any drink except for water)  
@@ -1876,6 +1999,12 @@ noun. drought, dry spell
 
 **lomiso**  
 modifier. slippery, slick
+
+**lomisopa**  
+verb \[1\]. \[0\] slips, slides
+
+**lomisupa**  
+verb \[1\]. \[0\] floats, drifts
 
 **lomiwa**  
 noun. wave, swell
@@ -1892,6 +2021,9 @@ noun. *life.general* fish
 *part 2b:* **lomuhhi**  
 *part 2c:* **lomü'i'**
 
+**lomuqiqiqi**  
+noun. fisherman, angler
+
 **lona**  
 modifier. far, distant  
 *part 2a:* **lona**  
@@ -1907,6 +2039,9 @@ verb \[2\]. \[0\] waits for \[1\]
 
 **lonoki**  
 modifier. patient, enduring
+
+**lonopasa**  
+verb \[2\]. \[0\] stares fixedly at \[1\]
 
 **lonqa**  
 *verb \[2\].* \[0\] has/owns \[1\]  
@@ -1944,6 +2079,9 @@ noun. circle, ring
 **lotaku**  
 noun. wheel
 
+**lotalomi**  
+noun. whirlpool, eddy
+
 **lotamulo**  
 noun. sphere, ball
 
@@ -1952,6 +2090,9 @@ noun. cylinder
 
 **lotasinje**  
 noun. cone
+
+**lotasuka**  
+verb \[1\]. \[0\] spins, twirls
 
 **lukon**  
 modifier. *definite article*  
@@ -1997,6 +2138,15 @@ noun. hand
 **makalu**  
 noun. finger, digit
 
+**makalujo**  
+noun. numeral digit
+
+**makalupa**  
+verb \[2\]. \[0\] points at \[1\]
+
+**makapa**  
+verb \[1\]. \[0\] claps, applauds
+
 **makapelu**  
 verb \[1\]. \[0\] waves back at someone who was actually waving at the person behind them
 
@@ -2012,11 +2162,17 @@ noun. hour
 *part 2b:* **manlee**  
 *part 2c:* **manleng**
 
+**manlenqulun**  
+noun. *NOT* \-\> manlen (a timeless stretch not measured in hours)
+
 **manto**  
 noun. coat, cloak  
 *part 2a:* **matto**  
 *part 2b:* **matho**  
 *part 2c:* **mando**
+
+**mantowena**  
+noun. the sudden joy of finding a forgotten coin in an old winter coat
 
 **mata**  
 but, however  
@@ -2057,6 +2213,9 @@ modifier. sweet
 *part 2b:* **merochi**  
 *part 2c:* **melök**
 
+**melokun**  
+noun. beeswax, wax
+
 **melopa**  
 modifier. sticky, tacky
 
@@ -2074,6 +2233,9 @@ noun. honey, sugar
 *part 2a:* **meloqgaa**  
 *part 2b:* **meroha**  
 *part 2c:* **melo'a**
+
+**meloqalan**  
+noun. amber
 
 **melu**  
 modifier. dark  
@@ -2195,6 +2357,9 @@ modifier. wide, broad
 
 **mosanipa**  
 modifier. deep
+
+**mosapeku**  
+verb \[1\]. \[0\] stretches
 
 **mosapuke**  
 noun. *life.familia* Accipitridae ; eagle, hawk
@@ -2321,6 +2486,15 @@ noun. anchor
 **nawipela**  
 noun. oar, paddle
 
+**nawipelapa**  
+verb \[2\]. \[0\] rows \[1\] (a boat)
+
+**nawiqiqi**  
+noun. sailor, mariner
+
+**nawiseku**  
+verb \[2\]. \[0\] steers, pilots \[1\]
+
 **nejo**  
 *see* **Numbers**
 
@@ -2395,6 +2569,9 @@ verb \[1\]. \[0\] boils
 
 **nenaqela**  
 noun. summer
+
+**nenaqelomi**  
+noun. geyser, hot spring
 
 **nenesa**  
 *see* **Numbers**
@@ -2471,6 +2648,12 @@ modifier. quiet
 **nilolejo**  
 modifier. relieved, at ease
 
+**nilopasa**  
+verb \[1\]. \[0\] lowers the surrounding noise so they can “see” a road or map more clearly
+
+**niloson**  
+verb \[1\]. \[0\] hums quietly
+
 **nilota**  
 verb \[2\]. \[0\] whispers \[1\]
 
@@ -2494,6 +2677,12 @@ verb \[1\]. \[0\] yawns
 
 **nipa**  
 down, below
+
+**nipakama**  
+verb \[2\]. \[0\] loses \[1\] (a contest)
+
+**nipawalen**  
+noun. canyon, gorge
 
 **nisa**  
 verb \[2\]. \[0\] dwells in \[1\]  
@@ -2640,6 +2829,9 @@ noun. hammer, mallet
 **palasijo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**palujo**  
+noun. integral, total area
+
 **palun**  
 modifier. all, every  
 *part 2a:* **palũ**  
@@ -2657,6 +2849,9 @@ noun. bread
 
 **panomi**  
 noun. dough, batter
+
+**panoqiqi**  
+noun. baker
 
 **panoqulun**  
 noun. *NOT* \-\> pano (any baked good except bread)
@@ -2715,8 +2910,14 @@ noun. foot, leg
 *part 2b:* **peku**  
 *part 2c:* **peku**
 
+**pekukaju**  
+verb \[1\]. \[0\] stumbles, trips
+
 **pekun**  
 noun. knee
+
+**pekunpa**  
+verb \[1\]. \[0\] kneels
 
 **pela**  
 noun. road, path  
@@ -2726,6 +2927,9 @@ noun. road, path
 
 **pelakaso**  
 noun. theater, stage
+
+**pelakela**  
+verb \[1\]. \[0\] practices their signature or binary tally glyph on scrap paper before signing
 
 **pelanini**  
 verb \[1\]. \[0\] pretends to be asleep when someone enters the room
@@ -2766,6 +2970,9 @@ verb \[1\]. \[0\] itches
 **pelenqon**  
 noun. drum
 
+**pelentela**  
+noun. leather, hide
+
 **pelo**  
 noun. iron, metal  
 *part 2a:* **pelo**  
@@ -2778,8 +2985,14 @@ modifier. hard, solid, rigid
 **pelopa**  
 verb \[2\]. \[0\] forges, hammers \[1\]
 
+**peloqiqi**  
+noun. blacksmith, smith
+
 **peloqon**  
 noun. bell
+
+**peloqonpa**  
+verb \[2\]. \[0\] rings \[1\] (a bell)
 
 **peloqulun**  
 noun. *NOT* \-\> pelo (any non-metallic material)
@@ -2795,6 +3008,9 @@ noun. mask
 
 **pelukuli**  
 verb \[2\]. \[0\] doesn’t trust, suspects \[1\] *(suppletive negative of senale)*
+
+**pelulomi**  
+noun. mirage (lit. fake-water)
 
 **pelusena**  
 noun. paradox, contradiction
@@ -2831,6 +3047,9 @@ modifier. heavy
 
 **pesupa**  
 verb \[2\]. \[0\] weighs \[1\]
+
+**pesupelo**  
+noun. lead (metal)
 
 **pi**  
 *see [Grammar](grammar.md#grammar)*
@@ -2877,6 +3096,9 @@ noun. eye
 *part 2b:* **piha**  
 *part 2c:* **piza**
 
+**pisalono**  
+verb \[1\]. \[0\] doesn’t blink, stares uncomfortably without blinking
+
 **\-po**  
 *see [Grammar](grammar.md#grammar)*
 
@@ -2909,6 +3131,12 @@ no
 
 **pona**  
 noun. spoon
+
+**ponapa**  
+verb \[2\]. \[0\] stirs \[1\]
+
+**ponapelu**  
+verb \[2\]. \[0\] doesn’t stir, lets the bottom of \[1\] scorch *(suppletive negative of ponapa)*
 
 **ponatoki**  
 noun. *language* Toki Pona
@@ -2943,6 +3171,12 @@ noun. door, gate
 *part 2b:* **potaa**  
 *part 2c:* **potang**
 
+**potanpa**  
+verb \[2\]. \[0\] knocks on \[1\]
+
+**potanpelu**  
+verb \[2\]. \[0\] doesn’t knock, barges straight into \[1\] *(suppletive negative of potanpa)*
+
 **pujo**  
 modifier. proud  
 *part 2a:* **pujo**  
@@ -2963,6 +3197,9 @@ noun. library, archive
 
 **pukalono**  
 verb \[1\]. \[0\] spends an entire afternoon organizing a to-do list instead of doing anything on it
+
+**pukaqulun**  
+noun. *NOT* \-\> puka (any readable surface except a book — signs, walls, gravestones)
 
 **puke**  
 verb \[1\]. \[0\] flies  
@@ -3339,6 +3576,15 @@ modifier. fast, quick
 *part 2b:* **saka**  
 *part 2c:* **saka**
 
+**sakajaju**  
+verb \[1\]. \[0\] races, competes
+
+**sakajo**  
+noun. derivative, rate of change
+
+**sakalupa**  
+verb \[1\]. \[0\] sprints, dashes
+
 **saku**  
 modifier. sour  
 *part 2a:* **sagu**  
@@ -3384,6 +3630,9 @@ modifier. same
 **samajo**  
 noun. average, arithmetic mean
 
+**samakama**  
+verb \[1\]. \[0\] draws, ties in a game
+
 **samalota**  
 noun. symmetry
 
@@ -3426,8 +3675,14 @@ noun. *life.subordo* Lacertilia ; lizard
 **sanpa**  
 verb \[2\]. \[0\] heals, cures \[1\]
 
+**sanpaqiqi**  
+noun. healer, physician
+
 **sanpo**  
 noun. shoulder
+
+**sanposupa**  
+verb \[1\]. \[0\] shrugs
 
 **sanulu**  
 noun. dust
@@ -3483,6 +3738,9 @@ verb \[2\]. \[0\] burns \[1\]
 
 **saponqulun**  
 noun. *NOT* \-\> sapon (any light source except for fire)
+
+**sapopelo**  
+noun. copper
 
 **saposeli**  
 modifier. purple, violet
@@ -3542,6 +3800,15 @@ noun. sea, ocean
 *part 2b:* **seromi**  
 *part 2c:* **selöm**
 
+**selomikupa**  
+noun. bay, gulf, harbor-basin
+
+**selomilan**  
+noun. pearl
+
+**selomipela**  
+noun. peninsula, headland
+
 **selotano**  
 noun. horizon (lit. sky-earth)
 
@@ -3586,6 +3853,9 @@ noun. proof, theorem
 *part 2a:* **senaba**  
 *part 2b:* **senapa**  
 *part 2c:* **senapa**
+
+**senapela**  
+noun. algorithm, step-by-step procedure
 
 **senaqiqi**  
 noun. judge, arbiter
@@ -3671,6 +3941,9 @@ modifier. bright, light
 **somiki**  
 modifier. shiny, glossy
 
+**somilan**  
+noun. marble, polished stone
+
 **sona**  
 verb \[2\]. \[0\] knows \[1\]  
 *part 2a:* **sona**  
@@ -3720,11 +3993,17 @@ verb \[2\]. \[0\] sings \[1\]
 *part 2b:* **sokhpa**  
 *part 2c:* **songgupa**
 
+**sonkupaqiqi**  
+noun. bard, musician, singer
+
 **suka**  
 verb \[1\]. \[0\] runs  
 *part 2a:* **ska**  
 *part 2b:* **suka**  
 *part 2c:* **suka**
+
+**sukanpa**  
+verb \[2\]. \[0\] shakes, rattles \[1\]
 
 **sukaqama**  
 verb \[1\]. \[0\] doesn’t wait, bolts immediately *(suppletive negative of lono)*
@@ -3743,6 +4022,12 @@ noun. heart
 
 **supa**  
 up, above
+
+**supakama**  
+verb \[2\]. \[0\] wins \[1\]
+
+**supatano**  
+noun. plateau, mesa
 
 **supo**  
 noun. soup, broth  
@@ -3821,6 +4106,12 @@ verb \[2\]. \[0\] digs \[1\]
 **tanopu**  
 noun. root (of a plant)
 
+**tanosuka**  
+verb \[1\]. \[0\] crawls, creeps
+
+**tanosukan**  
+noun. earthquake, tremor
+
 **tanqelo**  
 verb \[2\]. \[0\] doesn’t love \[1\]
 
@@ -3871,6 +4162,9 @@ noun. *life.ordo* Araneae ; spider
 *part 2b:* **tsekahhi**  
 *part 2c:* **teka'i'**
 
+**tekatela**  
+noun. silk
+
 **tekepesotusutu**  
 noun. any sea animal  
 *part 2a:* **tesebesotstu**  
@@ -3890,6 +4184,12 @@ noun. cloth, fabric
 *part 2a:* **tela**  
 *part 2b:* **tsera**  
 *part 2c:* **tela**
+
+**telapa**  
+verb \[2\]. \[0\] wipes, dusts \[1\]
+
+**telaqiqi**  
+noun. tailor, clothier
 
 **telupu**  
 noun. language  
@@ -4035,6 +4335,9 @@ noun. point (geometry)
 **tunilewi**  
 modifier. thin, slender
 
+**tunilomi**  
+verb \[1\]. \[0\] drips, trickles
+
 **tunimiso**  
 noun. berry
 
@@ -4043,6 +4346,9 @@ modifier. narrow, tight
 
 **tuninipa**  
 modifier. shallow
+
+**tuniselomi**  
+noun. strait, channel
 
 **tunisuka**  
 noun. *life.familia* Formicidae ; ant
@@ -4157,6 +4463,9 @@ noun. *life.species* Bos taurus
 *part 2b:* **ujkha**  
 *part 2c:* **uzhungga**
 
+**ujunkaqiqi**  
+noun. shepherd, herder
+
 **ulun**  
 modifier. not  
 *part 2c:* **ulung**
@@ -4171,6 +4480,9 @@ noun. the sudden urge to touch something solely because a sign says not to touch
 **unlen**  
 *see [Grammar](grammar.md#grammar)*
 
+**unlenjokaso**  
+noun. matrix, grid of numbers
+
 **unlenkaso**  
 noun. cube
 
@@ -4182,6 +4494,12 @@ noun. *life.species* Felis catus ; cat
 *part 2a:* **uppessa**  
 *part 2b:* **uphehja**  
 *part 2c:* **umbezhizha**
+
+**unpesijapuka**  
+noun. a cat sitting squarely on top of the exact math book you are currently trying to read
+
+**unpesijaqulun**  
+noun. *NOT* \-\> unpesija (any pet or domestic animal except a cat)
 
 **unqe**  
 *see [Grammar](grammar.md#grammar)*
@@ -4289,6 +4607,12 @@ verb \[3\]. \[0\] owes \[1\] to \[2\]
 **wenapiju**  
 noun. debt, liability
 
+**wenaqiqi**  
+noun. merchant, trader
+
+**wenaqulun**  
+noun. *NOT* \-\> wena (anything money cannot buy; priceless/non-monetary things)
+
 **wenasa**  
 verb \[2\]. \[0\] sells \[1\]  
 *part 2a:* **wenasa**  
@@ -4319,8 +4643,14 @@ verb \[1\]. \[0\] breathes
 *part 2b:* **vepano**  
 *part 2c:* **öpano**
 
+**wepapa**  
+verb \[2\]. \[0\] blows on \[1\]
+
 **wepaqon**  
 noun. flute, whistle
+
+**wepaqonpa**  
+verb \[1\]. \[0\] whistles
 
 **wepatela**  
 noun. sail
