@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""Generate a unified cross-family cognate table (`cognates.md`) from part-*/vocab.md."""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from pathlib import Path
+
+from audit import PARTS, parse_vocab
+from sca import ROOT
+
+
+def _extract_gloss(definition: str) -> str:
+    """Shorten a dictionary definition line for compact cognate table display."""
+    s = definition.strip()
+    s = re.sub(r"\\(\[|\]|-)", r"\1", s)
+    s = re.sub(r"\*([^*]+)\*", r"\1", s)
+    s = re.sub(r"^(noun|verb|modifier|interjection|particle|pronoun)(\s*\[\d+\])?\.\s*", "", s)
+    s = re.sub(r"\blife\.\w+\s+", "", s)
+    s = s.replace("|", "/")
+    if len(s) > 48:
+        s = s[:45].rstrip(" ,;") + "…"
+    return s or "—"
+
+
+def build_cognates_md(root: Path = ROOT) -> str:
+    vocabs = {p: parse_vocab(root / p / "vocab.md") for p in PARTS}
+
+    # Index Part 3d entries back to their 2a / 2c parents
+    p3d_by_2a: dict[str, list[str]] = {}
+    p3d_by_2c: dict[str, list[str]] = {}
+    for hw3d, ent3d in vocabs["part-3d"].items():
+        if not ent3d.from_3d:
+            continue
+        for m in re.finditer(r"2a\s+\*([^*]+)\*", ent3d.from_3d):
+            p3d_by_2a.setdefault(m.group(1), []).append(hw3d)
+        for m in re.finditer(r"2c\s+\*([^*]+)\*", ent3d.from_3d):
+            p3d_by_2c.setdefault(m.group(1), []).append(hw3d)
+        for m in re.finditer(r"2a/2c\s+\*([^*]+)\*", ent3d.from_3d):
+            p3d_by_2a.setdefault(m.group(1), []).append(hw3d)
+            p3d_by_2c.setdefault(m.group(1), []).append(hw3d)
+
+    rows: list[tuple[str, str, str, str, str, str, str, str, str]] = []
+    for hw1 in sorted(vocabs["part-1"].keys(), key=lambda x: x.lstrip("-")):
+        ent1 = vocabs["part-1"][hw1]
+        if not ent1.part_refs:
+            continue
+
+        r2a = ent1.part_refs.get("2a", "—")
+        r2b = ent1.part_refs.get("2b", "—")
+        r2c = ent1.part_refs.get("2c", "—")
+
+        r3a = "—"
+        if r2a in vocabs["part-2a"]:
+            r3a = vocabs["part-2a"][r2a].part_refs.get("3a", "—")
+        elif r2a == "Ø":
+            r3a = "Ø"
+
+        r3b = "—"
+        if r2b in vocabs["part-2b"]:
+            r3b = vocabs["part-2b"][r2b].part_refs.get("3b", "—")
+        elif r2b == "Ø":
+            r3b = "Ø"
+
+        r3c = "—"
+        if r2c in vocabs["part-2c"]:
+            r3c = vocabs["part-2c"][r2c].part_refs.get("3c", "—")
+        elif r2c == "Ø":
+            r3c = "Ø"
+
+        # Gather any 3d reflexes linked from 2a or 2c (including doublets!)
+        d3_forms: list[str] = []
+        for f in p3d_by_2a.get(r2a, []):
+            if f not in d3_forms:
+                d3_forms.append(f)
+        for f in p3d_by_2c.get(r2c, []):
+            if f not in d3_forms:
+                d3_forms.append(f)
+        r3d = ", ".join(f"**{w}**" for w in d3_forms) if d3_forms else "—"
+
+        def fmt(val: str) -> str:
+            if val in ("—", "Ø"):
+                return val
+            if "merged" in val.lower():
+                return f"*{val}*"
+            return f"**{val}**"
+
+        gloss = _extract_gloss(ent1.definition)
+        rows.append((f"**{hw1}**", gloss, fmt(r2a), fmt(r3a), fmt(r2b), fmt(r3b), fmt(r2c), fmt(r3c), r3d))
+
+    # Count unique evolved reflexes per column
+    def count_present(col_idx: int) -> int:
+        seen: set[str] = set()
+        for r in rows:
+            cell = r[col_idx]
+            if cell in ("—", "Ø") or cell.startswith("*merged"):
+                continue
+            for part_w in cell.split(","):
+                seen.add(part_w.strip())
+        return len(seen)
+
+    lines = [
+        "# Cross-Family Cognate Table",
+        "",
+        "Auto-generated from `part-*/vocab.md` via `python3 tools/cognates.py --write`.",
+        "",
+        "Each row tracks a **Part 1** root across all three daughter branches (`2a → 3a`, `2b → 3b`, `2c → 3c`) and the harbor creole (**Part 3d**, showing semantic doublets when both `2a` and `2c` reflexes survived).",
+        "",
+        "## Coverage Summary",
+        "",
+        "| Stage | Tracked Cognate Reflexes | Total Lemmas in Vocab |",
+        "| :--- | ---: | ---: |",
+        f"| **Part 1** | {len(rows)} | {sum(1 for e in vocabs['part-1'].values() if not e.see_target)} |",
+        f"| **Part 2a** | {count_present(2)} | {sum(1 for e in vocabs['part-2a'].values() if not e.see_target)} |",
+        f"| **Part 3a** | {count_present(3)} | {sum(1 for e in vocabs['part-3a'].values() if not e.see_target)} |",
+        f"| **Part 2b** | {count_present(4)} | {sum(1 for e in vocabs['part-2b'].values() if not e.see_target)} |",
+        f"| **Part 3b** | {count_present(5)} | {sum(1 for e in vocabs['part-3b'].values() if not e.see_target)} |",
+        f"| **Part 2c** | {count_present(6)} | {sum(1 for e in vocabs['part-2c'].values() if not e.see_target)} |",
+        f"| **Part 3c** | {count_present(7)} | {sum(1 for e in vocabs['part-3c'].values() if not e.see_target)} |",
+        f"| **Part 3d** *(Creole)* | {count_present(8)} | {sum(1 for e in vocabs['part-3d'].values() if not e.see_target)} |",
+        "",
+        "## Cognate Sets",
+        "",
+        "| Part 1 | Gloss (Part 1) | 2a | 3a | 2b | 3b | 2c | 3c | 3d *(Creole)* |",
+        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
+    ]
+    for r in rows:
+        lines.append("| " + " | ".join(r) + " |")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Generate cognates.md across all 8 stages.")
+    parser.add_argument("--write", action="store_true", help="Write output to cognates.md")
+    args = parser.parse_args()
+
+    md = build_cognates_md()
+    if args.write:
+        out = ROOT / "cognates.md"
+        out.write_text(md, encoding="utf-8")
+        print(f"Wrote {out} ({len(md.splitlines())} lines).")
+    else:
+        print(md)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

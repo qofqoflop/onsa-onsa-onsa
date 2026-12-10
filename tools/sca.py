@@ -1,0 +1,548 @@
+#!/usr/bin/env python3
+"""SCA² sound-change applier and orthography converter for the onsa onsa onsa family.
+
+Parses the live `**START SCA²**` ... `**END SCA²**` rule blocks directly from
+`part-*/grammar.md` so the tooling always stays in sync with the documentation.
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from dataclasses import dataclass, field
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+@dataclass
+class SCABlock:
+    categories: dict[str, list[str]] = field(default_factory=dict)
+    rewrites: list[tuple[str, str]] = field(default_factory=list)
+    rules: list[tuple[str, str, str, str | None]] = field(default_factory=list)
+
+
+def _unescape_md(line: str) -> str:
+    """Remove Markdown backslash escapes used in grammar.md."""
+    return re.sub(r"\\([\\_*`\[\]#|>])", r"\1", line).strip()
+
+
+def parse_sca_block(grammar_path: Path) -> SCABlock:
+    """Extract and parse the START SCA² ... END SCA² block from a grammar.md file."""
+    text = grammar_path.read_text(encoding="utf-8")
+    m = re.search(r"\*\*START SCA²\*\*(.*?)\*\*END SCA²\*\*", text, re.S)
+    if not m:
+        raise ValueError(f"No SCA² block found in {grammar_path}")
+
+    block = SCABlock()
+    for raw in m.group(1).splitlines():
+        line = _unescape_md(raw)
+        if not line:
+            continue
+        if "|" in line and "/" not in line:
+            left, right = line.split("|", 1)
+            block.rewrites.append((left.strip(), right.strip()))
+        elif "=" in line and "/" not in line:
+            name, vals = line.split("=", 1)
+            block.categories[name.strip()] = _tokenize_category(vals.strip())
+        elif "/" in line:
+            parts = line.split("/")
+            if len(parts) == 3:
+                src, dst, env = parts
+                exc = None
+            elif len(parts) == 4:
+                src, dst, env, exc = parts
+            else:
+                raise ValueError(f"Malformed SCA² rule in {grammar_path}: {line}")
+            block.rules.append((src, dst, env, exc))
+    return block
+
+
+def _tokenize_category(vals: str) -> list[str]:
+    """Tokenize an SCA² category string, keeping combining marks/length attached."""
+    tokens: list[str] = []
+    i = 0
+    while i < len(vals):
+        ch = vals[i]
+        tok = ch
+        i += 1
+        while i < len(vals) and vals[i] in ("ː", "ʰ", "\u0303"):
+            tok += vals[i]
+            i += 1
+        tokens.append(tok)
+    return tokens
+
+
+def _expand_pattern(pat: str, categories: dict[str, list[str]]) -> str:
+    """Convert an SCA² match/environment subpattern into a regex fragment."""
+    out: list[str] = []
+    i = 0
+    while i < len(pat):
+        ch = pat[i]
+        if ch == "…":
+            out.append(".*")
+            i += 1
+        elif ch == "#":
+            # Handled at boundary level
+            out.append("#")
+            i += 1
+        elif ch == "[":
+            end = pat.index("]", i)
+            inner = pat[i + 1 : end]
+            alts = _tokenize_category(inner)
+            out.append("(?:" + "|".join(re.escape(a) for a in alts) + ")")
+            i = end + 1
+        elif ch in categories:
+            alts = sorted(categories[ch], key=len, reverse=True)
+            out.append("(?:" + "|".join(re.escape(a) for a in alts) + ")")
+            i += 1
+        else:
+            # Keep combining marks attached
+            tok = ch
+            i += 1
+            while i < len(pat) and pat[i] in ("ː", "ʰ", "\u0303"):
+                tok += pat[i]
+                i += 1
+            out.append(re.escape(tok))
+    return "".join(out)
+
+
+def _apply_rule(
+    word: str,
+    src: str,
+    dst: str,
+    env: str,
+    exc: str | None,
+    categories: dict[str, list[str]],
+) -> str:
+    """Apply a single SCA² rule to a phonological string."""
+    if "_" not in env:
+        return word
+    before_env, after_env = env.split("_", 1)
+
+    # Check if src and dst have corresponding category replacements (e.g. Vn/Ṽ or P/B or R/L)
+    src_tokens: list[tuple[str, bool]] = []
+    i = 0
+    while i < len(src):
+        ch = src[i]
+        if ch == "[":
+            end = src.index("]", i)
+            src_tokens.append((src[i : end + 1], False))
+            i = end + 1
+        elif ch in categories:
+            src_tokens.append((ch, True))
+            i += 1
+        else:
+            tok = ch
+            i += 1
+            while i < len(src) and src[i] in ("ː", "ʰ", "\u0303"):
+                tok += src[i]
+                i += 1
+            src_tokens.append((tok, False))
+
+    dst_tokens: list[tuple[str, bool]] = []
+    i = 0
+    while i < len(dst):
+        ch = dst[i]
+        if ch in categories:
+            dst_tokens.append((ch, True))
+            i += 1
+        else:
+            tok = ch
+            i += 1
+            while i < len(dst) and dst[i] in ("ː", "ʰ", "\u0303"):
+                tok += dst[i]
+                i += 1
+            dst_tokens.append((tok, False))
+
+    # Build match regex for src with capture groups for any category slots
+    src_parts: list[str] = []
+    cat_slots: list[str] = []
+    for tok, is_cat in src_tokens:
+        if is_cat:
+            alts = sorted(categories[tok], key=len, reverse=True)
+            src_parts.append("(" + "|".join(re.escape(a) for a in alts) + ")")
+            cat_slots.append(tok)
+        elif tok.startswith("[") and tok.endswith("]"):
+            alts = _tokenize_category(tok[1:-1])
+            src_parts.append("(?:" + "|".join(re.escape(a) for a in alts) + ")")
+        else:
+            src_parts.append(re.escape(tok))
+    src_re = re.compile("".join(src_parts))
+
+    # Build before / after environment regexes
+    b_start = before_env.startswith("#")
+    b_body = _expand_pattern(before_env[1:] if b_start else before_env, categories)
+    before_re = re.compile(("^" if b_start else "") + b_body + "$")
+
+    a_end = after_env.endswith("#")
+    a_body = _expand_pattern(after_env[:-1] if a_end else after_env, categories)
+    after_re = re.compile("^" + a_body + ("$" if a_end else ""))
+
+    # Scan left-to-right, evaluating environments against the current string
+    out: list[str] = []
+    pos = 0
+    while pos <= len(word):
+        m = src_re.match(word, pos)
+        if m and m.end() > m.start():
+            prefix = word[: m.start()]
+            suffix = word[m.end() :]
+            if before_re.search(prefix) and after_re.search(suffix):
+                # Build replacement
+                rep: list[str] = []
+                slot_idx = 0
+                for tok, is_cat in dst_tokens:
+                    if is_cat:
+                        # Map index from corresponding source category
+                        src_cat = cat_slots[slot_idx]
+                        matched_val = m.group(slot_idx + 1)
+                        idx = categories[src_cat].index(matched_val)
+                        rep.append(categories[tok][idx])
+                        slot_idx += 1
+                    else:
+                        rep.append(tok)
+                out.append("".join(rep))
+                pos = m.end()
+                continue
+        if pos < len(word):
+            out.append(word[pos])
+        pos += 1
+    return "".join(out)
+
+
+def run_sca(word: str, block: SCABlock) -> str:
+    """Run all rules and post-rewrites of an SCA² block on a phonological string."""
+    cur = word
+    for src, dst, env, exc in block.rules:
+        cur = _apply_rule(cur, src, dst, env, exc, block.categories)
+    for left, right in block.rewrites:
+        cur = cur.replace(left, right)
+    return cur
+
+
+# --- Orthography <-> IPA converters per stage ---
+
+def ipa_to_ortho_2a(ipa: str) -> str:
+    # Order matters: longest / combining sequences first
+    repl = [
+        ("ɑ̃", "ãã"),
+        ("ɲ", "nn"),
+        ("ʃ", "ss"),
+        ("ɑ", "aa"),
+        ("ɢ", "qg"),
+        ("ʎ", "ll"),
+        ("β", "pp"),
+        ("ð", "tt"),
+        ("ɣ", "kk"),
+        ("ʁ", "qq"),
+    ]
+    s = ipa
+    for src, dst in repl:
+        s = s.replace(src, dst)
+    return s
+
+
+def ortho_2a_to_ipa(ortho: str) -> str:
+    repl = [
+        ("ãã", "ɑ̃"),
+        ("nn", "ɲ"),
+        ("ss", "ʃ"),
+        ("aa", "ɑ"),
+        ("qg", "ɢ"),
+        ("ll", "ʎ"),
+        ("pp", "β"),
+        ("tt", "ð"),
+        ("kk", "ɣ"),
+        ("qq", "ʁ"),
+    ]
+    s = ortho
+    for src, dst in repl:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_2b(ipa: str) -> str:
+    repl = [
+        ("ɑː", "ââ"),
+        ("ɛː", "êê"),
+        ("ɔː", "ôô"),
+        ("aː", "aa"),
+        ("eː", "ee"),
+        ("iː", "ii"),
+        ("oː", "oo"),
+        ("uː", "uu"),
+        ("ɑ", "â"),
+        ("ɛ", "ê"),
+        ("ɔ", "ô"),
+        ("ɲ", "nj"),
+        ("pʰ", "ph"),
+        ("tʰ", "th"),
+        ("kʰ", "kh"),
+        ("tʃ", "ch"),
+        ("χ", "q"),
+        ("ɾ", "r"),
+    ]
+    s = ipa
+    for src, dst in repl:
+        s = s.replace(src, dst)
+    return s
+
+
+def ortho_2b_to_ipa(ortho: str) -> str:
+    s = ortho.replace("'", "")
+    repl = [
+        ("ââ", "ɑː"),
+        ("êê", "ɛː"),
+        ("ôô", "ɔː"),
+        ("aa", "aː"),
+        ("ee", "eː"),
+        ("ii", "iː"),
+        ("oo", "oː"),
+        ("uu", "uː"),
+        ("â", "ɑ"),
+        ("ê", "ɛ"),
+        ("ô", "ɔ"),
+        ("nj", "ɲ"),
+        ("ph", "pʰ"),
+        ("th", "tʰ"),
+        ("kh", "kʰ"),
+        ("ch", "tʃ"),
+        ("q", "χ"),
+        ("r", "ɾ"),
+    ]
+    for src, dst in repl:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_2c(ipa: str) -> str:
+    repl = [
+        ("dʒ", "j"),
+        ("ʒ", "zh"),
+        ("ʃ", "sh"),
+        ("ŋg", "ngg"),
+        ("ŋ", "ng"),
+        ("ʔ", "'"),
+        ("y", "ü"),
+        ("ø", "ö"),
+    ]
+    s = ipa
+    for src, dst in repl:
+        s = s.replace(src, dst)
+    return s
+
+
+def ortho_2c_to_ipa(ortho: str) -> str:
+    repl = [
+        ("ngg", "ŋg"),
+        ("ng", "ŋ"),
+        ("zh", "ʒ"),
+        ("sh", "ʃ"),
+        ("j", "J"),  # matches SCA² placeholder in part-3c
+        ("'", "ʔ"),
+        ("ü", "y"),
+        ("ö", "ø"),
+    ]
+    s = ortho
+    for src, dst in repl:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_3a(ipa: str) -> str:
+    repl = [
+        ("tʃ", "ch"),
+        ("ʃ", "sh"),
+        ("ɲ", "ñ"),
+        ("j", "y"),
+        ("aː", "á"),
+    ]
+    s = ipa
+    for src, dst in repl:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_3b(ipa: str) -> str:
+    repl = [
+        ("θ", "th"),
+        ("x", "kh"),
+        ("χ", "q"),
+        ("ʃ", "sh"),
+        ("ɲ", "ñ"),
+        ("j", "y"),
+        ("ɾ", "r"),
+    ]
+    s = ipa
+    for src, dst in repl:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_3c(ipa: str) -> str:
+    repl = [
+        ("dʒ", "j"),
+        ("ʒ", "zh"),
+        ("ʃ", "sh"),
+        ("ŋ", "ng"),
+        ("y", "ü"),
+        ("ø", "ö"),
+    ]
+    s = ipa
+    for src, dst in repl:
+        s = s.replace(src, dst)
+    return s
+
+
+def level_2a_to_3d(ortho_2a: str) -> str:
+    """Apply Part 3d phonological leveling rules to a Part 2a orthographic form."""
+    s = ortho_2a
+    # 1. nasal vowels unpack into vowel + n
+    for src, dst in [
+        ("ãã", "an"),
+        ("ã", "an"),
+        ("ẽ", "en"),
+        ("ĩ", "in"),
+        ("õ", "on"),
+        ("ũ", "un"),
+    ]:
+        s = s.replace(src, dst)
+    # 2. fricatives
+    for src, dst in [("pp", "v"), ("tt", "d"), ("kk", "g"), ("qq", "r")]:
+        s = s.replace(src, dst)
+    # 3. palatals / postalveolars
+    for src, dst in [("c", "ch"), ("ss", "sh"), ("nn", "ny"), ("ll", "ly")]:
+        s = s.replace(src, dst)
+    # 4. uvulars & backed a
+    for src, dst in [("qg", "g"), ("q", "k"), ("aa", "a")]:
+        s = s.replace(src, dst)
+    # 5. common cluster simplifications noted in grammar.md
+    s = s.replace("j", "y")
+    return s
+
+
+def level_2c_to_3d(ortho_2c: str) -> str:
+    """Apply Part 3d phonological leveling rules to a Part 2c orthographic form."""
+    s = ortho_2c
+    # 1. front-rounded vowels unround
+    s = s.replace("ü", "i").replace("ö", "e")
+    # 2. glottal stop -> h word-initially, ∅ elsewhere
+    if s.startswith("'"):
+        s = "h" + s[1:]
+    s = s.replace("'", "")
+    # 3. zh -> j, ngg -> ng
+    s = s.replace("zh", "j").replace("ngg", "ng")
+    return s
+
+
+class FamilySCA:
+    """Loads all SCA² rule blocks from the repository and evolves words across stages."""
+
+    def __init__(self, root: Path = ROOT) -> None:
+        self.root = root
+        self.blocks = {
+            "2a": parse_sca_block(root / "part-2a" / "grammar.md"),
+            "2b": parse_sca_block(root / "part-2b" / "grammar.md"),
+            "2c": parse_sca_block(root / "part-2c" / "grammar.md"),
+            "3a": parse_sca_block(root / "part-3a" / "grammar.md"),
+            "3b": parse_sca_block(root / "part-3b" / "grammar.md"),
+            "3c": parse_sca_block(root / "part-3c" / "grammar.md"),
+        }
+
+    def evolve_1_to_2a(self, p1: str) -> str:
+        return ipa_to_ortho_2a(run_sca(p1, self.blocks["2a"]))
+
+    def evolve_1_to_2b(self, p1: str) -> str:
+        return ipa_to_ortho_2b(run_sca(p1, self.blocks["2b"]))
+
+    def evolve_1_to_2c(self, p1: str) -> str:
+        return ipa_to_ortho_2c(run_sca(p1, self.blocks["2c"]))
+
+    def evolve_2a_to_3a(self, p2a: str) -> str:
+        return ipa_to_ortho_3a(run_sca(ortho_2a_to_ipa(p2a), self.blocks["3a"]))
+
+    def evolve_2b_to_3b(self, p2b: str) -> str:
+        return ipa_to_ortho_3b(run_sca(ortho_2b_to_ipa(p2b), self.blocks["3b"]))
+
+    def evolve_2c_to_3c(self, p2c: str) -> str:
+        return ipa_to_ortho_3c(run_sca(ortho_2c_to_ipa(p2c), self.blocks["3c"]))
+
+    def evolve_all(self, p1: str) -> dict[str, str]:
+        p2a = self.evolve_1_to_2a(p1)
+        p2b = self.evolve_1_to_2b(p1)
+        p2c = self.evolve_1_to_2c(p1)
+        p3a = self.evolve_2a_to_3a(p2a)
+        p3b = self.evolve_2b_to_3b(p2b)
+        p3c = self.evolve_2c_to_3c(p2c)
+        return {
+            "1": p1,
+            "2a": p2a,
+            "3a": p3a,
+            "2b": p2b,
+            "3b": p3b,
+            "2c": p2c,
+            "3c": p3c,
+            "3d_from_2a": level_2a_to_3d(p2a),
+            "3d_from_2c": level_2c_to_3d(p2c),
+        }
+
+    def inflect_2a_from_1(self, p1: str, pos: str) -> dict[str, str]:
+        """Compute regular Part 2a and 3a inflected forms from a Part 1 stem."""
+        def join(stem: str, suffix: str) -> str:
+            if suffix[0] in "aeiou":
+                return stem + "q" + suffix
+            return stem + suffix
+
+        forms_1: dict[str, str] = {}
+        if pos == "noun":
+            forms_1 = {"ergative": join(p1, "pi"), "absolutive": join(p1, "on")}
+        elif pos == "verb":
+            forms_1 = {
+                "present": join(p1, "e"),
+                "past": join(p1, "qan"),
+                "future": join(p1, "me"),
+            }
+        elif pos == "modifier":
+            forms_1 = {
+                "comparative": join(p1, "alan"),
+                "superlative": join(p1, "kanqi"),
+            }
+        out: dict[str, str] = {}
+        for k, f1 in forms_1.items():
+            f2a = self.evolve_1_to_2a(f1)
+            out[f"2a_{k}"] = f2a
+            out[f"3a_{k}"] = self.evolve_2a_to_3a(f2a)
+        return out
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description="Evolve Part 1 roots across all onsa onsa onsa branches using live SCA² rules."
+    )
+    parser.add_argument("words", nargs="+", help="Part 1 root(s) to evolve")
+    parser.add_argument(
+        "--pos",
+        choices=["noun", "verb", "modifier"],
+        help="Also print regular Part 2a & 3a inflected forms",
+    )
+    args = parser.parse_args()
+
+    sca = FamilySCA()
+    for w in args.words:
+        res = sca.evolve_all(w)
+        print(f"Part 1: {res['1']}")
+        print(f"  2a: {res['2a']:18s} -> 3a: {res['3a']}")
+        print(f"  2b: {res['2b']:18s} -> 3b: {res['3b']}")
+        print(f"  2c: {res['2c']:18s} -> 3c: {res['3c']}")
+        print(f"  3d (from 2a): {res['3d_from_2a']}  |  (from 2c): {res['3d_from_2c']}")
+        if args.pos:
+            inf = sca.inflect_2a_from_1(w, args.pos)
+            print("  Inflections:")
+            for k, v in inf.items():
+                print(f"    {k:16s}: {v}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
