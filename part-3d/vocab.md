@@ -78,6 +78,10 @@ verb. jump, leap
 
 ## e
 
+**egesabo**  
+verb. sneak cheese at 3 a.m.  
+(from 2a *eqgesabo*)
+
 **ela**  
 noun. era, historical period  
 (from 2a *ela*)
@@ -115,6 +119,14 @@ noun. dusk, sunset
 **helun**  
 verb. hush up, keep quiet, keep a secret  
 (from 2c *'elün*)
+
+**helung**  
+noun. porthole, cabin-window  
+(from 2c *'elung*)
+
+**hikombek**  
+noun. octopus  
+(from 2c *'ikombek*)
 
 **hila**  
 noun. lightning  
@@ -184,13 +196,29 @@ modifier. black, dark
 verb. laugh  
 (from 2a *jaja*)
 
+**jaju**  
+noun. joke  
+(from 2c *jazhu*)
+
+**jaku**  
+verb. throw, cast  
+(from 2c *jaku*)
+
 **jama**  
 verb. travel, sail, go away  
 (from 2a/2c *jama*)
 
+**jamaw**  
+noun. traveler, voyager  
+(from 2c *jamaw*)
+
 **janju**  
 noun. night  
 (from 2c *janju*)
+
+**japa**  
+*particle* exclamation tag (“!”)  
+(from 2c *japa*)
 
 **jejang**  
 noun. cliff, boulder  
@@ -200,9 +228,21 @@ noun. cliff, boulder
 modifier. good, kind  
 (from 2a/2c *jeno*)
 
+**jo**  
+noun. number  
+(from 2c *jo*)
+
+**jolewa**  
+noun. formula, equation  
+(from 2c *jolewa*)
+
 **joli**  
 verb. say bye to  
 (from 2a *joli*)
+
+**joneza**  
+noun. surname, family name  
+(from 2c *joneza*)
 
 **jongeza**  
 verb. honor, grant a title/surname to  
@@ -216,6 +256,10 @@ verb. count, calculate, tally
 noun. scholar, mathematician  
 (from 2c *jopa'i'*)
 
+**jopanin**  
+verb. fall asleep while counting  
+(from 2c *jopanin*)
+
 **jupan**  
 noun. second, instant  
 (from 2a *jupã*)
@@ -226,13 +270,33 @@ noun. second, instant
 *anterior / past TMA marker*; see [Part 3d](grammar.md)  
 (from 2a *-qan/-qgaa* / 2c *-'ang*)
 
+**kagagu**  
+noun. crow  
+(from 2a *kaaqgaagu*)
+
 **kajo**  
 modifier. male  
 (from 2a *kajo*)
 
+**kaju**  
+verb. fall  
+(from 2c *kazhu*)
+
+**kalan**  
+noun. grain, rice  
+(from 2a *kalã*)
+
+**kalawi**  
+noun. key  
+(from 2a *kalawi*)
+
 **kalo**  
 modifier. old  
 (from 2a/2c *kalo*)
+
+**kalowi**  
+noun. elder sibling  
+(from 2a *kalowi*)
 
 **kalu**  
 what  
@@ -241,6 +305,10 @@ what
 **kama**  
 verb. come, arrive  
 (from 2a/2c *kama*)
+
+**kamawi**  
+noun. guest, visitor  
+(from 2a *kamawi*)
 
 **kamo**  
 noun. port-city, capital  
@@ -254,6 +322,18 @@ modifier. most *(superlative)*
 noun. meat  
 (from 2a/2c *kanu*)
 
+**kanza**  
+noun. grass  
+(from 2c *kanza*)
+
+**kapa**  
+verb. catch  
+(from 2c *kapa*)
+
+**kapo**  
+noun. hat, cap  
+(from 2c *kapo*)
+
 **kasode**  
 noun. townhouse, guildhall, office  
 (from 2a *kasode*)
@@ -261,6 +341,14 @@ noun. townhouse, guildhall, office
 **kawa**  
 verb. protect, guard  
 (from 2a/2c *kawa*)
+
+**kaza**  
+because  
+(from 2c *kaza*)
+
+**kazojo**  
+noun. house, clan, family  
+(from 2c *kazozho*)
 
 **kazopil**  
 verb. miss, be homesick for  
@@ -286,6 +374,14 @@ noun. sudden flash, shock
 noun. letter, message  
 (from 2c *kelawa*)
 
+**kelembo**  
+verb. keep a straight face, deadpan  
+(from 2c *kelembo*)
+
+**kelun**  
+noun. glass window, shopfront  
+(from 2a *qelũ*)
+
 **kema**  
 noun. hair, fur  
 (from 2c *kema*)
@@ -307,6 +403,10 @@ verb. hop, skip
 noun. jewelry, treasure  
 (from 2c *kiwa*)
 
+**kiza**  
+verb. cut, slice  
+(from 2c *kiza*)
+
 **kizo**  
 noun. knife, blade  
 (from 2c *kizo*)
@@ -323,6 +423,10 @@ noun. head
 verb. ghost, ignore, not answer  
 (from 2a *qobalẽ*)
 
+**kode**  
+noun. binding-cord, twine  
+(from 2a *kode*)
+
 **koka**  
 verb. open  
 (from 2c *koka*)
@@ -330,6 +434,10 @@ verb. open
 **koke**  
 they, that other one *(obviative 3rd person)*  
 (from 2a *koqge* / 2c *ko'e*)
+
+**kokepa**  
+noun. frog  
+(from 2c *kokepa*)
 
 **koli**  
 noun. snow  
@@ -347,9 +455,17 @@ modifier. cold, cool
 noun. ice  
 (from 2c *kolung*)
 
+**koluno**  
+verb. freeze  
+(from 2a/2c *koluno*)
+
 **konde**  
 noun. story, tale  
 (from 2c *konde*)
+
+**kote**  
+noun. ship-rope, hawser  
+(from 2c *kote*)
 
 **koza**  
 modifier. brave, bold  
@@ -366,6 +482,10 @@ verb. ignore, be deaf to
 **kuli**  
 verb. hear, listen to  
 (from 2a *kuli* / 2c *küli*)
+
+**kupa**  
+noun. cup, bowl  
+(from 2c *kupa*)
 
 **kushga**  
 noun. fear, dread  
@@ -409,6 +529,14 @@ noun. friend, mate
 noun. child, kid  
 (from 2a *lanunsska*)
 
+**lapi**  
+noun. spouse, partner  
+(from 2c *lapi'*)
+
+**latu**  
+verb. hide, stow  
+(from 2c *latu*)
+
 **lava**  
 noun. streetlamp, wharf-light  
 (from 2a *lappa*)
@@ -425,6 +553,10 @@ verb. read
 modifier. happy, glad  
 (from 2a *lejo* / 2c *lezho*)
 
+**leko**  
+verb. lie down  
+(from 2c *leko*)
+
 **lemi**  
 noun. water, fresh water  
 (from 2c *lömi*)
@@ -440,6 +572,10 @@ noun. drink, beverage (any drink except water)
 **lewa**  
 noun. word, speech  
 (from 2a/2c *lewa*)
+
+**leyogela**  
+noun. festival, holiday  
+(from 2a *lejoqgela*)
 
 **lize**  
 modifier. different, other  
@@ -461,6 +597,10 @@ noun. tree, timber
 modifier. green  
 (from 2c *löki*)
 
+**lomino**  
+verb. melt  
+(from 2a *lomino*)
+
 **lomu**  
 verb. swim  
 (from 2a/2c *lomu*)
@@ -469,9 +609,17 @@ verb. swim
 noun. fish  
 (from 2c *lomü'i'*)
 
+**lona**  
+modifier. far  
+(from 2a/2c *lona*)
+
 **longa**  
 verb. have, own, keep  
 (from 2c *longa*)
+
+**lono**  
+verb. wait  
+(from 2a/2c *lono*)
 
 **loza**  
 noun. rain, squall  
@@ -495,6 +643,10 @@ noun. moon, month
 
 ## m
 
+**mado**  
+noun. formal coat, guild-robe  
+(from 2a *matto*)
+
 **maga**  
 noun. hand  
 (from 2a *maga*)
@@ -503,9 +655,17 @@ noun. hand
 noun. market, bazaar  
 (from 2c *making*)
 
+**mando**  
+noun. oilskin cloak, coat  
+(from 2c *mando*)
+
 **manlen**  
 noun. hour, watch  
 (from 2a *manlẽ*)
+
+**mata**  
+but, however  
+(from 2c *mata*)
 
 **mawi**  
 noun. mother  
@@ -514,6 +674,10 @@ noun. mother
 **me**  
 *irrealis / future TMA marker*; see [Part 3d](grammar.md)  
 (from 2a/2c *-me*)
+
+**meko**  
+here  
+(from 2c *meko*)
 
 **mela**  
 where  
@@ -527,6 +691,10 @@ noun. shadow, shade
 noun. honey, sugar  
 (from 2a *meloqgaa*)
 
+**melopuk**  
+noun. bee  
+(from 2c *melopuk*)
+
 **melosh**  
 modifier. sweet  
 (from 2a *meloss*)
@@ -539,6 +707,10 @@ modifier. dark
 verb. think, reckon  
 (from 2c *menggo*)
 
+**meza**  
+noun. table  
+(from 2c *meza*)
+
 **milen**  
 noun. star  
 (from 2a *milẽ* / 2c *mileng*)
@@ -550,6 +722,10 @@ noun. star
 **miso**  
 noun. fruit  
 (from 2a *miso*)
+
+**moka**  
+there  
+(from 2c *moka*)
 
 **moku**  
 noun. mouth  
@@ -566,6 +742,10 @@ modifier. big, large, great
 **muka**  
 verb. close, shut  
 (from 2c *muka*)
+
+**mulu**  
+noun. wall  
+(from 2a/2c *mulu*)
 
 **muni**  
 verb. drink  
@@ -585,6 +765,14 @@ modifier. new, fresh, young
 *particle* conversational filler, topic-holder (“anyway, so, y’know”)  
 (from 2c *nanze* / 2a *nanse*)
 
+**nasan**  
+verb. begin, start  
+(from 2a *nasã*)
+
+**naselun**  
+verb. be immortal, undying  
+(from 2a *naselũ*)
+
 **nashwi**  
 noun. younger sibling  
 (from 2a *nasswi*)
@@ -601,6 +789,10 @@ noun. nose
 modifier. hot, warm  
 (from 2a/2c *nena*)
 
+**nepa**  
+modifier. near, close  
+(from 2c *nepa*)
+
 **neza**  
 noun. name  
 (from 2c *neza*)
@@ -612,6 +804,10 @@ modifier. quiet
 **nini**  
 verb. sleep, rest  
 (from 2a/2c *nini*)
+
+**nisawi**  
+noun. neighbor  
+(from 2a *nisawi*)
 
 **niza**  
 verb. live in, dwell at  
@@ -635,6 +831,10 @@ they, it *(proximate 3rd person)*
 I, me *(1st person)*  
 (from 2a/2c *ole*)
 
+**oleka**  
+noun. oil, butter  
+(from 2c *oleka*)
+
 **olin**  
 noun. ear  
 (from 2a *olĩ*)
@@ -646,6 +846,10 @@ verb. lack, need, not have
 **ong**  
 noun. sound, voice, noise  
 (from 2c *o'ong*)
+
+**onjapa**  
+*particle* shocked disbelief (“?!”)  
+(from 2c *onjapa*)
 
 **onwi**  
 and  
@@ -662,6 +866,10 @@ noun. *language* Part 3d creole (“??”)
 **oson**  
 noun. bone  
 (from 2a *osõ*)
+
+**owan**  
+noun. egg  
+(from 2a *owã*)
 
 **oza**  
 you *(2nd person)*  
@@ -681,6 +889,14 @@ verb. walk
 modifier. foolish, silly  
 (from 2a *paga*)
 
+**paku**  
+verb. break  
+(from 2c *paku*)
+
+**palun**  
+modifier. all, every  
+(from 2a *palũ*)
+
 **pano**  
 noun. bread, hardtack  
 (from 2a *pano*)
@@ -693,6 +909,10 @@ verb. see, watch ; verb. surpass *(comparative)*
 verb. make, build ; *causative serial verb*  
 (from 2c *pazo*)
 
+**peko**  
+noun. shoe, boot  
+(from 2c *peko*)
+
 **peku**  
 noun. foot, leg  
 (from 2c *peku*)
@@ -700,6 +920,10 @@ noun. foot, leg
 **pela**  
 noun. road, street  
 (from 2a *pela*)
+
+**pelano**  
+noun. snake  
+(from 2a/2c *pelano*)
 
 **pelaza**  
 verb. pretend, act  
@@ -729,6 +953,10 @@ modifier. heavy
 noun. flower  
 (from 2a/2c *pilo*)
 
+**pipa**  
+noun. spice, pepper  
+(from 2c *pipa*)
+
 **pisa**  
 noun. eye  
 (from 2a *pisa*)
@@ -740,6 +968,10 @@ noun. eye
 **polin**  
 noun. leaf  
 (from 2a *polĩ*)
+
+**pomon**  
+modifier. never  
+(from 2a *pomõ*)
 
 **pomu**  
 no  
@@ -757,6 +989,10 @@ verb. carry, haul
 noun. door, gate  
 (from 2a *potã*)
 
+**poza**  
+verb. push  
+(from 2c *poza*)
+
 **puga**  
 noun. ledger, book, chronicle  
 (from 2a *puga*)
@@ -772,6 +1008,10 @@ verb. fly
 **pukei**  
 noun. bird, seabird  
 (from 2c *puke'i'*)
+
+**pula**  
+verb. pull, haul  
+(from 2a/2c *pula*)
 
 **pulu**  
 noun. cloud, fog  
@@ -815,6 +1055,10 @@ noun. salt
 modifier. same  
 (from 2a/2c *sama*)
 
+**samawi**  
+noun. sibling  
+(from 2a *samawi*)
+
 **sangu**  
 noun. blood  
 (from 2c *sanggu*)
@@ -835,6 +1079,14 @@ verb. cook
 noun. fire, hearth  
 (from 2a *sapõ* / 2c *sapong*)
 
+**sapono**  
+verb. burn  
+(from 2c *sapono*)
+
+**satan**  
+verb. stand  
+(from 2a *satã*)
+
 **sazuk**  
 noun. dream ; verb. dream  
 (from 2c *sazuk*)
@@ -842,6 +1094,10 @@ noun. dream ; verb. dream
 **seka**  
 verb. look for, search  
 (from 2c *seka*)
+
+**seku**  
+verb. follow  
+(from 2c *seku*)
 
 **sela**  
 verb. write officially, register  
@@ -863,6 +1119,10 @@ modifier. blue
 noun. sky  
 (from 2a/2c *selo*)
 
+**semin**  
+noun. seed  
+(from 2a *semĩ*)
+
 **sena**  
 modifier. true, real  
 (from 2a/2c *sena*)
@@ -870,6 +1130,14 @@ modifier. true, real
 **senaba**  
 noun. proof, theorem  
 (from 2a *senaba*)
+
+**senajo**  
+noun. natural number, integer  
+(from 2c *senazho*)
+
+**seto**  
+verb. sit  
+(from 2c *seto*)
 
 **shike**  
 verb. eat  
@@ -931,6 +1199,10 @@ verb. run, hurry
 verb. help, assist  
 (from 2c *suku*)
 
+**supo**  
+noun. soup, chowder  
+(from 2c *supo*)
+
 ## t
 
 **tadawish**  
@@ -944,6 +1216,14 @@ verb. say, speak, tell
 **taladu**  
 verb. answer, reply  
 (from 2a *taladu*)
+
+**tali**  
+verb. tie, moor, bind  
+(from 2a/2c *tali*)
+
+**tame**  
+now  
+(from 2a/2c *tame*)
 
 **tamo**  
 when, if  
@@ -966,6 +1246,30 @@ noun. people, folk
 *postnominal pluralizer*; see [Part 3d](grammar.md)  
 (from 2c *tapawal*)
 
+**tekai**  
+noun. spider  
+(from 2c *teka'i'*)
+
+**tela**  
+noun. cloth, canvas  
+(from 2a/2c *tela*)
+
+**telubu**  
+noun. formal written language  
+(from 2a *telubu*)
+
+**telup**  
+noun. language, spoken lingo  
+(from 2c *telup*)
+
+**temo**  
+noun. time  
+(from 2a/2c *temo*)
+
+**temon**  
+modifier. always  
+(from 2a *temõ*)
+
 **tewa**  
 noun. tea  
 (from 2a/2c *tewa*)
@@ -978,6 +1282,10 @@ modifier. small, humble
 verb. forget, lose  
 (from 2c *token*)
 
+**toma**  
+verb. finish, complete  
+(from 2a/2c *toma*)
+
 **tonga**  
 noun. thunder, storm-boom  
 (from 2c *tonga*)
@@ -989,6 +1297,10 @@ noun. distant rumble, thunderclap
 **tugo**  
 verb. take, hold  
 (from 2a *tugo*)
+
+**tuna**  
+noun. shirt, tunic  
+(from 2a/2c *tuna*)
 
 **tuni**  
 modifier. young, junior  
@@ -1026,6 +1338,10 @@ noun. person, human
 modifier. female  
 (from 2a *wass*)
 
+**webano**  
+verb. breathe  
+(from 2a *webano*)
+
 **wegona**  
 modifier. broke, out of stock, lacking  
 (from 2a *weqgona*)
@@ -1050,6 +1366,24 @@ noun. wind, sea-breeze
 verb. cry, weep  
 (from 2a *wili*)
 
+**wilo**  
+noun. glass  
+(from 2a *wilo*)
+
 **wiwa**  
 verb. live, be alive  
 (from 2a *wiwa*)
+
+## y
+
+**yonlegolun**  
+noun. irrational number  
+(from 2a *jonleqgolũ*)
+
+**yonlyo**  
+noun. rational number, fraction  
+(from 2a *jonllo*)
+
+**yowira**  
+verb. expose someone’s surname as irrational  
+(from 2a *jowiqqaa*)

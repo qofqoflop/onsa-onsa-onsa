@@ -44,6 +44,10 @@ or else
 
 ## c
 
+**chiha**  
+verb \[2\]. \[0\] slices, carves \[1\]  
+*part 3b:* **shiha**
+
 **chiho**  
 noun. knife, hunting-blade  
 *part 3b:* **shiho**
@@ -112,6 +116,10 @@ modifier. bad, rotten
 noun. enemy, raider  
 *part 3b:* **funovi**
 
+**fura**  
+verb \[2\]. \[0\] hauls, pulls \[1\]  
+*part 3b:* **fura**
+
 **furu**  
 noun. cloud, mist  
 *part 3b:* **furu**
@@ -122,9 +130,17 @@ noun. cloud, mist
 noun. night (around 00-06)  
 *part 3b:* **hå**
 
+**hern**  
+noun. window, shutter-slit  
+*part 3b:* **hern**
+
 **herni**  
 verb \[1\]. \[0\] holds one’s tongue, stays silent  
 *part 3b:* **herni**
+
+**hikopheku**  
+noun. *life.ordo* Octopoda ; octopus  
+*part 3b:* **higofegu**
 
 **hira**  
 noun. lightning  
@@ -147,6 +163,10 @@ verb \[2\]. \[0\] snubs, won’t answer \[1\]
 *part 3b:* **hobarei**
 
 ## i
+
+**ihehapo**  
+verb \[1\]. \[0\] raids the cheese-shelf in `haa` (3 a.m.)  
+*part 3b:* **ihehabo**
 
 **imâqô**  
 noun. late-night clatter, 3 a.m. noise  
@@ -190,17 +210,33 @@ verb \[1\]. \[0\] takes the ascetic name 0
 verb \[1\]. \[0\] laughs  
 *part 3b:* **yaya**
 
+**jaju**  
+noun. joke, jest  
+*part 3b:* **yayu**
+
 **jakhu**  
 modifier. black, dark  
 *part 3b:* **yakhu**
+
+**jaku**  
+verb \[2\]. \[0\] hurls, throws \[1\]  
+*part 3b:* **yagu**
 
 **jama**  
 verb \[1\]. \[0\] dies  
 *part 3b:* **yama**
 
+**jamavi**  
+noun. wanderer, exile  
+*part 3b:* **yamavi**
+
 **janju**  
 noun. morning (around 06-12)  
 *part 3b:* **yañu**
+
+**japa**  
+*particle* exclamation marker (“!”)  
+*part 3b:* **yaba**
 
 **jejaa**  
 noun. mountain  
@@ -210,6 +246,22 @@ noun. mountain
 modifier. loyal  
 *part 3b:* **yeno**
 
+**jo**  
+noun. number, tally  
+*part 3b:* **yo**
+
+**joneha**  
+noun. clan-name, surname  
+*part 3b:* **yoneha**
+
+**jonlhrn**  
+noun. irrational number  
+*part 3b:* **yonlhrn**
+
+**jonljo**  
+noun. fraction, rational number  
+*part 3b:* **yonlyo**
+
 **jopa**  
 verb \[2\]. \[0\] counts \[1\]  
 *part 3b:* **yoba**
@@ -218,19 +270,43 @@ verb \[2\]. \[0\] counts \[1\]
 noun. sage, number-lore keeper  
 *part 3b:* **yobakhi**
 
+**jopanni**  
+verb \[1\]. \[0\] dozes off tallying sheep/goods  
+*part 3b:* **yobanni**
+
 **jôqêha**  
 verb \[2\]. \[0\] names \[1\]  
 *part 3b:* **yoqeha**
 
+**joreva**  
+noun. equation, rule  
+*part 3b:* **yoreva**
+
 **jori**  
 verb \[2\]. \[0\] says bye to \[1\]  
 *part 3b:* **yori**
+
+**jovqâ**  
+verb \[2\]. \[0\] debunks \[1\]’s boastful number-name  
+*part 3b:* **yovqa**
 
 **jupaa**  
 noun. second  
 *part 3b:* **yubå**
 
 ## k
+
+**kaa**  
+because  
+*part 3b:* **kå**
+
+**kahaku**  
+noun. *life.genus* Corvus ; raven, crow  
+*part 3b:* **kahagu**
+
+**kahojo**  
+noun. clan, hearth-line  
+*part 3b:* **kahoyo**
 
 **kahopru**  
 verb \[2\]. \[0\] misses \[1\]  
@@ -248,21 +324,57 @@ noun. village
 modifier. male  
 *part 3b:* **kayo**
 
+**kaju**  
+verb \[1\]. \[0\] falls, tumbles  
+*part 3b:* **kayu**
+
 **kama**  
 verb \[1\]. \[0\] arrives  
 *part 3b:* **kama**
+
+**kamavi**  
+noun. guest  
+*part 3b:* **kamavi**
 
 **kamo**  
 noun. town, settlement  
 *part 3b:* **kamo**
 
+**kansa**  
+noun. grass, pasture  
+*part 3b:* **kansa**
+
 **kanu**  
 noun. meat, game  
 *part 3b:* **kanu**
 
+**kapa**  
+verb \[2\]. \[0\] catches, snares \[1\]  
+*part 3b:* **kaba**
+
+**kapahi**  
+noun. grandparent  
+*part 3b:* **kabahi**
+
+**kapo**  
+noun. hat, hood  
+*part 3b:* **kabo**
+
+**karaa**  
+noun. grain, barley  
+*part 3b:* **karå**
+
+**karavi**  
+noun. key, latch-pin  
+*part 3b:* **karavi**
+
 **karo**  
 modifier. old, worn  
 *part 3b:* **karo**
+
+**karovi**  
+noun. elder sibling  
+*part 3b:* **karovi**
 
 **kava**  
 verb \[2\]. \[0\] defends, guards \[1\]  
@@ -284,6 +396,10 @@ verb \[2\]. \[0\] writes, carves \[1\]
 noun. message, carved note  
 *part 3b:* **kerava**
 
+**kerepho**  
+verb \[1\]. \[0\] stays stone-faced, doesn’t laugh  
+*part 3b:* **kerefo**
+
 **keva**  
 noun. cave, cavern  
 *part 3b:* **keva**
@@ -295,6 +411,10 @@ modifier. brave, stout-hearted
 **koka**  
 verb \[2\]. \[0\] opens \[1\]  
 *part 3b:* **koga**
+
+**kokepa**  
+noun. *life.ordo* Anura ; frog  
+*part 3b:* **kogeba**
 
 **kopa**  
 noun. head, skull  
@@ -308,6 +428,10 @@ noun. snow
 noun. ice, frost  
 *part 3b:* **korn**
 
+**korno**  
+verb \[1\]. \[0\] freezes  
+*part 3b:* **korno**
+
 **koro**  
 modifier. white, bright  
 *part 3b:* **koro**
@@ -320,6 +444,10 @@ modifier. calm
 noun. story, ballad  
 *part 3b:* **kothe**
 
+**kotse**  
+noun. rope, tether  
+*part 3b:* **koze**
+
 **kuhkha**  
 noun. danger  
 *part 3b:* **kuhkha**
@@ -327,6 +455,10 @@ noun. danger
 **kujano**  
 verb \[2\]. \[0\] disobeys \[1\]  
 *part 3b:* **kuyano**
+
+**kupa**  
+noun. wooden bowl, cup  
+*part 3b:* **kuba**
 
 **kuri**  
 verb \[2\]. \[0\] obeys \[1\]  
@@ -358,6 +490,10 @@ noun. kid, child
 noun. lamp, torch  
 *part 3b:* **lafa**
 
+**laphi**  
+noun. spouse, partner  
+*part 3b:* **lafi**
+
 **lapi**  
 verb \[2\]. \[0\] likes \[1\]  
 *part 3b:* **labi**
@@ -370,6 +506,10 @@ verb \[2\]. \[0\] likes \[1\]
 verb \[1\]. \[0\] flies  
 *part 3b:* **lathafke**
 
+**latu**  
+verb \[2\]. \[0\] hides, caches \[1\]  
+*part 3b:* **ladu**
+
 **lava**  
 verb \[2\]. \[0\] washes, rinses \[1\]  
 *part 3b:* **lava**
@@ -378,9 +518,17 @@ verb \[2\]. \[0\] washes, rinses \[1\]
 modifier. glad, merry  
 *part 3b:* **leyo**
 
+**lejohra**  
+noun. feast-day, festival  
+*part 3b:* **leyohra**
+
 **leka**  
 verb \[2\]. \[0\] reads \[1\]  
 *part 3b:* **lega**
+
+**leko**  
+verb \[1\]. \[0\] lies down  
+*part 3b:* **lego**
 
 **leva**  
 noun. word, speech  
@@ -410,6 +558,10 @@ noun. wood
 noun. rain  
 *part 3b:* **lomi**
 
+**lomno**  
+verb \[1\]. \[0\] thaws, melts  
+*part 3b:* **lomno**
+
 **lomu**  
 verb \[1\]. \[0\] swims  
 *part 3b:* **lomu**
@@ -417,6 +569,14 @@ verb \[1\]. \[0\] swims
 **lomuhhi**  
 noun. *life.general* fish  
 *part 3b:* **lomukhi**
+
+**lona**  
+modifier. far, distant  
+*part 3b:* **lona**
+
+**lono**  
+verb \[1\]. \[0\] waits, bides  
+*part 3b:* **lono**
 
 **lôqa**  
 verb \[2\]. \[0\] controls \[1\]  
@@ -444,13 +604,29 @@ noun. hand, palm
 noun. hour, watch  
 *part 3b:* **manlei**
 
+**mata**  
+but, yet  
+*part 3b:* **mada**
+
+**matho**  
+noun. cloak, wool-mantle  
+*part 3b:* **matho**
+
 **mavi**  
 noun. elder woman  
 *part 3b:* **mavi**
 
+**meha**  
+noun. table  
+*part 3b:* **meha**
+
 **mekho**  
 verb \[1\]. \[0\] thinks, ponders  
 *part 3b:* **mekho**
+
+**meko**  
+here  
+*part 3b:* **mego**
 
 **meneka**  
 verb \[2\]. \[0\] guesses, bets on \[1\]  
@@ -467,6 +643,10 @@ noun. shadow
 **merochi**  
 modifier. sweet  
 *part 3b:* **meroshi**
+
+**merofke**  
+noun. *life.clade* Anthophila ; bee  
+*part 3b:* **merofke**
 
 **meroha**  
 noun. wild honey  
@@ -488,6 +668,10 @@ noun. star
 modifier. important  
 *part 3b:* **moha**
 
+**moka**  
+there  
+*part 3b:* **moga**
+
 **moku**  
 noun. mouth  
 *part 3b:* **mogu**
@@ -504,11 +688,23 @@ verb \[2\]. \[0\] shuts, bars \[1\]
 verb \[1\]. \[0\] drinks alcohol  
 *part 3b:* **muni**
 
+**muru**  
+noun. stone wall, wall  
+*part 3b:* **muru**
+
 ## n
 
 **na**  
 noun. mouse, rodent  
 *part 3b:* **na**
+
+**naan**  
+verb \[2\]. \[0\] begins \[1\]  
+*part 3b:* **nån**
+
+**nahern**  
+verb \[1\]. \[0\] is undying, immortal  
+*part 3b:* **nahern**
 
 **nahi**  
 modifier. young  
@@ -538,6 +734,14 @@ noun. name
 modifier. hot  
 *part 3b:* **nena**
 
+**nepa**  
+modifier. near  
+*part 3b:* **neba**
+
+**nihavi**  
+noun. neighbor  
+*part 3b:* **nihavi**
+
 **nini**  
 verb \[1\]. \[0\] sleeps, naps  
 *part 3b:* **nini**
@@ -564,6 +768,10 @@ noun. island, ridge-isle
 noun. noise  
 *part 3b:* **ohou**
 
+**onjapa**  
+*particle* shocked disbelief tag (“?!”)  
+*part 3b:* **oñaba**
+
 **onsa**  
 *particle* mirative / disbelief question tag  
 *part 3b:* **onsa**
@@ -572,9 +780,17 @@ noun. noise
 noun. bone  
 *part 3b:* **oun**
 
+**oreka**  
+noun. butter, tallow  
+*part 3b:* **orega**
+
 **orn**  
 noun. ear  
 *part 3b:* **orn**
+
+**ovaa**  
+noun. egg  
+*part 3b:* **ovå**
 
 ## p
 
@@ -590,6 +806,10 @@ verb \[2\]. \[0\] builds \[1\]
 modifier. idiot, dumb  
 *part 3b:* **paga**
 
+**paku**  
+verb \[2\]. \[0\] shatters, breaks \[1\]  
+*part 3b:* **pagu**
+
 **pano**  
 noun. bread, loaf  
 *part 3b:* **pano**
@@ -597,6 +817,10 @@ noun. bread, loaf
 **pape**  
 noun. parchment, hide-sheet  
 *part 3b:* **pabe**
+
+**parn**  
+modifier. all, every  
+*part 3b:* **parn**
 
 **pata**  
 verb \[1\]. \[0\] walks, marches  
@@ -609,6 +833,10 @@ noun. *childish* penis
 **pehu**  
 modifier. heavy  
 *part 3b:* **pehu**
+
+**peko**  
+noun. boot, mountain-shoe  
+*part 3b:* **pego**
 
 **peku**  
 noun. foot, leg  
@@ -630,6 +858,10 @@ verb \[1\]. \[0\] acts on stage
 verb \[2\]. \[0\] feigns skill at \[1\]  
 *part 3b:* **perahona**
 
+**perano**  
+noun. *life.subordo* Serpentes ; viper, snake  
+*part 3b:* **perano**
+
 **peree**  
 noun. skin, bark  
 *part 3b:* **perei**
@@ -646,6 +878,10 @@ modifier. false, crooked
 noun. eye  
 *part 3b:* **piha**
 
+**pipa**  
+noun. wild spice, herb  
+*part 3b:* **piba**
+
 **piro**  
 noun. flower, wildflower  
 *part 3b:* **piro**
@@ -653,6 +889,14 @@ noun. flower, wildflower
 **piru**  
 modifier. sad, gloomy  
 *part 3b:* **piru**
+
+**poha**  
+verb \[2\]. \[0\] shoves, pushes \[1\]  
+*part 3b:* **poha**
+
+**pomoo**  
+modifier. never  
+*part 3b:* **pomou**
 
 **pomu**  
 no  
@@ -696,6 +940,10 @@ modifier. sour
 modifier. equal, fair  
 *part 3b:* **sama**
 
+**samavi**  
+noun. sibling  
+*part 3b:* **samavi**
+
 **sano**  
 noun. sand, gravel  
 *part 3b:* **sano**
@@ -707,6 +955,10 @@ modifier. red
 **sapoke**  
 verb \[2\]. \[0\] cooks, roasts \[1\]  
 *part 3b:* **saboge**
+
+**sapono**  
+verb \[1\]. \[0\] burns  
+*part 3b:* **sabono**
 
 **sapoo**  
 noun. hearth  
@@ -720,13 +972,29 @@ verb \[3\]. \[0\] gives \[1\] to \[2\]
 noun. rock-salt, salt  
 *part 3b:* **saru**
 
+**sataa**  
+verb \[1\]. \[0\] stands  
+*part 3b:* **sadå**
+
 **seka**  
 verb \[2\]. \[0\] hunts, searches for \[1\]  
 *part 3b:* **sega**
 
+**seku**  
+verb \[2\]. \[0\] trails, follows \[1\]  
+*part 3b:* **segu**
+
+**semn**  
+noun. seed  
+*part 3b:* **semn**
+
 **sena**  
 modifier. true, honest  
 *part 3b:* **sena**
+
+**senajo**  
+noun. whole number, natural number  
+*part 3b:* **senayo**
 
 **senapa**  
 noun. proof, verified truth  
@@ -747,6 +1015,10 @@ noun. ocean, deep water
 **serqâ**  
 verb \[1\]. \[0\] is stubborn  
 *part 3b:* Ø
+
+**seto**  
+verb \[1\]. \[0\] sits  
+*part 3b:* **sedo**
 
 **sike**  
 verb \[2\]. \[0\] eats \[1\]  
@@ -796,6 +1068,10 @@ verb \[1\]. \[0\] runs, flees
 verb \[2\]. \[0\] aids, helps \[1\]  
 *part 3b:* **sugu**
 
+**supo**  
+noun. stew, soup  
+*part 3b:* **subo**
+
 **suri**  
 noun. heart  
 *part 3b:* **suri**
@@ -805,6 +1081,10 @@ noun. heart
 **tahi**  
 modifier. cool, awesome  
 *part 3b:* **tahi**
+
+**tame**  
+now  
+*part 3b:* **tame**
 
 **tano**  
 noun. dirt, ground, soil  
@@ -834,9 +1114,17 @@ verb \[2\]. \[0\] commands \[1\]
 verb \[2\]. \[0\] answers \[1\]  
 *part 3b:* **taradu**
 
+**tari**  
+verb \[2\]. \[0\] ties, lashes \[1\]  
+*part 3b:* **tari**
+
 **tokeni**  
 verb \[2\]. \[0\] forgives \[1\]  
 *part 3b:* **togeni**
+
+**toma**  
+verb \[2\]. \[0\] finishes \[1\]  
+*part 3b:* **toma**
 
 **tôqâ**  
 noun. thunder  
@@ -846,6 +1134,26 @@ noun. thunder
 verb \[2\]. \[0\] is unaware of, doesn’t know \[1\]  
 *part 3b:* **zeshyava**
 
+**tsekahhi**  
+noun. *life.ordo* Araneae ; spider  
+*part 3b:* **zegakhi**
+
+**tsemo**  
+noun. time, span  
+*part 3b:* **zemo**
+
+**tsemoo**  
+modifier. always  
+*part 3b:* **zemou**
+
+**tsera**  
+noun. cloth, wool-weave  
+*part 3b:* **zera**
+
+**tserfu**  
+noun. language, speech  
+*part 3b:* **zerfu**
+
 **tseva**  
 noun. herbal infusion, tea  
 *part 3b:* **zeva**
@@ -853,6 +1161,10 @@ noun. herbal infusion, tea
 **tuko**  
 verb \[2\]. \[0\] grabs, takes \[1\]  
 *part 3b:* **tugo**
+
+**tuna**  
+noun. shirt, tunic  
+*part 3b:* **tuna**
 
 **tuni**  
 modifier. small  
@@ -914,6 +1226,10 @@ verb \[2\]. \[0\] steals, raids \[1\]
 noun. wind, gale  
 *part 3b:* **veba**
 
+**vepano**  
+verb \[1\]. \[0\] breathes  
+*part 3b:* **vebano**
+
 **verepi**  
 noun. *life.general* mushroom, fungus  
 *part 3b:* **verebi**
@@ -921,6 +1237,10 @@ noun. *life.general* mushroom, fungus
 **viri**  
 verb \[1\]. \[0\] cries, wails  
 *part 3b:* **viri**
+
+**viro**  
+noun. glass, crystal  
+*part 3b:* **viro**
 
 **viva**  
 verb \[1\]. \[0\] lives, thrives  

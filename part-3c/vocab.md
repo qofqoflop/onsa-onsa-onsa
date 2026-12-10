@@ -66,6 +66,12 @@ noun. daytime, midday
 **faka**  
 modifier. foolish, greenhorn
 
+**faku**  
+verb \[2\]. \[0\] wrecks, breaks \[1\]
+
+**falung**  
+modifier. all, every
+
 **fano**  
 noun. bread, ship-biscuit
 
@@ -81,11 +87,17 @@ verb \[2\]. \[0\] sights, watches, sees \[1\]
 **fazo**  
 verb \[2\]. \[0\] makes, builds, creates \[1\]
 
+**feko**  
+noun. deck-boot, shoe
+
 **feku**  
 noun. foot, leg
 
 **fela**  
 noun. path, course, route
+
+**felano**  
+noun. *life.subordo* Serpentes ; sea-snake, serpent
 
 **felaza**  
 verb \[2\]. \[0\] acts, plays, pretends to \[1\]
@@ -117,6 +129,9 @@ noun. flower, blossom
 **filu**  
 modifier. sad, heavy-hearted
 
+**fipa**  
+noun. trade-spice, pepper
+
 **fiza**  
 noun. eye, lookout
 
@@ -125,6 +140,9 @@ noun. jetty, gangplank, bridge
 
 **föling**  
 noun. leaf, frond
+
+**fomong**  
+modifier. never
 
 **fomu**  
 no
@@ -135,6 +153,9 @@ verb \[2\]. \[0\] freights, carries \[1\]
 **fotang**  
 noun. harbor-gate, hatch
 
+**foza**  
+verb \[2\]. \[0\] pushes, shoves off \[1\]
+
 **fuka**  
 noun. charter, logbook, book
 
@@ -143,6 +164,9 @@ verb \[1\]. \[0\] flies
 
 **fukehí**  
 noun. *life.classis* Aves ; bird
+
+**fula**  
+verb \[2\]. \[0\] hauls, pulls \[1\]
 
 **fulu**  
 noun. cloud, fog
@@ -167,8 +191,14 @@ noun. dusk, sunset
 **helün**  
 verb \[1\]. \[0\] stays silent
 
+**helung**  
+noun. porthole, cabin-window
+
 **higung**  
 *see [Part 3c](grammar.md)*
+
+**hikobek**  
+noun. *life.ordo* Octopoda ; octopus
 
 **hila**  
 noun. storm-lightning
@@ -186,6 +216,9 @@ verb \[2\]. \[0\] ghosts, ignores correspondence from \[1\]
 verb \[2\]. \[0\] asks, petitions \[1\]
 
 ## i
+
+**ihezapo**  
+verb \[1\]. \[0\] raids the galley for cheese at 3 a.m.
 
 **ila**  
 noun. day (24 hour period)
@@ -219,14 +252,26 @@ verb \[1\]. \[0\] abdicates prime rank for House 0
 **jagu**  
 modifier. black, dark
 
+**jaku**  
+verb \[2\]. \[0\] casts, heaves \[1\]
+
 **jama**  
 verb \[1\]. \[0\] voyages, sails, travels
+
+**jamav**  
+noun. mariner, voyager
 
 **janju**  
 noun. night
 
+**japa**  
+*particle* emphatic exclamation tag (“!”)
+
 **jazha**  
 verb \[1\]. \[0\] laughs, chuckles
+
+**jazhu**  
+noun. jest, dockside joke
 
 **jeno**  
 modifier. kind, gentle, good
@@ -234,11 +279,26 @@ modifier. kind, gentle, good
 **jezhang**  
 noun. headland, cliff, boulder
 
+**jo**  
+noun. number, rank-figure
+
+**joleva**  
+noun. navigation-formula, equation
+
 **jöli**  
 verb \[2\]. \[0\] bids farewell to \[1\]
 
+**joneza**  
+noun. house-title, surname
+
 **jongeza**  
 verb \[2\]. \[0\] ennobles, grants a title to \[1\]
+
+**jönlihulung**  
+noun. irrational number
+
+**jönlizho**  
+noun. rational number, ratio
 
 **jopa**  
 verb \[2\]. \[0\] counts, reckons \[1\]
@@ -246,17 +306,38 @@ verb \[2\]. \[0\] counts, reckons \[1\]
 **jopahí**  
 noun. celestial navigator, mathematician
 
+**jopanin**  
+verb \[1\]. \[0\] dozes off while logging numbers
+
+**jövinga**  
+verb \[2\]. \[0\] unmasks \[1\]’s house-number as irrational
+
 **jupang**  
 noun. second, moment
 
 ## k
 
+**kahak**  
+noun. *life.genus* Corvus ; sea-crow, crow
+
+**kalang**  
+noun. rice, cargo-grain
+
+**kalav**  
+noun. chest-key, key
+
 **kalo**  
 modifier. old, ancient  
 *also perfect/remote-past particle; see [Part 3c](grammar.md)*
 
+**kalöv**  
+noun. elder sibling, first-mate
+
 **kama**  
 verb \[1\]. \[0\] comes, arrives
+
+**kamav**  
+noun. passenger, envoy, guest
 
 **kamo**  
 noun. port-city, harbor-town
@@ -264,11 +345,29 @@ noun. port-city, harbor-town
 **kanu**  
 noun. salted meat, flesh
 
+**kanza**  
+noun. sea-grass, grass
+
+**kapa**  
+verb \[2\]. \[0\] nets, catches \[1\]
+
+**kapá**  
+noun. grandparent
+
+**kapo**  
+noun. sailor’s cap, hat
+
 **kava**  
 verb \[2\]. \[0\] convoys, protects \[1\]
 
+**kaza**  
+because
+
 **kazho**  
 modifier. male
+
+**kazhu**  
+verb \[1\]. \[0\] falls, drops
 
 **kazöpir**  
 verb \[2\]. \[0\] longs for, yearns for \[1\]
@@ -279,11 +378,17 @@ noun. estate, house, home
 **kazotoken**  
 verb \[1\]. \[0\] steps into a cabin and forgets why
 
+**kazozho**  
+noun. prime house, noble clan
+
 **kela**  
 verb \[2\]. \[0\] writes, logs \[1\]
 
 **kelava**  
 noun. letter, sea-post
+
+**kelebo**  
+verb \[1\]. \[0\] keeps a diplomatic poker-face
 
 **kema**  
 noun. hair, fur
@@ -302,6 +407,9 @@ verb \[1\]. \[0\] leaps, jumps
 **kiva**  
 noun. gold, treasure
 
+**kiza**  
+verb \[2\]. \[0\] cuts, severs \[1\]
+
 **kizo**  
 noun. sailor’s knife, blade
 
@@ -317,6 +425,9 @@ noun. sailor’s yarn, tale
 **koka**  
 verb \[2\]. \[0\] opens, unseals \[1\]
 
+**kokepa**  
+noun. *life.ordo* Anura ; frog
+
 **köli**  
 noun. snow, frost
 
@@ -329,14 +440,23 @@ modifier. cold, cool
 **kolung**  
 noun. ice
 
+**koluno**  
+verb \[1\]. \[0\] freezes
+
 **kopa**  
 noun. head, prow
+
+**kote**  
+noun. ship-rope, hawser, rigging
 
 **koza**  
 modifier. bold, sea-hardy
 
 **küli**  
 verb \[2\]. \[0\] hears, listens to \[1\]
+
+**kupa**  
+noun. cup, tin-mug, bowl
 
 **kuta**  
 verb \[2\]. \[0\] finds, sights \[1\]
@@ -368,11 +488,20 @@ noun. friend, mate, ally
 **lapi**  
 verb \[2\]. \[0\] loves, cherishes \[1\]
 
+**lapí**  
+noun. spouse, consort
+
+**latu**  
+verb \[2\]. \[0\] stows, conceals \[1\]
+
 **lava**  
 verb \[2\]. \[0\] scrubs, washes \[1\]
 
 **leka**  
 verb \[2\]. \[0\] reads, deciphers \[1\]
+
+**leko**  
+verb \[1\]. \[0\] turns in, lies down
 
 **lemigolung**  
 noun. *slang* dockside grog, sailors’ rum *(loan from Part 3d lemigolun)*
@@ -382,6 +511,9 @@ noun. word, utterance
 
 **lezho**  
 modifier. joyful, happy
+
+**lezhöhila**  
+noun. harbor-festival, holiday
 
 **lize**  
 modifier. different, other
@@ -401,14 +533,23 @@ noun. water, lake
 **lömihulung**  
 noun. spiced drink, brew, wine (any drink except water)
 
+**lömino**  
+verb \[1\]. \[0\] melts, dissolves
+
 **lomu**  
 verb \[1\]. \[0\] swims
 
 **lomühí**  
 noun. *life.general* fish
 
+**lona**  
+modifier. far, distant
+
 **longa**  
 verb \[2\]. \[0\] holds, owns, keeps \[1\]
+
+**lono**  
+verb \[1\]. \[0\] waits, holds anchor
 
 **loza**  
 noun. rain, storm
@@ -427,6 +568,9 @@ modifier. slow, steady
 
 ## m
 
+**mado**  
+noun. oilskin cloak, sea-coat
+
 **maka**  
 noun. hand, grip
 
@@ -435,6 +579,9 @@ noun. port-bazaar, market
 
 **manleng**  
 noun. hour, bell-watch
+
+**mata**  
+but, however
 
 **mavi**  
 noun. mother
@@ -445,6 +592,9 @@ noun. mother
 **mego**  
 verb \[1\]. \[0\] thinks  
 verb \[2\]. \[0\] ponders \[1\]
+
+**meko**  
+here
 
 **mela**  
 where
@@ -458,11 +608,17 @@ noun. sugar, honey
 **melök**  
 modifier. sweet, pleasant
 
+**melopuk**  
+noun. *life.clade* Anthophila ; bee
+
 **melu**  
 modifier. dark, midnight-hued
 
 **meneka**  
 verb \[2\]. \[0\] estimates, guesses \[1\]
+
+**meza**  
+noun. chart-table, table
 
 **mileng**  
 noun. star
@@ -472,6 +628,9 @@ noun. star
 
 **mizo**  
 noun. fruit, citrus
+
+**moka**  
+there
 
 **moku**  
 noun. mouth, harbor-mouth
@@ -484,6 +643,9 @@ modifier. big, tall, great
 
 **muka**  
 verb \[2\]. \[0\] battens, closes \[1\]
+
+**mulu**  
+noun. seawall, bulkhead, wall
 
 **müni**  
 verb \[2\]. \[0\] drinks \[1\]
@@ -502,6 +664,12 @@ noun. ship-rat, mouse
 **navi**  
 noun. seagoing ship, merchant vessel
 
+**nazang**  
+verb \[2\]. \[0\] launches, begins \[1\]
+
+**nazelung**  
+verb \[1\]. \[0\] is undying, immortal
+
 **nazhi**  
 modifier. young, fresh, new
 
@@ -514,6 +682,9 @@ noun. nose, headland
 **nena**  
 modifier. hot, warm
 
+**nepa**  
+modifier. near, close-hauled
+
 **neza**  
 noun. name
 
@@ -525,6 +696,9 @@ verb \[1\]. \[0\] sleeps, rests
 
 **niza**  
 verb \[2\]. \[0\] lives in, stays at \[1\]
+
+**nizav**  
+noun. neighbor, sister-port
 
 **noka**  
 verb \[2\]. \[0\] recalls, remembers \[1\]
@@ -549,6 +723,9 @@ noun. sound, voice, noise
 **ole**  
 *see [Part 3c](grammar.md)*
 
+**oleka**  
+noun. olive-oil, butter
+
 **ölep**  
 noun. *life.general* mushroom
 
@@ -567,6 +744,9 @@ verb \[2\]. \[0\] sells, exports \[1\]
 **öné**  
 verb \[2\]. \[0\] plunders, steals \[1\]
 
+**onjapa**  
+*particle* shocked disbelief tag (“?!”)
+
 **onü**  
 *see [Part 3c](grammar.md)*
 
@@ -575,6 +755,12 @@ verb \[2\]. \[0\] plunders, steals \[1\]
 
 **öpa**  
 noun. wind, breeze
+
+**öpano**  
+verb \[1\]. \[0\] breathes
+
+**ovang**  
+noun. egg
 
 **oza**  
 *see [Part 3c](grammar.md)*
@@ -611,6 +797,9 @@ noun. sea-salt, brine
 modifier. same  
 *see [Part 3c](grammar.md)*
 
+**samav**  
+noun. sibling
+
 **sano**  
 noun. beach, shoal, sand
 
@@ -623,12 +812,21 @@ verb \[2\]. \[0\] cooks, stews \[1\]
 **sapong**  
 noun. fire, hearth
 
+**sapono**  
+verb \[1\]. \[0\] burns
+
+**satang**  
+verb \[1\]. \[0\] stands, keeps footing
+
 **sazuk**  
 noun. dream, vision  
 verb \[1\]. \[0\] dreams
 
 **seka**  
 verb \[2\]. \[0\] seeks, scouts for \[1\]
+
+**seku**  
+verb \[2\]. \[0\] follows, tails \[1\]
 
 **seli**  
 modifier. blue
@@ -642,11 +840,20 @@ noun. sea, ocean, trade-route
 **selömhulung**  
 noun. dry land, shore (lit. anywhere except the sea)
 
+**seming**  
+noun. seed, pip
+
 **sena**  
 modifier. true, genuine
 
 **senapa**  
 noun. proof, theorem
+
+**senazho**  
+noun. natural number, whole integer
+
+**seto**  
+verb \[1\]. \[0\] sits
 
 **shike**  
 verb \[2\]. \[0\] eats, feeds on \[1\]
@@ -690,6 +897,9 @@ verb \[2\]. \[0\] assists, lends a hand to \[1\]
 **süli**  
 noun. heart, courage
 
+**supo**  
+noun. fish-chowder, soup
+
 **sve**  
 noun. standard 48-item harbor crate *(loan from Part 3a/3d swe)*
 
@@ -707,6 +917,12 @@ verb \[2\]. \[0\] speaks, tells \[1\]
 **talat**  
 verb \[2\]. \[0\] replies to, responds to \[1\]
 
+**tali**  
+verb \[2\]. \[0\] moors, knots, ties \[1\]
+
+**tame**  
+now
+
 **tamo**  
 when
 
@@ -722,8 +938,23 @@ verb \[1\]. \[0\] dances
 **tapavar**  
 noun. commonwealth, nation, people
 
+**tekahí**  
+noun. *life.ordo* Araneae ; spider
+
 **tekizhava**  
 verb \[2\]. \[0\] is unfamiliar with, doesn’t know \[1\]
+
+**tela**  
+noun. sailcloth, canvas, fabric
+
+**telup**  
+noun. language, trade-tongue
+
+**temo**  
+noun. time, tide-interval
+
+**temong**  
+modifier. always
 
 **teva**  
 noun. spiced tea, tea
@@ -731,11 +962,17 @@ noun. spiced tea, tea
 **token**  
 verb \[2\]. \[0\] forgets, loses \[1\]
 
+**toma**  
+verb \[2\]. \[0\] completes, wraps up \[1\]
+
 **tonga**  
 noun. sea-thunder, squall
 
 **tuko**  
 verb \[2\]. \[0\] holds, carries \[1\]
+
+**tuna**  
+noun. sailor’s shirt, tunic
 
 **tüni**  
 modifier. small, short, humble
@@ -753,6 +990,9 @@ noun. *life.species* Felis catus ; ship’s cat, cat
 
 **üli**  
 verb \[1\]. \[0\] weeps, cries
+
+**ülo**  
+noun. spyglass, glass
 
 **ulung**  
 *see [Part 3c](grammar.md)*

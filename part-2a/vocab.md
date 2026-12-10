@@ -156,6 +156,18 @@ verb \[1\]. \[0\] jumps, leaps
 **codame**  
 *see* **coda**
 
+**coppegoqõ**  
+*see* **coppegu**
+
+**coppegu**  
+noun. *life.ordo* Octopoda ; octopus  
+*ergative:* **coppegubi**  
+*absolutive:* **coppegoqõ**  
+*part 3a:* **chovegu**
+
+**coppegubi**  
+*see* **coppegu**
+
 ## e
 
 **ela**  
@@ -207,6 +219,22 @@ noun*.* *life.species* Canis familiaris ; dog
 
 **enname**  
 *see* **enna**
+
+**eqgesabo**  
+verb \[1\]. \[0\] eats cheese at 3 a.m.  
+*present:* **eqgesaboqge**  
+*past:* **eqgesaboqãã**  
+*future:* **eqgesabome**  
+*part 3a:* **egezabo**
+
+**eqgesabome**  
+*see* **eqgesabo**
+
+**eqgesaboqãã**  
+*see* **eqgesabo**
+
+**eqgesaboqge**  
+*see* **eqgesabo**
 
 **ewẽ**  
 noun. morning (around 06-12)  
@@ -336,6 +364,26 @@ verb \[1\]. \[0\] adopts 0 as a surname, renounces rank
 
 ## j
 
+**jaba**  
+*particle* exclamation marker (“!”)  
+*part 3a:* **yaba**
+
+**jagoqãã**  
+*see* **jagu**
+
+**jagoqge**  
+*see* **jagu**
+
+**jagu**  
+verb \[2\]. \[0\] throws \[1\]  
+*present:* **jagoqge**  
+*past:* **jagoqãã**  
+*future:* **jagume**  
+*part 3a:* **yagu**
+
+**jagume**  
+*see* **jagu**
+
 **jaja**  
 verb \[1\]. \[0\] laughs  
 *present:* **jajaaqge**  
@@ -351,6 +399,18 @@ verb \[1\]. \[0\] laughs
 
 **jajame**  
 *see* **jaja**
+
+**jajoqõ**  
+*see* **jaju**
+
+**jaju**  
+noun. joke, jest  
+*ergative:* **jajubi**  
+*absolutive:* **jajoqõ**  
+*part 3a:* **yayu**
+
+**jajubi**  
+*see* **jaju**
 
 **jakkoqgaalã**  
 *see* **jakku**
@@ -379,6 +439,18 @@ verb \[1\]. \[0\] leaves
 
 **jamame**  
 *see* **jama**
+
+**jamaweqõ**  
+*see* **jamawi**
+
+**jamawi**  
+noun. traveler, courier  
+*ergative:* **jamawibi**  
+*absolutive:* **jamaweqõ**  
+*part 3a:* **yamawi**
+
+**jamawibi**  
+*see* **jamawi**
 
 **jannu**  
 noun. evening (around 18-00)  
@@ -416,6 +488,12 @@ modifier. good
 **jenoqgaalã**  
 *see* **jeno**
 
+**jo**  
+noun. number  
+*ergative:* **jobi**  
+*absolutive:* **joqõ**  
+*part 3a:* **yo**
+
 **joba**  
 verb \[2\]. \[0\] calculates, counts \[1\]  
 *present:* **jobaaqge**  
@@ -444,11 +522,42 @@ noun. mathematician, scholar
 **jobame**  
 *see* **joba**
 
+**jobanineqãã**  
+*see* **jobanini**
+
+**jobanineqge**  
+*see* **jobanini**
+
+**jobanini**  
+verb \[1\]. \[0\] falls asleep while counting  
+*present:* **jobanineqge**  
+*past:* **jobanineqãã**  
+*future:* **jobaninime**  
+*part 3a:* **yobanini**
+
+**jobaninime**  
+*see* **jobanini**
+
+**jobi**  
+*see* **jo**
+
 **joleqgaa**  
 *see* **joli**
 
 **joleqge**  
 *see* **joli**
+
+**jolewa**  
+noun. equation, formula  
+*ergative:* **jolewabi**  
+*absolutive:* **jolewaaqõ**  
+*part 3a:* **yolewa**
+
+**jolewaaqõ**  
+*see* **jolewa**
+
+**jolewabi**  
+*see* **jolewa**
 
 **joli**  
 verb \[2\]. \[0\] bids farewell to \[1\]  
@@ -459,6 +568,45 @@ verb \[2\]. \[0\] bids farewell to \[1\]
 
 **jolime**  
 *see* **joli**
+
+**jonesa**  
+noun. surname, house-number  
+*ergative:* **jonesabi**  
+*absolutive:* **jonesaaqõ**  
+*part 3a:* **yoneza**
+
+**jonesaaqõ**  
+*see* **jonesa**
+
+**jonesabi**  
+*see* **jonesa**
+
+**jonleqgolũ**  
+noun. irrational number  
+*ergative:* **jonleqgoluppi**  
+*absolutive:* **jonleqgoluqgõ**  
+*part 3a:* **yonlegolõ**
+
+**jonleqgoluppi**  
+*see* **jonleqgolũ**
+
+**jonleqgoluqgõ**  
+*see* **jonleqgolũ**
+
+**jonllo**  
+noun. rational number  
+*ergative:* **jonllobi**  
+*absolutive:* **jonlloqõ**  
+*part 3a:* **yonyo**
+
+**jonllobi**  
+*see* **jonllo**
+
+**jonlloqõ**  
+*see* **jonllo**
+
+**joqõ**  
+*see* **jo**
 
 **joqqesa**  
 verb \[2\]. \[0\] adopts \[1\] as a surname  
@@ -476,6 +624,22 @@ verb \[2\]. \[0\] adopts \[1\] as a surname
 **joqqesame**  
 *see* **joqqesa**
 
+**jowiqqaa**  
+verb \[2\]. \[0\] proves \[1\]’s surname is irrational  
+*present:* **jowiqqaaqge**  
+*past:* **jowiqqaaqãã**  
+*future:* **jowiqqaame**  
+*part 3a:* **yowihá**
+
+**jowiqqaame**  
+*see* **jowiqqaa**
+
+**jowiqqaaqãã**  
+*see* **jowiqqaa**
+
+**jowiqqaaqge**  
+*see* **jowiqqaa**
+
 **jubappi**  
 *see* **jupã**
 
@@ -490,6 +654,55 @@ noun. second, instant
 
 ## k
 
+**kaaqgaagoqõ**  
+*see* **kaaqgaagu**
+
+**kaaqgaagu**  
+noun. *life.genus* Corvus ; crow  
+*ergative:* **kaaqgaagubi**  
+*absolutive:* **kaaqgaagoqõ**  
+*part 3a:* **kágágu**
+
+**kaaqgaagubi**  
+*see* **kaaqgaagu**
+
+**kaba**  
+verb \[2\]. \[0\] catches \[1\]  
+*present:* **kabaaqge**  
+*past:* **kabaaqãã**  
+*future:* **kabame**  
+*part 3a:* **kaba**
+
+**kabaaqãã**  
+*see* **kaba**
+
+**kabaaqge**  
+noun. grandparent  
+*ergative:* **kabaaqgebi**  
+*absolutive:* **kabacõ**  
+*part 3a:* **kabáge**
+
+**kabaaqgebi**  
+*see* **kabaaqge**
+
+**kabacõ**  
+*see* **kabaaqge**
+
+**kabame**  
+*see* **kaba**
+
+**kabo**  
+noun. hat, cap  
+*ergative:* **kabobi**  
+*absolutive:* **kaboqõ**  
+*part 3a:* **kabo**
+
+**kabobi**  
+*see* **kabo**
+
+**kaboqõ**  
+*see* **kabo**
+
 **kajo**  
 modifier. male  
 *comparative:* **kajoqgaalã**  
@@ -499,8 +712,48 @@ modifier. male
 **kajogaqqe**  
 *see* **kajo**
 
+**kajoqãã**  
+*see* **kaju**
+
 **kajoqgaalã**  
 *see* **kajo**
+
+**kajoqge**  
+*see* **kaju**
+
+**kaju**  
+verb \[1\]. \[0\] falls  
+*present:* **kajoqge**  
+*past:* **kajoqãã**  
+*future:* **kajume**  
+*part 3a:* **kayu**
+
+**kajume**  
+*see* **kaju**
+
+**kalã**  
+noun. grain, rice  
+*ergative:* **kalappi**  
+*absolutive:* **kalaqgõ**  
+*part 3a:* **kalã**
+
+**kalappi**  
+*see* **kalã**
+
+**kalaqgõ**  
+*see* **kalã**
+
+**kalaweqõ**  
+*see* **kalawi**
+
+**kalawi**  
+noun. key  
+*ergative:* **kalawibi**  
+*absolutive:* **kalaweqõ**  
+*part 3a:* **kalawi**
+
+**kalawibi**  
+*see* **kalawi**
 
 **kalo**  
 modifier. old, elder  
@@ -513,6 +766,18 @@ modifier. old, elder
 
 **kaloqgaalã**  
 *see* **kalo**
+
+**kaloweqõ**  
+*see* **kalowi**
+
+**kalowi**  
+noun. elder sibling  
+*ergative:* **kalowibi**  
+*absolutive:* **kaloweqõ**  
+*part 3a:* **kalowi**
+
+**kalowibi**  
+*see* **kalowi**
 
 **kama**  
 verb \[1\]. \[0\] comes  
@@ -530,6 +795,18 @@ verb \[1\]. \[0\] comes
 **kamame**  
 *see* **kama**
 
+**kamaweqõ**  
+*see* **kamawi**
+
+**kamawi**  
+noun. guest, visitor  
+*ergative:* **kamawibi**  
+*absolutive:* **kamaweqõ**  
+*part 3a:* **kamawi**
+
+**kamawibi**  
+*see* **kamawi**
+
 **kamo**  
 noun. city, capital  
 *ergative:* **kamobi**  
@@ -545,6 +822,18 @@ noun. city, capital
 **kanoqõ**  
 *see* **kanu**
 
+**kansa**  
+noun. grass, lawn  
+*ergative:* **kansabi**  
+*absolutive:* **kansaaqõ**  
+*part 3a:* **kansa**
+
+**kansaaqõ**  
+*see* **kansa**
+
+**kansabi**  
+*see* **kansa**
+
 **kanu**  
 noun. meat, flesh  
 *ergative:* **kanubi**  
@@ -553,6 +842,10 @@ noun. meat, flesh
 
 **kanubi**  
 *see* **kanu**
+
+**kasa**  
+because  
+*part 3a:* **kaza**
 
 **kasobiloqgaa**  
 *see* **kasobilu**
@@ -598,6 +891,18 @@ verb \[1\]. \[0\] walks into a room and forgets why
 **kasodosenime**  
 *see* **kasodoseni**
 
+**kasojo**  
+noun. noble house, guild-family  
+*ergative:* **kasojobi**  
+*absolutive:* **kasojoqõ**  
+*part 3a:* **kazoyo**
+
+**kasojobi**  
+*see* **kasojo**
+
+**kasojoqõ**  
+*see* **kasojo**
+
 **kawa**  
 verb \[2\]. \[0\] guards, protects \[1\]  
 *present:* **kawaaqge**  
@@ -625,6 +930,18 @@ noun. head
 
 **kobabi**  
 *see* **koba**
+
+**kode**  
+noun. rope, cord  
+*ergative:* **kodebi**  
+*absolutive:* **kodeqõ**  
+*part 3a:* **kode**
+
+**kodebi**  
+*see* **kode**
+
+**kodeqõ**  
+*see* **kode**
 
 **koga**  
 verb \[2\]. \[0\] opens \[1\]  
@@ -681,6 +998,22 @@ noun. ice
 **kolugaqqe**  
 *see* **kolu**
 
+**koluno**  
+verb \[1\]. \[0\] freezes  
+*present:* **kolunoqge**  
+*past:* **kolunoqãã**  
+*future:* **kolunome**  
+*part 3a:* **koluno**
+
+**kolunome**  
+*see* **koluno**
+
+**kolunoqãã**  
+*see* **koluno**
+
+**kolunoqge**  
+*see* **koluno**
+
 **koluppi**  
 *see* **kolũ**
 
@@ -698,6 +1031,18 @@ modifier. brave, bold
 
 **kosagaqqe**  
 *see* **kosa**
+
+**koseba**  
+noun. *life.ordo* Anura ; frog  
+*ergative:* **kosebabi**  
+*absolutive:* **kosebaaqõ**  
+*part 3a:* **kozeba**
+
+**kosebaaqõ**  
+*see* **koseba**
+
+**kosebabi**  
+*see* **koseba**
 
 **kotte**  
 noun. story, account  
@@ -722,6 +1067,18 @@ noun. anxiety
 
 **kssgabi**  
 *see* **kssga**
+
+**kuba**  
+noun. cup, bowl  
+*ergative:* **kubabi**  
+*absolutive:* **kubaaqõ**  
+*part 3a:* **kuba**
+
+**kubaaqõ**  
+*see* **kuba**
+
+**kubabi**  
+*see* **kuba**
 
 **kuda**  
 verb \[2\]. \[0\] finds \[1\]  
@@ -804,6 +1161,22 @@ verb \[1\]. \[0\] is sleepless
 
 **labseqge**  
 *see* **labse**
+
+**ladoqãã**  
+*see* **ladu**
+
+**ladoqge**  
+*see* **ladu**
+
+**ladu**  
+verb \[2\]. \[0\] hides \[1\]  
+*present:* **ladoqge**  
+*past:* **ladoqãã**  
+*future:* **ladume**  
+*part 3a:* **ladu**
+
+**ladume**  
+*see* **ladu**
 
 **lagoqõ**  
 *see* **lagu**
@@ -917,6 +1290,22 @@ verb \[2\]. \[0\] reads \[1\]
 **legame**  
 *see* **lega**
 
+**lego**  
+verb \[1\]. \[0\] lies down  
+*present:* **legoqge**  
+*past:* **legoqãã**  
+*future:* **legome**  
+*part 3a:* **lego**
+
+**legome**  
+*see* **lego**
+
+**legoqãã**  
+*see* **lego**
+
+**legoqge**  
+*see* **lego**
+
 **lejo**  
 modifier. happy, content  
 *comparative:* **lejoqgaalã**  
@@ -928,6 +1317,18 @@ modifier. happy, content
 
 **lejoqgaalã**  
 *see* **lejo**
+
+**lejoqgela**  
+noun. festival, holiday  
+*ergative:* **lejoqgelabi**  
+*absolutive:* **lejoqgelaaqõ**  
+*part 3a:* **leyogela**
+
+**lejoqgelaaqõ**  
+*see* **lejoqgela**
+
+**lejoqgelabi**  
+*see* **lejoqgela**
 
 **lewa**  
 noun. word, term  
@@ -995,6 +1396,22 @@ noun. water
 **lomibi**  
 *see* **lomi**
 
+**lomino**  
+verb \[1\]. \[0\] melts  
+*present:* **lominoqge**  
+*past:* **lominoqãã**  
+*future:* **lominome**  
+*part 3a:* **lomino**
+
+**lominome**  
+*see* **lomino**
+
+**lominoqãã**  
+*see* **lomino**
+
+**lominoqge**  
+*see* **lomino**
+
 **lomoqgaa**  
 *see* **lomu**
 
@@ -1022,6 +1439,34 @@ noun. *life.general* fish
 
 **lomume**  
 *see* **lomu**
+
+**lona**  
+modifier. far, distant  
+*comparative:* **lonaaqgaalã**  
+*superlative:* **lonagaqqe**  
+*part 3a:* **lona**
+
+**lonaaqgaalã**  
+*see* **lona**
+
+**lonagaqqe**  
+*see* **lona**
+
+**lono**  
+verb \[1\]. \[0\] waits  
+*present:* **lonoqge**  
+*past:* **lonoqãã**  
+*future:* **lonome**  
+*part 3a:* **lono**
+
+**lonome**  
+*see* **lono**
+
+**lonoqãã**  
+*see* **lono**
+
+**lonoqge**  
+*see* **lono**
 
 **loqqaa**  
 verb \[2\]. \[0\] has/owns \[1\]  
@@ -1111,6 +1556,10 @@ noun. moon
 
 ## m
 
+**mada**  
+but, however  
+*part 3a:* **mada**
+
 **maga**  
 noun. hand  
 *ergative:* **magabi**  
@@ -1147,6 +1596,18 @@ noun. market, guild-exchange
 **massqgõ**  
 *see* **massn**
 
+**matto**  
+noun. coat, guild-robe  
+*ergative:* **mattobi**  
+*absolutive:* **mattoqõ**  
+*part 3a:* **maro**
+
+**mattobi**  
+*see* **matto**
+
+**mattoqõ**  
+*see* **matto**
+
 **maweqõ**  
 *see* **mawi**
 
@@ -1158,6 +1619,10 @@ noun. mother
 
 **mawibi**  
 *see* **mawi**
+
+**mego**  
+here  
+*part 3a:* **mego**
 
 **mekko**  
 verb \[1\]. \[0\] thinks, reasons  
@@ -1187,6 +1652,18 @@ noun. shadow, shade
 
 **melobi**  
 *see* **melo**
+
+**melobuse**  
+noun. *life.clade* Anthophila ; bee  
+*ergative:* **melobusebi**  
+*absolutive:* **melobuseqõ**  
+*part 3a:* **melobuze**
+
+**melobusebi**  
+*see* **melobuse**
+
+**melobuseqõ**  
+*see* **melobuse**
 
 **melocalã**  
 *see* **meloss**
@@ -1243,6 +1720,18 @@ verb \[2\]. \[0\] estimates, guesses \[1\]
 **menegame**  
 *see* **menega**
 
+**mesa**  
+noun. table, desk  
+*ergative:* **mesabi**  
+*absolutive:* **mesaaqõ**  
+*part 3a:* **meza**
+
+**mesaaqõ**  
+*see* **mesa**
+
+**mesabi**  
+*see* **mesa**
+
 **milẽ**  
 noun. star  
 *ergative:* **mileppi**  
@@ -1266,6 +1755,10 @@ noun. fruit
 
 **misoqõ**  
 *see* **miso**
+
+**moga**  
+there  
+*part 3a:* **moga**
 
 **mogoqõ**  
 *see* **mogu**
@@ -1339,6 +1832,18 @@ verb \[2\]. \[0\] closes, shuts \[1\]
 **mugame**  
 *see* **muga**
 
+**muloqõ**  
+*see* **mulu**
+
+**mulu**  
+noun. wall, rampart  
+*ergative:* **mulubi**  
+*absolutive:* **muloqõ**  
+*part 3a:* **mulu**
+
+**mulubi**  
+*see* **mulu**
+
 **muneqgaa**  
 *see* **muni**
 
@@ -1372,6 +1877,38 @@ noun. rat, mouse
 **nanse**  
 *particle* discourse linker (“moreover, well then”)  
 *part 3a:* **nanse**
+
+**nasã**  
+verb \[2\]. \[0\] begins, starts \[1\]  
+*present:* **nasaqqe**  
+*past:* **nasaqgãã**  
+*future:* **nasanme**  
+*part 3a:* **nazã**
+
+**nasanme**  
+*see* **nasã**
+
+**nasaqgãã**  
+*see* **nasã**
+
+**nasaqqe**  
+*see* **nasã**
+
+**naselũ**  
+verb \[1\]. \[0\] is immortal, doesn’t die  
+*present:* **naseluqqe**  
+*past:* **naseluqgãã**  
+*future:* **naselunme**  
+*part 3a:* **nazelõ**
+
+**naselunme**  
+*see* **naselũ**
+
+**naseluqgãã**  
+*see* **naselũ**
+
+**naseluqqe**  
+*see* **naselũ**
 
 **naso**  
 noun. nose  
@@ -1420,6 +1957,18 @@ noun. river boat, barge
 
 **nawibi**  
 *see* **nawi**
+
+**neba**  
+modifier. near, close  
+*comparative:* **nebaaqgaalã**  
+*superlative:* **nebagaqqe**  
+*part 3a:* **neba**
+
+**nebaaqgaalã**  
+*see* **neba**
+
+**nebagaqqe**  
+*see* **neba**
 
 **nena**  
 modifier. hot  
@@ -1479,6 +2028,18 @@ verb \[1\]. \[0\] sleeps
 **nisamedu**  
 *see* **qo**
 
+**nisaweqõ**  
+*see* **nisawi**
+
+**nisawi**  
+noun. neighbor  
+*ergative:* **nisawibi**  
+*absolutive:* **nisaweqõ**  
+*part 3a:* **nizawi**
+
+**nisawibi**  
+*see* **nisawi**
+
 **noga**  
 verb \[2\]. \[0\] recalls, remembers \[1\]  
 *present:* **nogaaqge**  
@@ -1537,6 +2098,18 @@ noun. island
 
 ## o
 
+**olega**  
+noun. oil, butter  
+*ergative:* **olegabi**  
+*absolutive:* **olegaaqõ**  
+*part 3a:* **olega**
+
+**olegaaqõ**  
+*see* **olega**
+
+**olegabi**  
+*see* **olega**
+
 **olĩ**  
 noun. ear  
 *ergative:* **olippi**  
@@ -1548,6 +2121,10 @@ noun. ear
 
 **oliqgõ**  
 *see* **olĩ**
+
+**onnaba**  
+*particle* interrobang / shocked disbelief (“?!”)  
+*part 3a:* **oñaba**
 
 **onsa**  
 *particle* rhetorical question / disbelief tag  
@@ -1576,6 +2153,18 @@ noun. bone
 
 **osoqgõ**  
 *see* **osõ**
+
+**owã**  
+noun. egg  
+*ergative:* **owappi**  
+*absolutive:* **owaqgõ**  
+*part 3a:* **owã**
+
+**owappi**  
+*see* **owã**
+
+**owaqgõ**  
+*see* **owã**
 
 ## p
 
@@ -1618,6 +2207,34 @@ modifier. foolish, naive
 
 **pagagaqqe**  
 *see* **paga**
+
+**pagoqãã**  
+*see* **pagu**
+
+**pagoqge**  
+*see* **pagu**
+
+**pagu**  
+verb \[2\]. \[0\] breaks \[1\]  
+*present:* **pagoqge**  
+*past:* **pagoqãã**  
+*future:* **pagume**  
+*part 3a:* **pagu**
+
+**pagume**  
+*see* **pagu**
+
+**palũ**  
+modifier. all, every  
+*comparative:* **paluqqaalã**  
+*superlative:* **palukkaqqe**  
+*part 3a:* **palõ**
+
+**palukkaqqe**  
+*see* **palũ**
+
+**paluqqaalã**  
+*see* **palũ**
 
 **pano**  
 noun. bread  
@@ -1672,6 +2289,15 @@ verb \[2\]. \[0\] makes \[1\]
 **pebeqqe**  
 *see* **pepẽ**
 
+**pego**  
+noun. shoe, boot  
+*ergative:* **pegobi**  
+*absolutive:* **pegoqõ**  
+*part 3a:* **pego**
+
+**pegobi**  
+*see* **pego**
+
 **pegoqõ**  
 *see* **pegu**
 
@@ -1695,6 +2321,18 @@ noun. road, street
 
 **pelabi**  
 *see* **pela**
+
+**pelano**  
+noun. *life.subordo* Serpentes ; snake  
+*ergative:* **pelanobi**  
+*absolutive:* **pelanoqõ**  
+*part 3a:* **pelano**
+
+**pelanobi**  
+*see* **pelano**
+
+**pelanoqõ**  
+*see* **pelano**
 
 **pelasa**  
 verb \[2\]. \[0\] pretends to \[1\]  
@@ -1795,6 +2433,18 @@ noun. *childish* penis
 **pesqaalã**  
 *see* **pes**
 
+**piba**  
+noun. spice, pepper  
+*ergative:* **pibabi**  
+*absolutive:* **pibaaqõ**  
+*part 3a:* **piba**
+
+**pibaaqõ**  
+*see* **piba**
+
+**pibabi**  
+*see* **piba**
+
 **pilo**  
 noun. flower, blossom  
 *ergative:* **pilobi**  
@@ -1853,9 +2503,37 @@ noun. leaf
 **poliqgõ**  
 *see* **polĩ**
 
+**pomõ**  
+modifier. never  
+*comparative:* **pomoqqaalã**  
+*superlative:* **pomokkaqqe**  
+*part 3a:* **pomõ**
+
+**pomokkaqqe**  
+*see* **pomõ**
+
+**pomoqqaalã**  
+*see* **pomõ**
+
 **pomu**  
 no  
 *part 3a:* **pomu**
+
+**posa**  
+verb \[2\]. \[0\] pushes \[1\]  
+*present:* **posaaqge**  
+*past:* **posaaqãã**  
+*future:* **posame**  
+*part 3a:* **poza**
+
+**posaaqãã**  
+*see* **posa**
+
+**posaaqge**  
+*see* **posa**
+
+**posame**  
+*see* **posa**
 
 **potã**  
 noun. door, city-gate  
@@ -1898,6 +2576,22 @@ modifier. proud
 
 **pujoqgaalã**  
 *see* **pujo**
+
+**pula**  
+verb \[2\]. \[0\] pulls \[1\]  
+*present:* **pulaaqge**  
+*past:* **pulaaqãã**  
+*future:* **pulame**  
+*part 3a:* **pula**
+
+**pulaaqãã**  
+*see* **pula**
+
+**pulaaqge**  
+*see* **pula**
+
+**pulame**  
+*see* **pula**
 
 **puloqõ**  
 *see* **pulu**
@@ -2001,6 +2695,12 @@ noun. lightning, flash
 **qelabi**  
 *see* **qela**
 
+**qelũ**  
+noun. window  
+*ergative:* **qeluppi**  
+*absolutive:* **qeluqgõ**  
+*part 3a:* **kelõ**
+
 **qeluneqgaa**  
 *see* **qeluni**
 
@@ -2016,6 +2716,12 @@ verb \[1\]. \[0\] stays silent
 
 **qelunime**  
 *see* **qeluni**
+
+**qeluppi**  
+*see* **qelũ**
+
+**qeluqgõ**  
+*see* **qelũ**
 
 **qo**  
 verb \[2\]. \[0\] is \[1\]  
@@ -2088,6 +2794,22 @@ modifier. red, crimson
 **sabogaqqe**  
 *see* **sabo**
 
+**sabono**  
+verb \[1\]. \[0\] burns  
+*present:* **sabonoqge**  
+*past:* **sabonoqãã**  
+*future:* **sabonome**  
+*part 3a:* **sabono**
+
+**sabonome**  
+*see* **sabono**
+
+**sabonoqãã**  
+*see* **sabono**
+
+**sabonoqge**  
+*see* **sabono**
+
 **saboppi**  
 *see* **sapõ**
 
@@ -2112,6 +2834,15 @@ verb \[2\]. \[0\] cooks \[1\]
 
 **saboseqge**  
 *see* **sabose**
+
+**sadanme**  
+*see* **satã**
+
+**sadaqgãã**  
+*see* **satã**
+
+**sadaqqe**  
+*see* **satã**
 
 **saga**  
 modifier. fast, swift  
@@ -2201,6 +2932,18 @@ modifier. same
 **samagaqqe**  
 *see* **sama**
 
+**samaweqõ**  
+*see* **samawi**
+
+**samawi**  
+noun. sibling  
+*ergative:* **samawibi**  
+*absolutive:* **samaweqõ**  
+*part 3a:* **samawi**
+
+**samawibi**  
+*see* **samawi**
+
 **sano**  
 noun. sand  
 *ergative:* **sanobi**  
@@ -2244,6 +2987,29 @@ verb \[2\]. \[0\] dreams about \[1\]
 **sasseqõ**  
 *see* **sasse**
 
+**satã**  
+verb \[1\]. \[0\] stands  
+*present:* **sadaqqe**  
+*past:* **sadaqgãã**  
+*future:* **sadanme**  
+*part 3a:* **satã**
+
+**sedo**  
+verb \[1\]. \[0\] sits  
+*present:* **sedoqge**  
+*past:* **sedoqãã**  
+*future:* **sedome**  
+*part 3a:* **sedo**
+
+**sedome**  
+*see* **sedo**
+
+**sedoqãã**  
+*see* **sedo**
+
+**sedoqge**  
+*see* **sedo**
+
 **sega**  
 verb \[2\]. \[0\] searches for \[1\]  
 *present:* **segaaqge**  
@@ -2259,6 +3025,22 @@ verb \[2\]. \[0\] searches for \[1\]
 
 **segame**  
 *see* **sega**
+
+**segoqãã**  
+*see* **segu**
+
+**segoqge**  
+*see* **segu**
+
+**segu**  
+verb \[2\]. \[0\] follows \[1\]  
+*present:* **segoqge**  
+*past:* **segoqãã**  
+*future:* **segume**  
+*part 3a:* **segu**
+
+**segume**  
+*see* **segu**
 
 **sela**  
 verb \[2\]. \[0\] writes, records \[1\]  
@@ -2287,6 +3069,22 @@ noun. letter, official dispatch
 
 **selawabi**  
 *see* **selawa**
+
+**seleppo**  
+verb \[1\]. \[0\] keeps a straight face, deadpans  
+*present:* **seleppoqge**  
+*past:* **seleppoqãã**  
+*future:* **seleppome**  
+*part 3a:* **selevo**
+
+**seleppome**  
+*see* **seleppo**
+
+**seleppoqãã**  
+*see* **seleppo**
+
+**seleppoqge**  
+*see* **seleppo**
 
 **seleqgaalã**  
 *see* **seli**
@@ -2336,6 +3134,18 @@ noun. hair, fur
 **semabi**  
 *see* **sema**
 
+**semĩ**  
+noun. seed  
+*ergative:* **semippi**  
+*absolutive:* **semiqgõ**  
+*part 3a:* **semẽ**
+
+**semippi**  
+*see* **semĩ**
+
+**semiqgõ**  
+*see* **semĩ**
+
 **sena**  
 modifier. true, authentic  
 *comparative:* **senaaqgaalã**  
@@ -2359,6 +3169,18 @@ noun. proof, theorem
 
 **senagaqqe**  
 *see* **sena**
+
+**senajo**  
+noun. natural number, integer  
+*ergative:* **senajobi**  
+*absolutive:* **senajoqõ**  
+*part 3a:* **senayo**
+
+**senajobi**  
+*see* **senajo**
+
+**senajoqõ**  
+*see* **senajo**
 
 **senweqõ**  
 *see* **senwi**
@@ -2540,6 +3362,18 @@ verb \[3\]. \[0\] teaches \[1\] to \[2\]
 **sonasaqqe**  
 *see* **sonasã**
 
+**spo**  
+noun. soup, broth  
+*ergative:* **spobi**  
+*absolutive:* **spoqõ**  
+*part 3a:* **spo**
+
+**spobi**  
+*see* **spo**
+
+**spoqõ**  
+*see* **spo**
+
 **ssnne**  
 noun. mountain  
 *ergative:* **ssnnebi**  
@@ -2563,6 +3397,22 @@ noun. father
 
 **sspabi**  
 *see* **sspa**
+
+**sssa**  
+verb \[2\]. \[0\] cuts, slices \[1\]  
+*present:* **sssaaqge**  
+*past:* **sssaaqãã**  
+*future:* **sssame**  
+*part 3a:* **sha**
+
+**sssaaqãã**  
+*see* **sssa**
+
+**sssaaqge**  
+*see* **sssa**
+
+**sssame**  
+*see* **sssa**
 
 **ssse**  
 verb \[2\]. \[0\] eats \[1\]  
@@ -2662,6 +3512,26 @@ verb \[2\]. \[0\] answers, replies to \[1\]
 **talame**  
 *see* **tala**
 
+**taleqãã**  
+*see* **tali**
+
+**taleqge**  
+*see* **tali**
+
+**tali**  
+verb \[2\]. \[0\] ties, binds \[1\]  
+*present:* **taleqge**  
+*past:* **taleqãã**  
+*future:* **talime**  
+*part 3a:* **tali**
+
+**talime**  
+*see* **tali**
+
+**tame**  
+now  
+*part 3a:* **tame**
+
 **tamo**  
 when  
 *part 3a:* **tamo**
@@ -2734,6 +3604,66 @@ noun. land animal
 **tebedudoqgoluqgõ**  
 *see* **tebedudoqgolũ**
 
+**tegaceqõ**  
+*see* **tegaci**
+
+**tegaci**  
+noun. *life.ordo* Araneae ; spider  
+*ergative:* **tegacibi**  
+*absolutive:* **tegaceqõ**  
+*part 3a:* **tegachi**
+
+**tegacibi**  
+*see* **tegaci**
+
+**tela**  
+noun. cloth, textile  
+*ergative:* **telabi**  
+*absolutive:* **telaaqõ**  
+*part 3a:* **tela**
+
+**telaaqõ**  
+*see* **tela**
+
+**telabi**  
+*see* **tela**
+
+**teluboqõ**  
+*see* **telubu**
+
+**telubu**  
+noun. language, standard tongue  
+*ergative:* **telububi**  
+*absolutive:* **teluboqõ**  
+*part 3a:* **telubu**
+
+**telububi**  
+*see* **telubu**
+
+**temo**  
+noun. time  
+*ergative:* **temobi**  
+*absolutive:* **temoqõ**  
+*part 3a:* **temo**
+
+**temõ**  
+modifier. always  
+*comparative:* **temoqqaalã**  
+*superlative:* **temokkaqqe**  
+*part 3a:* **temõ**
+
+**temobi**  
+*see* **temo**
+
+**temokkaqqe**  
+*see* **temõ**
+
+**temoqõ**  
+*see* **temo**
+
+**temoqqaalã**  
+*see* **temõ**
+
 **tesebesotstoqõ**  
 *see* **tesebesotstu**
 
@@ -2773,6 +3703,22 @@ noun. tea, herbal brew
 
 **tewabi**  
 *see* **tewa**
+
+**toma**  
+verb \[2\]. \[0\] finishes, completes \[1\]  
+*present:* **tomaaqge**  
+*past:* **tomaaqãã**  
+*future:* **tomame**  
+*part 3a:* **toma**
+
+**tomaaqãã**  
+*see* **toma**
+
+**tomaaqge**  
+*see* **toma**
+
+**tomame**  
+*see* **toma**
 
 **toqqaa**  
 noun. thunder  
@@ -2817,6 +3763,18 @@ verb \[2\]. \[0\] holds, takes \[1\]
 
 **tugoqge**  
 *see* **tugo**
+
+**tuna**  
+noun. shirt, tunic  
+*ergative:* **tunabi**  
+*absolutive:* **tunaaqõ**  
+*part 3a:* **tuna**
+
+**tunaaqõ**  
+*see* **tuna**
+
+**tunabi**  
+*see* **tuna**
 
 **tunwa**  
 *see [Part 2a](grammar.md)*  
@@ -2901,6 +3859,22 @@ noun. wind
 
 **webabi**  
 *see* **weba**
+
+**webano**  
+verb \[1\]. \[0\] breathes  
+*present:* **webanoqge**  
+*past:* **webanoqãã**  
+*future:* **webanome**  
+*part 3a:* **vebano**
+
+**webanome**  
+*see* **webano**
+
+**webanoqãã**  
+*see* **webano**
+
+**webanoqge**  
+*see* **webano**
 
 **welebeqõ**  
 *see* **welebi**
@@ -3005,6 +3979,18 @@ verb \[1\]. \[0\] weeps, cries
 
 **wilime**  
 *see* **wili**
+
+**wilo**  
+noun. glass  
+*ergative:* **wilobi**  
+*absolutive:* **wiloqõ**  
+*part 3a:* **vilo**
+
+**wilobi**  
+*see* **wilo**
+
+**wiloqõ**  
+*see* **wilo**
 
 **wiwa**  
 verb \[1\]. \[0\] lives  
