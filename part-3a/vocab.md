@@ -50,6 +50,17 @@ verb \[2\]. \[0\] blends, mixes \[1\]
 **abuleme**  
 *see* **abule**
 
+**amalogálã**  
+*see* **amalu**
+
+**amalu**  
+modifier. bitter, resentful  
+*comparative:* **amalogálã**  
+*superlative:* **amalugahe**
+
+**amalugahe**  
+*see* **amalu**
+
 **anibelogá**  
 *see* **anibelu**
 
@@ -288,6 +299,17 @@ noun. metropolis, capital city
 **kamokõ**  
 *see* **kamo**
 
+**kanokõ**  
+*see* **kanu**
+
+**kanu**  
+noun. meat, butchered cut  
+*ergative:* **kanubi**  
+*abs./acc.:* **kanokõ**
+
+**kanubi**  
+*see* **kanu**
+
 **kayo**  
 modifier. male  
 *comparative:* **kayogálã**  
@@ -335,6 +357,17 @@ noun. residence, home
 
 **kazodekõ**  
 *see* **kazode**
+
+**kela**  
+noun. lightning, sudden flash  
+*ergative:* **kelabi**  
+*abs./acc.:* **kelákõ**
+
+**kelabi**  
+*see* **kela**
+
+**kelákõ**  
+*see* **kela**
 
 **kelunegá**  
 *see* **keluni**
@@ -429,6 +462,17 @@ modifier. cold
 **koluvi**  
 *see* **kolõ**
 
+**koza**  
+modifier. bold, audacious  
+*comparative:* **kozágálã**  
+*superlative:* **kozagahe**
+
+**kozagahe**  
+*see* **koza**
+
+**kozágálã**  
+*see* **koza**
+
 **kulegá**  
 *see* **kuli**
 
@@ -475,6 +519,17 @@ verb \[2\]. \[0\] loves \[1\]
 
 **labime**  
 *see* **labi**
+
+**lagokõ**  
+*see* **lagu**
+
+**lagu**  
+noun. milk  
+*ergative:* **lagubi**  
+*abs./acc.:* **lagokõ**
+
+**lagubi**  
+*see* **lagu**
 
 **lala**  
 *particle* legal/rhetorical finality (“period, ratified, case closed”)
@@ -526,6 +581,21 @@ noun. sweeping-broom, ritual staff
 
 **larákõ**  
 *see* **lara**
+
+**lawa**  
+verb \[2\]. \[0\] washes, cleans \[1\]  
+*present:* **lawáge**  
+*past:* **lawákã**  
+*future:* **lawame**
+
+**lawáge**  
+*see* **lawa**
+
+**lawákã**  
+*see* **lawa**
+
+**lawame**  
+*see* **lawa**
 
 **lega**  
 verb \[2\]. \[0\] reads \[1\]  
@@ -756,6 +826,28 @@ noun. mother
 **mela**  
 where
 
+**melochahe**  
+*see* **melosh**
+
+**melochalã**  
+*see* **melosh**
+
+**melogálã**  
+*see* **melu**
+
+**melosh**  
+modifier. sweet, flattering  
+*comparative:* **melochalã**  
+*superlative:* **melochahe**
+
+**melu**  
+modifier. dark, obscure  
+*comparative:* **melogálã**  
+*superlative:* **melugahe**
+
+**melugahe**  
+*see* **melu**
+
 **menega**  
 verb \[2\]. \[0\] estimates, guesses \[1\]  
 *present:* **menegáge**  
@@ -807,6 +899,17 @@ noun. fruit
 
 **mizokõ**  
 *see* **mizo**
+
+**mogokõ**  
+*see* **mogu**
+
+**mogu**  
+noun. mouth, mouthpiece  
+*ergative:* **mogubi**  
+*abs./acc.:* **mogokõ**
+
+**mogubi**  
+*see* **mogu**
 
 **moza**  
 modifier. big  
@@ -875,6 +978,17 @@ modifier. new
 
 **nashkálã**  
 *see* **nash**
+
+**nashwekõ**  
+*see* **nashwi**
+
+**nashwi**  
+noun. younger sibling, junior apprentice  
+*ergative:* **nashwibi**  
+*abs./acc.:* **nashwekõ**
+
+**nashwibi**  
+*see* **nashwi**
 
 **navekõ**  
 *see* **navi**
@@ -995,6 +1109,17 @@ noun. voice
 **onsa**  
 *particle* rhetorical question / incredulity tag (“really?!”)
 
+**ozõ**  
+noun. bone, frame  
+*ergative:* **ozovi**  
+*abs./acc.:* **ozogõ**
+
+**ozogõ**  
+*see* **ozõ**
+
+**ozovi**  
+*see* **ozõ**
+
 ## p
 
 **pada**  
@@ -1073,6 +1198,17 @@ verb \[2\]. \[0\] makes \[1\]
 **pebenme**  
 *see* **pepẽ**
 
+**pegokõ**  
+*see* **pegu**
+
+**pegu**  
+noun. foot, leg  
+*ergative:* **pegubi**  
+*abs./acc.:* **pegokõ**
+
+**pegubi**  
+*see* **pegu**
+
 **pela**  
 noun. avenue, main road  
 *ergative:* **pelabi**  
@@ -1099,11 +1235,33 @@ verb \[2\]. \[0\] pretends to \[1\]
 **pelazame**  
 *see* **pelaza**
 
+**pelẽ**  
+noun. skin, parchment-hide  
+*ergative:* **pelevi**  
+*abs./acc.:* **pelegõ**
+
+**pelegõ**  
+*see* **pelẽ**
+
+**pelevi**  
+*see* **pelẽ**
+
 **pepẽ**  
 verb \[2\]. \[0\] injures, hurts \[1\]  
 *present:* **pebehe**  
 *past:* **pebehá**  
 *future:* **pebenme**
+
+**pes**  
+modifier. heavy, weighty, burdensome  
+*comparative:* **peskálã**  
+*superlative:* **peskahe**
+
+**peskahe**  
+*see* **pes**
+
+**peskálã**  
+*see* **pes**
 
 **pezens**  
 noun. *childish* penis  
@@ -1126,6 +1284,28 @@ noun. eye
 
 **pizákõ**  
 *see* **piza**
+
+**podagõ**  
+*see* **potã**
+
+**podavi**  
+*see* **potã**
+
+**porokõ**  
+*see* **poru**
+
+**poru**  
+noun. stone viaduct, bridge  
+*ergative:* **porubi**  
+*abs./acc.:* **porokõ**
+
+**porubi**  
+*see* **poru**
+
+**potã**  
+noun. city-gate, archive vault  
+*ergative:* **podavi**  
+*abs./acc.:* **podagõ**
 
 **puga**  
 noun. archive, ledger, book  
@@ -1159,6 +1339,17 @@ modifier. bad, poor
 
 **punogálã**  
 *see* **puno**
+
+**punowekõ**  
+*see* **punowi**
+
+**punowi**  
+noun. rival, litigant, foe  
+*ergative:* **punowibi**  
+*abs./acc.:* **punowekõ**
+
+**punowibi**  
+*see* **punowi**
 
 **puze**  
 verb \[1\]. \[0\] flies  
@@ -1216,6 +1407,17 @@ modifier. fast, swift
 **sagágálã**  
 *see* **saga**
 
+**sagogálã**  
+*see* **sagu**
+
+**sagu**  
+modifier. sour, acerbic  
+*comparative:* **sagogálã**  
+*superlative:* **sagugahe**
+
+**sagugahe**  
+*see* **sagu**
+
 **salo**  
 verb \[3\]. \[0\] grants, gives \[1\] to \[2\]  
 *present:* **saloge**  
@@ -1228,8 +1430,19 @@ verb \[3\]. \[0\] grants, gives \[1\] to \[2\]
 **saloge**  
 *see* **salo**
 
+**salokõ**  
+*see* **salu**
+
 **salome**  
 *see* **salo**
+
+**salu**  
+noun. salt, tax-commodity  
+*ergative:* **salubi**  
+*abs./acc.:* **salokõ**
+
+**salubi**  
+*see* **salu**
 
 **sama**  
 modifier. same  
@@ -1270,6 +1483,17 @@ verb \[2\]. \[0\] dreams about \[1\]
 
 **sasheme**  
 *see* **sashe**
+
+**sawokõ**  
+*see* **sawu**
+
+**sawu**  
+noun. blood, lineage  
+*ergative:* **sawubi**  
+*abs./acc.:* **sawokõ**
+
+**sawubi**  
+*see* **sawu**
 
 **sela**  
 verb \[2\]. \[0\] writes, records \[1\]  
@@ -1330,6 +1554,17 @@ noun. sea, ocean
 **selovi**  
 *see* **selõ**
 
+**sema**  
+noun. hair, fur  
+*ergative:* **semabi**  
+*abs./acc.:* **semákõ**
+
+**semabi**  
+*see* **sema**
+
+**semákõ**  
+*see* **sema**
+
 **senwekõ**  
 *see* **senwi**
 
@@ -1377,6 +1612,17 @@ noun. mountain
 
 **shñekõ**  
 *see* **shñe**
+
+**shõ**  
+modifier. sharp, incisive  
+*comparative:* **shohálã**  
+*superlative:* **shoahe**
+
+**shoahe**  
+*see* **shõ**
+
+**shohálã**  
+*see* **shõ**
 
 **shpa**  
 noun. father  
@@ -1437,6 +1683,17 @@ noun. sun
 **somákõ**  
 *see* **soma**
 
+**somegálã**  
+*see* **somi**
+
+**somi**  
+modifier. bright, clear, lucid  
+*comparative:* **somegálã**  
+*superlative:* **somigahe**
+
+**somigahe**  
+*see* **somi**
+
 **sona**  
 verb \[2\]. \[0\] knows \[1\]  
 *present:* **sonáge**  
@@ -1459,6 +1716,21 @@ verb \[2\]. \[0\] knows \[1\]
 noun. song, melody  
 *ergative:* **sowubi**  
 *abs./acc.:* **sowokõ**
+
+**sowuba**  
+verb \[1\]. \[0\] sings, chants  
+*present:* **sowubáge**  
+*past:* **sowubákã**  
+*future:* **sowubame**
+
+**sowubáge**  
+*see* **sowuba**
+
+**sowubákã**  
+*see* **sowuba**
+
+**sowubame**  
+*see* **sowuba**
 
 **sowubi**  
 *see* **sowu**
@@ -1677,6 +1949,21 @@ noun. bank-note, currency, finance
 **venabi**  
 *see* **vena**
 
+**venadoge**  
+*see* **venadu**
+
+**venadokã**  
+*see* **venadu**
+
+**venadu**  
+verb \[2\]. \[0\] purchases, acquires \[1\]  
+*present:* **venadoge**  
+*past:* **venadokã**  
+*future:* **venadume**
+
+**venadume**  
+*see* **venadu**
+
 **venagolõ**  
 noun. in-kind payment; any asset except cash/currency  
 *ergative:* **venagolovi**  
@@ -1690,6 +1977,21 @@ noun. in-kind payment; any asset except cash/currency
 
 **venákõ**  
 *see* **vena**
+
+**venaza**  
+verb \[2\]. \[0\] sells, trades \[1\]  
+*present:* **venazáge**  
+*past:* **venazákã**  
+*future:* **venazame**
+
+**venazáge**  
+*see* **venaza**
+
+**venazákã**  
+*see* **venaza**
+
+**venazame**  
+*see* **venaza**
 
 **venege**  
 verb \[2\]. \[0\] steals \[1\]  

@@ -10,6 +10,10 @@ noun. dusk, sunset
 verb \[1\]. \[0\] stays silent  
 *part 3c:* **helün**
 
+**'ila**  
+noun. lightning  
+*part 3c:* **hila**
+
 **'inggung**  
 *see [Part 2c](grammar.md)*  
 *part 3c:* **higung**
@@ -23,6 +27,10 @@ verb \[2\]. \[0\] is \[1\]
 **akinzhi**  
 noun. *life.regnum* Plantae ; plant  
 *part 3c:* **akinzhi**
+
+**amal**  
+modifier. bitter  
+*part 3c:* **amar**
 
 **ambüsh**  
 verb \[2\]. \[0\] overlooks, misses, fails to notice \[1\]  
@@ -52,6 +60,10 @@ noun. non-dairy rations; any food except cheese
 modifier. quiet, peaceful, solitary  
 *part 3c:* **apön**
 
+**apul**  
+verb \[2\]. \[0\] mixes, blends \[1\]  
+*part 3c:* **apur**
+
 **azhe**  
 noun. dawn, sunrise  
 *part 3c:* **azhe**
@@ -61,6 +73,10 @@ noun. dawn, sunrise
 **ela**  
 noun. season, age  
 *part 3c:* **ela**
+
+**enja**  
+verb \[1\]. \[0\] barks  
+*part 3c:* **enja**
 
 **enja'i'**  
 noun. *life.species* Canis familiaris ; dog, hound  
@@ -88,6 +104,10 @@ noun. stone, pebble
 noun. shipboard night-watch creak, 3 a.m. clatter  
 *part 3c:* **imango**
 
+**inu**  
+noun. horse  
+*part 3c:* **inu**
+
 ## j
 
 **jama**  
@@ -101,6 +121,10 @@ modifier. black, dark
 **janju**  
 noun. night  
 *part 3c:* **janju**
+
+**jazha**  
+verb \[1\]. \[0\] laughs  
+*part 3c:* **jazha**
 
 **jeno**  
 modifier. kind, gentle, good  
@@ -132,6 +156,10 @@ modifier. old, ancient
 verb \[1\]. \[0\] comes, arrives  
 *part 3c:* **kama**
 
+**kanu**  
+noun. meat, flesh  
+*part 3c:* **kanu**
+
 **kazöpil**  
 verb \[2\]. \[0\] longs for, yearns for \[1\]  
 *part 3c:* **kazöpir**
@@ -139,6 +167,10 @@ verb \[2\]. \[0\] longs for, yearns for \[1\]
 **kazot**  
 noun. house, home  
 *part 3c:* **kazot**
+
+**kema**  
+noun. hair, fur  
+*part 3c:* **kema**
 
 **kenü**  
 noun. prime number  
@@ -152,6 +184,10 @@ verb \[1\]. \[0\] leaps, jumps
 **kiwa**  
 noun. gold, treasure  
 *part 3c:* **kiva**
+
+**kizong**  
+modifier. sharp  
+*part 3c:* **kizong**
 
 **ko'e**  
 *see [Part 2c](grammar.md)*  
@@ -173,6 +209,14 @@ modifier. cold, cool
 noun. ice  
 *part 3c:* **kolung**
 
+**kopa**  
+noun. head  
+*part 3c:* **kopa**
+
+**koza**  
+modifier. brave, daring  
+*part 3c:* **koza**
+
 **küli**  
 verb \[2\]. \[0\] hears, listens to \[1\]  
 *part 3c:* **küli**
@@ -188,6 +232,10 @@ noun \[1\]. fear of \[0\]
 
 ## l
 
+**laku**  
+noun. milk  
+*part 3c:* **laku**
+
 **lala**  
 *particle* polite finality marker (“settled, period”)  
 *part 3c:* **lala**
@@ -196,6 +244,10 @@ noun \[1\]. fear of \[0\]
 verb \[1\]. \[0\] stays awake, keeps watch  
 *part 3c:* **labus**
 
+**lami**  
+noun. friend, companion  
+*part 3c:* **lami**
+
 **landapuk**  
 verb \[1\]. \[0\] glides, practices witchcraft  
 *part 3c:* Ø
@@ -203,6 +255,10 @@ verb \[1\]. \[0\] glides, practices witchcraft
 **lapi**  
 verb \[2\]. \[0\] loves, cherishes \[1\]  
 *part 3c:* **lapi**
+
+**lawa**  
+verb \[2\]. \[0\] washes, scrubs \[1\]  
+*part 3c:* **lava**
 
 **lezho**  
 modifier. joyful, happy  
@@ -256,7 +312,15 @@ noun. rain, storm
 noun. moon, month  
 *part 3c:* **luna**
 
+**lupa**  
+modifier. slow, unhurried  
+*part 3c:* **lupa**
+
 ## m
+
+**maka**  
+noun. hand  
+*part 3c:* **maka**
 
 **mawi**  
 noun. mother  
@@ -266,6 +330,14 @@ noun. mother
 where  
 *part 3c:* **mela**
 
+**melök**  
+modifier. sweet  
+*part 3c:* **melök**
+
+**melu**  
+modifier. dark, deep  
+*part 3c:* **melu**
+
 **menggo**  
 verb \[1\]. \[0\] thinks  
 verb \[2\]. \[0\] ponders \[1\]  
@@ -274,6 +346,10 @@ verb \[2\]. \[0\] ponders \[1\]
 **mileng**  
 noun. star  
 *part 3c:* **mileng**
+
+**moku**  
+noun. mouth  
+*part 3c:* **moku**
 
 **moza**  
 modifier. big, tall, great  
@@ -300,6 +376,10 @@ noun. ship, sailing vessel
 **nazhi**  
 modifier. young, fresh, new  
 *part 3c:* **nazhi**
+
+**nazhiw**  
+noun. younger sibling  
+*part 3c:* **nazhiv**
 
 **nena**  
 modifier. hot, warm  
@@ -339,6 +419,18 @@ noun. sound, voice, noise
 *see [Part 2c](grammar.md)*  
 *part 3c:* **ole**
 
+**öna**  
+noun. coin, trade-silver, money  
+*part 3c:* **öna**
+
+**önat**  
+verb \[2\]. \[0\] buys, charters \[1\]  
+*part 3c:* **önat**
+
+**önaza**  
+verb \[2\]. \[0\] sells, exports \[1\]  
+*part 3c:* **önaza**
+
 **onza**  
 *particle* clause-final question marker  
 *part 3c:* **onza**
@@ -351,7 +443,15 @@ noun. wind, breeze
 *see [Part 2c](grammar.md)*  
 *part 3c:* **oza**
 
+**ozong**  
+noun. bone  
+*part 3c:* **ozong**
+
 ## p
+
+**pano**  
+noun. bread, loaf  
+*part 3c:* **fano**
 
 **pata**  
 verb \[1\]. \[0\] walks  
@@ -365,13 +465,41 @@ verb \[2\]. \[0\] sees, watches \[1\]
 verb \[2\]. \[0\] makes, builds, creates \[1\]  
 *part 3c:* **fazo**
 
+**peku**  
+noun. foot, leg  
+*part 3c:* **feku**
+
+**pela**  
+noun. road, path  
+*part 3c:* **fela**
+
 **pelaza**  
 verb \[2\]. \[0\] acts, plays, pretends to \[1\]  
 *part 3c:* **felaza**
 
+**peleng**  
+noun. skin, bark  
+*part 3c:* **feleng**
+
+**pezu**  
+modifier. heavy  
+*part 3c:* **fezu**
+
 **pilu**  
 modifier. sad, heavy-hearted  
 *part 3c:* **filu**
+
+**piza**  
+noun. eye  
+*part 3c:* **fiza**
+
+**pondu**  
+noun. bridge, jetty  
+*part 3c:* **fodu**
+
+**potang**  
+noun. door, gate  
+*part 3c:* **fotang**
 
 **puka**  
 noun. book, scroll  
@@ -393,12 +521,36 @@ noun. cloud, fog
 modifier. bad, harsh  
 *part 3c:* **funo**
 
+**punöw**  
+noun. rival, enemy  
+*part 3c:* **funöv**
+
 ## s
+
+**saka**  
+modifier. fast, swift  
+*part 3c:* **saka**
+
+**saku**  
+modifier. sour  
+*part 3c:* **saku**
+
+**salo**  
+verb \[3\]. \[0\] gives \[1\] to \[2\]  
+*part 3c:* **salo**
+
+**salu**  
+noun. sea-salt, salt  
+*part 3c:* **salu**
 
 **sama**  
 modifier. same  
 *see [Part 2c](grammar.md)*  
 *part 3c:* **sama**
+
+**sanggu**  
+noun. blood  
+*part 3c:* **sagu**
 
 **sapo**  
 modifier. red  
@@ -445,6 +597,10 @@ noun. father
 noun. sun, sunlight  
 *part 3c:* **soma**
 
+**sömi**  
+modifier. bright, shining  
+*part 3c:* **sömi**
+
 **sona**  
 verb \[2\]. \[0\] knows, understands \[1\]  
 *part 3c:* **sona**
@@ -453,9 +609,17 @@ verb \[2\]. \[0\] knows, understands \[1\]
 noun. song, music  
 *part 3c:* **sogu**
 
+**songgupa**  
+verb \[1\]. \[0\] sings  
+*part 3c:* **sogupa**
+
 **suka**  
 verb \[1\]. \[0\] runs, hurries  
 *part 3c:* **suka**
+
+**süli**  
+noun. heart  
+*part 3c:* **süli**
 
 ## t
 
@@ -486,6 +650,10 @@ verb \[2\]. \[0\] doesn’t know, is unfamiliar with \[1\]
 **token**  
 verb \[2\]. \[0\] forgets, loses \[1\]  
 *part 3c:* **token**
+
+**tuko**  
+verb \[2\]. \[0\] takes, holds \[1\]  
+*part 3c:* **tuko**
 
 **tüni**  
 modifier. small, short, humble  

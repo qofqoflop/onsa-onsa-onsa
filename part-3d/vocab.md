@@ -38,6 +38,10 @@ noun. plant, greenery
 modifier. more *(comparative)*  
 (from 2a/2c *-alan*)
 
+**amalu**  
+modifier. bitter  
+(from 2a *amalu*)
+
 **ambish**  
 verb. overlook, miss, ignore  
 (from 2c *ambüsh*)
@@ -95,6 +99,10 @@ noun. dusk, sunset
 **helun**  
 verb. hush up, keep quiet, keep a secret  
 (from 2c *'elün*)
+
+**hila**  
+noun. lightning  
+(from 2c *'ila*)
 
 **ho**  
 verb. be *(copula)*  
@@ -198,6 +206,10 @@ noun. port-city, capital
 modifier. most *(superlative)*  
 (from 2a *-kanqi* / 2c *-kang*)
 
+**kanu**  
+noun. meat  
+(from 2a/2c *kanu*)
+
 **kasode**  
 noun. townhouse, guildhall, office  
 (from 2a *kasode*)
@@ -214,6 +226,14 @@ noun. home, family house
 *relative clause introducer*; see [Part 3d](grammar.md)  
 (from 2a/2c)
 
+**kela**  
+noun. sudden flash, shock  
+(from 2a *qela*)
+
+**kema**  
+noun. hair, fur  
+(from 2c *kema*)
+
 **keni**  
 noun. prime number  
 modifier. noble, respected *(also polite title)*  
@@ -226,6 +246,10 @@ verb. hop, skip
 **kiwa**  
 noun. jewelry, treasure  
 (from 2c *kiwa*)
+
+**kizong**  
+modifier. sharp  
+(from 2c *kizong*)
 
 **koba**  
 noun. head  
@@ -250,6 +274,10 @@ modifier. cold, cool
 **kolung**  
 noun. ice  
 (from 2c *kolung*)
+
+**koza**  
+modifier. brave, bold  
+(from 2c *koza*)
 
 **kuda**  
 verb. find  
@@ -277,6 +305,10 @@ verb. love
 verb. stay up all night, pull a night-shift  
 (from 2a *labse* / 2c *lambus*)
 
+**laku**  
+noun. milk  
+(from 2c *laku*)
+
 **lala**  
 *particle* blunt finality (“done deal!, end of story!”)  
 (from 2a/2c *lala*)
@@ -292,6 +324,10 @@ noun. friend, mate
 **lanunshka**  
 noun. child, kid  
 (from 2a *lanunsska*)
+
+**lawa**  
+verb. wash, clean  
+(from 2a/2c *lawa*)
 
 **lega**  
 verb. read  
@@ -387,6 +423,14 @@ noun. mother
 where  
 (from 2a/2c *mela*)
 
+**melosh**  
+modifier. sweet  
+(from 2a *meloss*)
+
+**melu**  
+modifier. dark  
+(from 2a/2c *melu*)
+
 **menggo**  
 verb. think, reckon  
 (from 2c *menggo*)
@@ -402,6 +446,10 @@ noun. star
 **miso**  
 noun. fruit  
 (from 2a *miso*)
+
+**moku**  
+noun. mouth  
+(from 2c *moku*)
 
 **moza**  
 modifier. big, large, great  
@@ -424,6 +472,10 @@ modifier. new, fresh, young
 **nanze**  
 *particle* conversational filler, topic-holder (“anyway, so, y’know”)  
 (from 2c *nanze* / 2a *nanse*)
+
+**nashwi**  
+noun. younger sibling  
+(from 2a *nasswi*)
 
 **nawi**  
 noun. ship, cargo boat  
@@ -479,6 +531,10 @@ and
 noun. *language* Part 3d creole (“??”)  
 (from 2a *onsa onsa onsa* + 2c *onza onza onza*)
 
+**oson**  
+noun. bone  
+(from 2a *osõ*)
+
 **oza**  
 you *(2nd person)*  
 (from 2c *oza*)
@@ -505,6 +561,10 @@ verb. see, watch ; verb. surpass *(comparative)*
 verb. make, build ; *causative serial verb*  
 (from 2c *pazo*)
 
+**peku**  
+noun. foot, leg  
+(from 2c *peku*)
+
 **pela**  
 noun. road, street  
 (from 2a *pela*)
@@ -513,6 +573,14 @@ noun. road, street
 verb. pretend, act  
 (from 2c *pelaza*)
 
+**pelen**  
+noun. skin, bark  
+(from 2a *pelẽ*)
+
+**pezu**  
+modifier. heavy  
+(from 2c *pezu*)
+
 **pisa**  
 noun. eye  
 (from 2a *pisa*)
@@ -520,6 +588,14 @@ noun. eye
 **po**  
 *desiderative preverbal marker (“want to”)*  
 (from 2a/2c *-po*)
+
+**pondu**  
+noun. bridge, gangplank  
+(from 2c *pondu*)
+
+**potan**  
+noun. door, gate  
+(from 2a *potã*)
 
 **puga**  
 noun. ledger, book, chronicle  
@@ -541,19 +617,35 @@ noun. cloud, fog
 modifier. bad, poor  
 (from 2a/2c *puno*)
 
+**punowi**  
+noun. enemy, rival  
+(from 2a *punowi*)
+
 ## s
 
 **saka**  
 modifier. fast, quick  
 (from 2c *saka*)
 
+**saku**  
+modifier. sour  
+(from 2c *saku*)
+
 **salo**  
 verb. give  
 (from 2a/2c *salo*)
 
+**salu**  
+noun. salt  
+(from 2a/2c *salu*)
+
 **sama**  
 modifier. same  
 (from 2a/2c *sama*)
+
+**sangu**  
+noun. blood  
+(from 2c *sanggu*)
 
 **sapo**  
 modifier. red  
@@ -607,6 +699,10 @@ noun. heart, core
 noun. sun  
 (from 2a/2c *soma*)
 
+**somi**  
+modifier. bright, shiny  
+(from 2a *somi*)
+
 **sona**  
 verb. know, understand  
 (from 2a/2c *sona*)
@@ -614,6 +710,10 @@ verb. know, understand
 **songgu**  
 noun. song, shanty, music  
 (from 2c *songgu*)
+
+**songupa**  
+verb. sing  
+(from 2c *songgupa*)
 
 **suka**  
 verb. run, hurry  
@@ -693,6 +793,14 @@ modifier. broke, out of stock, lacking
 **wena**  
 noun. currency, money, pay  
 (from 2a *wena*)
+
+**wenadu**  
+verb. buy  
+(from 2a *wenadu*)
+
+**wenasa**  
+verb. sell  
+(from 2a *wenasa*)
 
 **wepa**  
 noun. wind, sea-breeze  

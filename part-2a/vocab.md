@@ -82,6 +82,18 @@ noun. night (around 00-06)
 **ajeqõ**  
 *see* **aje**
 
+**amaloqgaalã**  
+*see* **amalu**
+
+**amalu**  
+modifier. bitter  
+*comparative:* **amaloqgaalã**  
+*superlative:* **amalugaqqe**  
+*part 3a:* **amalu**
+
+**amalugaqqe**  
+*see* **amalu**
+
 **anibeloqgaa**  
 *see* **anibelu**
 
@@ -438,6 +450,18 @@ noun. city, capital
 **kamoqõ**  
 *see* **kamo**
 
+**kanoqõ**  
+*see* **kanu**
+
+**kanu**  
+noun. meat, flesh  
+*ergative:* **kanubi**  
+*absolutive:* **kanoqõ**  
+*part 3a:* **kanu**
+
+**kanubi**  
+*see* **kanu**
+
 **kasobiloqgaa**  
 *see* **kasobilu**
 
@@ -523,6 +547,18 @@ noun. ice
 **koluqgõ**  
 *see* **kolũ**
 
+**kosa**  
+modifier. brave, bold  
+*comparative:* **kosaaqgaalã**  
+*superlative:* **kosagaqqe**  
+*part 3a:* **koza**
+
+**kosaaqgaalã**  
+*see* **kosa**
+
+**kosagaqqe**  
+*see* **kosa**
+
 **kssga**  
 noun. anxiety  
 *ergative:* **kssgabi**  
@@ -601,6 +637,18 @@ verb \[1\]. \[0\] is sleepless
 **labseqge**  
 *see* **labse**
 
+**lagoqõ**  
+*see* **lagu**
+
+**lagu**  
+noun. milk  
+*ergative:* **lagubi**  
+*absolutive:* **lagoqõ**  
+*part 3a:* **lagu**
+
+**lagubi**  
+*see* **lagu**
+
 **lala**  
 *particle* finality marker (“period, settled”)  
 *part 3a:* **lala**
@@ -656,6 +704,22 @@ verb \[1\]. \[0\] flies on a broom
 
 **lattabuseqge**  
 *see* **lattabuse**
+
+**lawa**  
+verb \[2\]. \[0\] washes, cleans \[1\]  
+*present:* **lawaaqge**  
+*past:* **lawaaqãã**  
+*future:* **lawame**  
+*part 3a:* **lawa**
+
+**lawaaqãã**  
+*see* **lawa**
+
+**lawaaqge**  
+*see* **lawa**
+
+**lawame**  
+*see* **lawa**
 
 **lega**  
 verb \[2\]. \[0\] reads \[1\]  
@@ -911,6 +975,30 @@ verb \[1\]. \[0\] thinks, reasons
 where  
 *part 3a:* **mela**
 
+**melocalã**  
+*see* **meloss**
+
+**melocaqqe**  
+*see* **meloss**
+
+**meloqgaalã**  
+*see* **melu**
+
+**meloss**  
+modifier. sweet  
+*comparative:* **melocalã**  
+*superlative:* **melocaqqe**  
+*part 3a:* **melosh**
+
+**melu**  
+modifier. dark, dim  
+*comparative:* **meloqgaalã**  
+*superlative:* **melugaqqe**  
+*part 3a:* **melu**
+
+**melugaqqe**  
+*see* **melu**
+
 **menega**  
 verb \[2\]. \[0\] estimates, guesses \[1\]  
 *present:* **menegaaqge**  
@@ -950,6 +1038,18 @@ noun. fruit
 
 **misoqõ**  
 *see* **miso**
+
+**mogoqõ**  
+*see* **mogu**
+
+**mogu**  
+noun. mouth  
+*ergative:* **mogubi**  
+*absolutive:* **mogoqõ**  
+*part 3a:* **mogu**
+
+**mogubi**  
+*see* **mogu**
 
 **mosa**  
 modifier. big  
@@ -1024,6 +1124,18 @@ modifier. new
 
 **nassqaalã**  
 *see* **nass**
+
+**nassweqõ**  
+*see* **nasswi**
+
+**nasswi**  
+noun. younger sibling  
+*ergative:* **nasswibi**  
+*absolutive:* **nassweqõ**  
+*part 3a:* **nashwi**
+
+**nasswibi**  
+*see* **nasswi**
 
 **naweqõ**  
 *see* **nawi**
@@ -1145,6 +1257,18 @@ noun. voice
 *absolutive:* **oqgoqgõ**  
 *part 3a:* **okõ**
 
+**osõ**  
+noun. bone  
+*ergative:* **osoppi**  
+*absolutive:* **osoqgõ**  
+*part 3a:* **ozõ**
+
+**osoppi**  
+*see* **osõ**
+
+**osoqgõ**  
+*see* **osõ**
+
 ## p
 
 **pada**  
@@ -1228,6 +1352,18 @@ verb \[2\]. \[0\] makes \[1\]
 **pebeqqe**  
 *see* **pepẽ**
 
+**pegoqõ**  
+*see* **pegu**
+
+**pegu**  
+noun. foot, leg  
+*ergative:* **pegubi**  
+*absolutive:* **pegoqõ**  
+*part 3a:* **pegu**
+
+**pegubi**  
+*see* **pegu**
+
 **pela**  
 noun. road, street  
 *ergative:* **pelabi**  
@@ -1256,12 +1392,30 @@ verb \[2\]. \[0\] pretends to \[1\]
 **pelasame**  
 *see* **pelasa**
 
+**pelẽ**  
+noun. skin, bark  
+*ergative:* **peleppi**  
+*absolutive:* **peleqgõ**  
+*part 3a:* **pelẽ**
+
+**peleppi**  
+*see* **pelẽ**
+
+**peleqgõ**  
+*see* **pelẽ**
+
 **pepẽ**  
 verb \[2\]. \[0\] injures, hurts \[1\]  
 *present:* **pebeqqe**  
 *past:* **pebeqqaa**  
 *future:* **pebenme**  
 *part 3a:* **pepẽ**
+
+**pes**  
+modifier. heavy  
+*comparative:* **pesqaalã**  
+*superlative:* **peskaqqe**  
+*part 3a:* **pes**
 
 **pesens**  
 noun. *childish* penis  
@@ -1275,6 +1429,12 @@ noun. *childish* penis
 **pesensqõ**  
 *see* **pesens**
 
+**peskaqqe**  
+*see* **pes**
+
+**pesqaalã**  
+*see* **pes**
+
 **pisa**  
 noun. eye  
 *ergative:* **pisabi**  
@@ -1286,6 +1446,30 @@ noun. eye
 
 **pisabi**  
 *see* **pisa**
+
+**podappi**  
+*see* **potã**
+
+**podaqgõ**  
+*see* **potã**
+
+**potã**  
+noun. door, city-gate  
+*ergative:* **podappi**  
+*absolutive:* **podaqgõ**  
+*part 3a:* **potã**
+
+**pottoqõ**  
+*see* **pottu**
+
+**pottu**  
+noun. bridge  
+*ergative:* **pottubi**  
+*absolutive:* **pottoqõ**  
+*part 3a:* **poru**
+
+**pottubi**  
+*see* **pottu**
 
 **puga**  
 noun. book, chronicle  
@@ -1322,6 +1506,18 @@ modifier. bad, poor
 
 **punoqgaalã**  
 *see* **puno**
+
+**punoweqõ**  
+*see* **punowi**
+
+**punowi**  
+noun. rival, enemy  
+*ergative:* **punowibi**  
+*absolutive:* **punoweqõ**  
+*part 3a:* **punowi**
+
+**punowibi**  
+*see* **punowi**
 
 **puse**  
 verb \[1\]. \[0\] flies  
@@ -1364,6 +1560,18 @@ noun. afternoon (around 12-18)
 
 **qaasabi**  
 *see* **qaasa**
+
+**qela**  
+noun. lightning, flash  
+*ergative:* **qelabi**  
+*absolutive:* **qelaaqõ**  
+*part 3a:* **kela**
+
+**qelaaqõ**  
+*see* **qela**
+
+**qelabi**  
+*see* **qela**
 
 **qeluneqgaa**  
 *see* **qeluni**
@@ -1429,6 +1637,30 @@ modifier. fast, swift
 **sagagaqqe**  
 *see* **saga**
 
+**sagoqgaalã**  
+*see* **sagu**
+
+**sagu**  
+modifier. sour, tart  
+*comparative:* **sagoqgaalã**  
+*superlative:* **sagugaqqe**  
+*part 3a:* **sagu**
+
+**sagugaqqe**  
+*see* **sagu**
+
+**sakkoqõ**  
+*see* **sakku**
+
+**sakku**  
+noun. blood  
+*ergative:* **sakkubi**  
+*absolutive:* **sakkoqõ**  
+*part 3a:* **sawu**
+
+**sakkubi**  
+*see* **sakku**
+
 **salo**  
 verb \[3\]. \[0\] grants, gives \[1\] to \[2\]  
 *present:* **saloqge**  
@@ -1444,6 +1676,18 @@ verb \[3\]. \[0\] grants, gives \[1\] to \[2\]
 
 **saloqge**  
 *see* **salo**
+
+**saloqõ**  
+*see* **salu**
+
+**salu**  
+noun. salt  
+*ergative:* **salubi**  
+*absolutive:* **saloqõ**  
+*part 3a:* **salu**
+
+**salubi**  
+*see* **salu**
 
 **sama**  
 modifier. same  
@@ -1540,6 +1784,18 @@ noun. sea, ocean
 **seloqõ**  
 *see* **selo**
 
+**sema**  
+noun. hair, fur  
+*ergative:* **semabi**  
+*absolutive:* **semaaqõ**  
+*part 3a:* **sema**
+
+**semaaqõ**  
+*see* **sema**
+
+**semabi**  
+*see* **sema**
+
 **senweqõ**  
 *see* **senwi**
 
@@ -1589,6 +1845,22 @@ noun. song, melody
 *absolutive:* **sokkoqõ**  
 *part 3a:* **sowu**
 
+**sokkuba**  
+verb \[1\]. \[0\] sings  
+*present:* **sokkubaaqge**  
+*past:* **sokkubaaqãã**  
+*future:* **sokkubame**  
+*part 3a:* **sowuba**
+
+**sokkubaaqãã**  
+*see* **sokkuba**
+
+**sokkubaaqge**  
+*see* **sokkuba**
+
+**sokkubame**  
+*see* **sokkuba**
+
 **sokkubi**  
 *see* **sokku**
 
@@ -1603,6 +1875,18 @@ noun. sun
 
 **somabi**  
 *see* **soma**
+
+**someqgaalã**  
+*see* **somi**
+
+**somi**  
+modifier. bright, clear  
+*comparative:* **someqgaalã**  
+*superlative:* **somigaqqe**  
+*part 3a:* **somi**
+
+**somigaqqe**  
+*see* **somi**
 
 **sona**  
 verb \[2\]. \[0\] knows \[1\]  
@@ -1659,6 +1943,18 @@ verb \[2\]. \[0\] eats \[1\]
 
 **ssseqge**  
 *see* **ssse**
+
+**sssõ**  
+modifier. sharp, keen  
+*comparative:* **sssoqqaalã**  
+*superlative:* **sssokkaqqe**  
+*part 3a:* **shõ**
+
+**sssokkaqqe**  
+*see* **sssõ**
+
+**sssoqqaalã**  
+*see* **sssõ**
 
 **sswa**  
 noun. wealth  
@@ -1901,6 +2197,38 @@ noun. currency, wealth
 
 **wenabi**  
 *see* **wena**
+
+**wenadoqãã**  
+*see* **wenadu**
+
+**wenadoqge**  
+*see* **wenadu**
+
+**wenadu**  
+verb \[2\]. \[0\] buys \[1\]  
+*present:* **wenadoqge**  
+*past:* **wenadoqãã**  
+*future:* **wenadume**  
+*part 3a:* **venadu**
+
+**wenadume**  
+*see* **wenadu**
+
+**wenasa**  
+verb \[2\]. \[0\] sells \[1\]  
+*present:* **wenasaaqge**  
+*past:* **wenasaaqãã**  
+*future:* **wenasame**  
+*part 3a:* **venaza**
+
+**wenasaaqãã**  
+*see* **wenasa**
+
+**wenasaaqge**  
+*see* **wenasa**
+
+**wenasame**  
+*see* **wenasa**
 
 **weneqge**  
 verb \[2\]. \[0\] steals \[1\]  

@@ -20,6 +20,9 @@ verb \[2\]. \[0\] snubs, ignores \[1\]
 **afre**  
 verb \[2\]. \[0\] mixes, stirs \[1\]
 
+**amaru**  
+modifier. bitter, harsh
+
 **anperu**  
 verb \[2\]. \[0\] betrays, cheats \[1\]
 
@@ -57,6 +60,9 @@ noun. *life.classis* Aves ; bird
 **funo**  
 modifier. bad, rotten
 
+**funovi**  
+noun. enemy, rival clan
+
 **furu**  
 noun. cloud, mist
 
@@ -70,6 +76,9 @@ verb \[1\]. \[0\] holds one’s tongue, stays silent
 
 **hikhau**  
 *see [Part 3b](grammar.md)*
+
+**hira**  
+noun. mountain lightning
 
 **ho**  
 verb \[2\]. \[0\] is \[1\]
@@ -105,11 +114,17 @@ verb \[1\]. \[0\] arrives
 **kamo**  
 noun. market-town, valley settlement
 
+**kanu**  
+noun. meat, venison
+
 **karo**  
 modifier. old, worn
 
 **kayo**  
 modifier. male
+
+**kema**  
+noun. hair, wool, fleece
 
 **kenvi**  
 noun. prime number ; rare omen
@@ -119,6 +134,9 @@ verb \[2\]. \[0\] carves, inscribes, writes \[1\]
 
 **koba**  
 noun. head, skull
+
+**koha**  
+modifier. brave, fearless
 
 **kohe**  
 *see [Part 3b](grammar.md)*
@@ -153,6 +171,9 @@ verb \[2\]. \[0\] likes \[1\]
 **lafhe**  
 verb \[1\]. \[0\] worries
 
+**lagu**  
+noun. milk, goat-milk
+
 **lami**  
 noun. friend, ally
 
@@ -164,6 +185,9 @@ noun. kid, child
 
 **lathafke**  
 verb \[1\]. \[0\] flies
+
+**lava**  
+verb \[2\]. \[0\] washes, rinses \[1\]
 
 **lega**  
 verb \[2\]. \[0\] reads \[1\]
@@ -233,11 +257,20 @@ verb \[2\]. \[0\] guesses, bets on \[1\]
 **mera**  
 where
 
+**meroshi**  
+modifier. sweet, honeyed
+
+**meru**  
+modifier. dark, overcast
+
 **miho**  
 noun. fruit, berry
 
 **mirei**  
 noun. star
+
+**mogu**  
+noun. mouth
 
 **moha**  
 modifier. important
@@ -252,6 +285,9 @@ noun. mouse, rodent
 
 **nahi**  
 modifier. young
+
+**nahvi**  
+noun. younger sibling
 
 **nanse**  
 *particle* oral storytelling floor-holder (“and then…, so…”)
@@ -294,6 +330,9 @@ noun. noise
 **ore**  
 *see [Part 3b](grammar.md)*
 
+**oun**  
+noun. bone, tally-bone
+
 ## p
 
 **på**  
@@ -314,6 +353,12 @@ noun. bread, loaf
 **pebei**  
 verb \[2\]. \[0\] hurts, strikes \[1\]
 
+**pegu**  
+noun. foot, stride
+
+**pehu**  
+modifier. heavy, ponderous
+
 **peinau**  
 noun. *childish* penis
 
@@ -323,11 +368,20 @@ noun. path, trail
 **perå**  
 verb \[1\]. \[0\] acts on stage
 
+**perei**  
+noun. hide, tree-bark
+
 **piha**  
 noun. eye
 
 **piru**  
 modifier. sad, gloomy
+
+**podå**  
+noun. clan-gate, hearth-door
+
+**pothu**  
+noun. gorge-bridge, mountain crossing
 
 **puga**  
 noun. inked tax-roll, merchant ledger *(loan from Part 3a)*
@@ -343,11 +397,20 @@ noun. hearth-fire, blaze
 **saga**  
 modifier. quick, fast
 
+**sagu**  
+modifier. sour, sharp-tasting
+
+**sakhu**  
+noun. blood, kin
+
 **sama**  
 modifier. equal, fair
 
 **saro**  
 verb \[3\]. \[0\] gives \[1\] to \[2\]
+
+**saru**  
+noun. rock-salt
 
 **seri**  
 modifier. blue
@@ -361,6 +424,9 @@ noun. ocean, deep water
 **shigoda**  
 verb \[1\]. \[0\] jumps, hops
 
+**shihou**  
+modifier. sharp, flint-edged
+
 **shiva**  
 modifier. yellow, golden
 
@@ -370,11 +436,17 @@ noun. elder man
 **sige**  
 verb \[2\]. \[0\] eats \[1\]
 
+**sokhpa**  
+verb \[1\]. \[0\] sings, recites ballad
+
 **sokhu**  
 noun. song, chant
 
 **soma**  
 noun. god
+
+**somi**  
+modifier. sunlit, blessed
 
 **sona**  
 verb \[2\]. \[0\] is skilled at \[1\]
@@ -453,6 +525,12 @@ verb \[1\]. \[0\] is destitute, poor
 
 **vena**  
 noun. wealth, coin
+
+**venå**  
+verb \[2\]. \[0\] sells, trades away \[1\]
+
+**venadu**  
+verb \[2\]. \[0\] buys, barters for \[1\]
 
 **venehe**  
 verb \[2\]. \[0\] steals, raids \[1\]

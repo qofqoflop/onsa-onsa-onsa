@@ -14,6 +14,10 @@ verb \[2\]. \[0\] mixes, stirs \[1\]
 noun. afternoon (around 12-18)  
 *part 3b:* **aye**
 
+**amaru**  
+modifier. bitter  
+*part 3b:* **amaru**
+
 **anperu**  
 verb \[2\]. \[0\] cheats \[1\]  
 *part 3b:* **anperu**
@@ -31,6 +35,10 @@ or else
 *part 3b:* **atha**
 
 ## c
+
+**chihoo**  
+modifier. sharp  
+*part 3b:* **shihou**
 
 **chikota**  
 verb \[1\]. \[0\] jumps, hops  
@@ -76,6 +84,10 @@ noun. *life.classis* Aves ; bird
 modifier. bad, rotten  
 *part 3b:* **funo**
 
+**funovi**  
+noun. enemy, raider  
+*part 3b:* **funovi**
+
 **furu**  
 noun. cloud, mist  
 *part 3b:* **furu**
@@ -89,6 +101,10 @@ noun. night (around 00-06)
 **herni**  
 verb \[1\]. \[0\] holds one’s tongue, stays silent  
 *part 3b:* **herni**
+
+**hira**  
+noun. lightning  
+*part 3b:* **hira**
 
 **ho**  
 verb \[2\]. \[0\] is \[1\]  
@@ -180,9 +196,17 @@ verb \[1\]. \[0\] arrives
 noun. town, settlement  
 *part 3b:* **kamo**
 
+**kanu**  
+noun. meat, game  
+*part 3b:* **kanu**
+
 **karo**  
 modifier. old, worn  
 *part 3b:* **karo**
+
+**kema**  
+noun. hair, fleece  
+*part 3b:* **kema**
 
 **kenvi**  
 modifier. only, sole  
@@ -191,6 +215,10 @@ modifier. only, sole
 **kera**  
 verb \[2\]. \[0\] writes, carves \[1\]  
 *part 3b:* **kera**
+
+**koha**  
+modifier. brave, stout-hearted  
+*part 3b:* **koha**
 
 **kopa**  
 noun. head, skull  
@@ -230,6 +258,10 @@ verb \[2\]. \[0\] obeys \[1\]
 verb \[1\]. \[0\] worries  
 *part 3b:* **lafhe**
 
+**laku**  
+noun. milk  
+*part 3b:* **lagu**
+
 **lami**  
 noun. friend, ally  
 *part 3b:* **lami**
@@ -249,6 +281,10 @@ verb \[2\]. \[0\] likes \[1\]
 **lathafke**  
 verb \[1\]. \[0\] flies  
 *part 3b:* **lathafke**
+
+**lava**  
+verb \[2\]. \[0\] washes, rinses \[1\]  
+*part 3b:* **lava**
 
 **lejo**  
 modifier. glad, merry  
@@ -328,6 +364,14 @@ verb \[2\]. \[0\] guesses, bets on \[1\]
 where  
 *part 3b:* **mera**
 
+**merochi**  
+modifier. sweet  
+*part 3b:* **meroshi**
+
+**meru**  
+modifier. dark, shadowy  
+*part 3b:* **meru**
+
 **miho**  
 noun. fruit, berry  
 *part 3b:* **miho**
@@ -339,6 +383,10 @@ noun. star
 **moha**  
 modifier. important  
 *part 3b:* **moha**
+
+**moku**  
+noun. mouth  
+*part 3b:* **mogu**
 
 **muni**  
 verb \[1\]. \[0\] drinks alcohol  
@@ -353,6 +401,10 @@ noun. mouse, rodent
 **nahi**  
 modifier. young  
 *part 3b:* **nahi**
+
+**nahvi**  
+noun. younger sibling  
+*part 3b:* **nahvi**
 
 **nanse**  
 *particle* narrative continuation marker (“and then, so”)  
@@ -392,6 +444,10 @@ noun. noise
 *particle* mirative / disbelief question tag  
 *part 3b:* **onsa**
 
+**oon**  
+noun. bone  
+*part 3b:* **oun**
+
 ## p
 
 **paa**  
@@ -418,6 +474,14 @@ verb \[1\]. \[0\] walks, marches
 noun. *childish* penis  
 *part 3b:* **peinau**
 
+**pehu**  
+modifier. heavy  
+*part 3b:* **pehu**
+
+**peku**  
+noun. foot, leg  
+*part 3b:* **pegu**
+
 **pepee**  
 verb \[2\]. \[0\] hurts, strikes \[1\]  
 *part 3b:* **pebei**
@@ -430,6 +494,10 @@ noun. path, trail
 verb \[1\]. \[0\] acts on stage  
 *part 3b:* **perå**
 
+**peree**  
+noun. skin, bark  
+*part 3b:* **perei**
+
 **piha**  
 noun. eye  
 *part 3b:* **piha**
@@ -438,11 +506,27 @@ noun. eye
 modifier. sad, gloomy  
 *part 3b:* **piru**
 
+**potaa**  
+noun. door, gate  
+*part 3b:* **podå**
+
+**pothu**  
+noun. bridge, gorge-crossing  
+*part 3b:* **pothu**
+
 ## s
 
 **saka**  
 modifier. quick, fast  
 *part 3b:* **saga**
+
+**sakhu**  
+noun. blood  
+*part 3b:* **sakhu**
+
+**saku**  
+modifier. sour  
+*part 3b:* **sagu**
 
 **sama**  
 modifier. equal, fair  
@@ -459,6 +543,10 @@ noun. hearth
 **saro**  
 verb \[3\]. \[0\] gives \[1\] to \[2\]  
 *part 3b:* **saro**
+
+**saru**  
+noun. rock-salt, salt  
+*part 3b:* **saru**
 
 **seri**  
 modifier. blue  
@@ -484,6 +572,10 @@ verb \[2\]. \[0\] eats \[1\]
 noun. elder man  
 *part 3b:* **siba**
 
+**sokhpa**  
+verb \[1\]. \[0\] sings  
+*part 3b:* **sokhpa**
+
 **sokhu**  
 noun. song, chant  
 *part 3b:* **sokhu**
@@ -491,6 +583,10 @@ noun. song, chant
 **soma**  
 noun. god  
 *part 3b:* **soma**
+
+**somi**  
+modifier. sunlit, bright  
+*part 3b:* **somi**
 
 **sona**  
 verb \[2\]. \[0\] is skilled at \[1\]  
@@ -577,6 +673,14 @@ verb \[1\]. \[0\] is poor
 **vena**  
 noun. wealth, coin  
 *part 3b:* **vena**
+
+**venaa**  
+verb \[2\]. \[0\] sells, trades away \[1\]  
+*part 3b:* **venå**
+
+**venatu**  
+verb \[2\]. \[0\] buys, barters for \[1\]  
+*part 3b:* **venadu**
 
 **venehe**  
 verb \[2\]. \[0\] steals, raids \[1\]  
