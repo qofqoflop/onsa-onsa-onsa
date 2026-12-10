@@ -1,0 +1,185 @@
+# Rosetta Text: *The First House Zero (`iwinwa`)*
+
+This 8-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
+
+The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all eight stages of the **onsa onsa onsa** family:
+- **Syntax & alignment:** bracketed V-first (`1`, `2b`) → VSO ergative (`2a`) → split-ergative VSO (`3a`) → head-final SOV with evidentiality (`3b`) → SVO (`2c`) → SVO with differential object marking (`3c`) → analytic SVO with serial verbs (`3d`).
+- **Time-of-day shifts:** `janju`/`aje` (`1`) vs. `-6h` `aye`/`ewẽ` (`2a`/`3a`) vs. `+6h` `hå`/`yañu` (`2b`/`3b`) vs. solar `janju`/`azhe` (`2c`/`3c`/`3d`).
+- **Habitual aspect:** unmarked (`1`), `V + loqqaa` (`2a`), `lo-` prefix (`3a`), full reduplication (`2b`), `CV-` reduplication (`3b`), `sama + V` (`2c`/`3c`), `lo + V` (`3d`).
+- **Signature quirks:** binary prime `7` vs. `0`, 3 a.m. clatter (`imanqo`), suppletive negative verbs (`lanpuse`), 5-slot pronouns, `-qulun` complement nouns (`lomiqulun`), and spoken punctuation (`onsa`, `lala`).
+
+---
+
+## English Reference Text
+
+1. In an old era, a person of House 7—a prime house—owned gold and a big house by the river.
+2. Every night they did not sleep; they heard the 3 a.m. clatter in the house.
+3. They knew that wealth did not make them happy, and they said to a friend: “My house is heavy; I want to leave.”
+4. The friend asked: “Do you not see your wealth?! Really?!”
+5. At morning/dawn, they gave their wealth to other people and adopted Zero (`iwinwa`) as a surname.
+6. They walked along the path toward the mountain, drinking water—not strong drink (`lomiqulun`)—and eating bread.
+7. Today people know that person: they are the first House Zero, and they are peaceful and happy. Period!
+
+*(In **Part 2b / 3b**, where several roots shifted meaning—`jama`/`yama` = “die”, `muni` = “drink alcohol”, `lomi` = “rain”, `tara` = “command”, `aponi`/`aboni` = “independent”—the highland versions naturally adapt those phrases to idiomatic 2b/3b wording.)*
+
+---
+
+## 1. Part 1 *(Classical `onsa onsa onsa`)*
+
+> **[1]** lonqaqenqan e ela en kalo ki pi wali en unqiqe pi kenwi ki pi kiwa onwi kasote en mosa ki on.  
+> **[2]** lanpuseqenqan e janju pi oqo on, onwi kuliqenqan e kasote pi oqo pi imanqo on.  
+> **[3]** sonaqan e oqo pi paso en ulun ki e kiwa pi oqo en lejo ki on on, onwi talaqan e oqo pi lami pi “qo e kasote en oleqesin ki pi pesu on, jamapo e ole on” on.  
+> **[4]** talaqan e unkan pi “anpusiqawi e osa pi wena en osaqesin ki on, onsa” on.  
+> **[5]** saloqenqan e aje pi oqo pi kiwa en oqoqesin ki pi wali en lise ki on, onwi jonqesaqan e oqo pi iwinwa on.  
+> **[6]** pataqenqan e pela pi oqo on, onwi muni e oqo pi lomi onwi ulun lomiqulun on, onwi sike e oqo pi pano on.  
+> **[7]** sona e wali en lukon ki pi oqo on: qo e oqo pi iwinwa en ejo ki on, onwi qo e oqo pi lejo on. lala!
+
+**Notes & gloss highlights:**
+- **[1]** `lonqa-q-en-qan` (own-`q`-LOC-PST): `-en` promotes the time phrase (`ela en kalo ki`, “old era”) to argument 1; `unqiqe` = 7 (`4+2+1`), `kenwi` = prime.
+- **[2]** `lanpuse-q-en-qan` uses the suppletive negative verb *not-sleep* with locative `janju` (night, 00–06); `imanqo` = 3 a.m. amplified sound.
+- **[3]** Nested complement clause inside `sonaqan e oqo pi [ ... ] on`; `ole-q-esin` = my; `jama-po` = want to leave.
+- **[4]** Slot 2 pronoun `unkan` tracks the friend (distinct from Slot 1 `oqo`); `anpusi-q-awi` attaches the question suffix to suppletive *not-see*, stacked with spoken `onsa` (“?!”).
+- **[5]** `aje` = morning (06–12); `jonqesa-qan` = adopted as a surname (`iwinwa` = 0).
+- **[6]** `lomiqulun` = “any drink except water”.
+- **[7]** Spoken `lala!` (“period!”) closes the tale.
+
+---
+
+## 2. Part 2a *(Urban Guilds — VSO, Ergative–Absolutive)*
+
+> **[1]** loqqaaqgaa elabi kalo walibi lenuqge senwi sswaaqõ onwi kasodeqõ mosa.  
+> **[2]** labseqgaa loqqaaqgaa ajebi oqgobi, onwi kuleqgaa loqqaaqgaa oqgobi imaqqoqõ.  
+> **[3]** sonaaqgaa oqgobi pasoqge ulũ sswabi oqgoqõ lejo, onwi talaaqgaa oqgobi lameqõ: “qoqge kasodeqõ oleqgesĩ pes; jamapoqge olebi.”  
+> **[4]** talaaqgaa ukkappi: “abssqeqgaawi osabi wenaaqõ osaqgesĩ, onsa?”  
+> **[5]** saloqgaa eweppi oqgobi sswaaqõ waleqõ lise, onwi joqqesaaqgaa oqgobi iwinwaaqõ.  
+> **[6]** padaaqgaa oqgobi pelaaqõ ssnneqõ, muneqge oqgobi lomeqõ ulũ lomeqgoluppi, onwi ssseqge pano.  
+> **[7]** sonaaqge walibi lukõ oqgoqõ: qoqge oqgobi iwinwaaqõ ejo, onwi qoqge oqgoqõ ulũ aboni lejo. lala!
+
+**Notes & gloss highlights:**
+- **VSO & case:** ergative `-bi`/`-ppi` marks agents and `-en`-promoted time nouns (`elabi`, `ajebi`, `eweppi`); absolutive `-qõ`/`-qgõ` marks patients and intransitive subjects.
+- **Habitual verb phrase (`[2]`):** both verbs conjugate in agreement (`labseqgaa loqqaaqgaa` = “used to be sleepless”, `kuleqgaa loqqaaqgaa` = “used to hear”).
+- **`-6h` shifted day:** night is now **aje** (`[2]`) and morning is **ewẽ** (`[5]`, erg. `eweppi`).
+- **Semantic shift (`[7]`):** `aboni` narrowed from “lonely” to “sad”, so the ascetic is explicitly *`ulũ aboni lejo`* (“not sad, content”).
+
+---
+
+## 3. Part 2b *(Highland Villages — Conservative Syntax, Reduplicated Habitual)*
+
+> **[1]** lôqaqenhaa e era en karo ki pi tapavari en lenohe pi kenvi ki pi vena onvi kahotse en moha ki on.  
+> **[2]** lafhe lafhe e haa pi oho on, onvi paa e oho pi imâqô on.  
+> **[3]** paa e oho pi uruu paho e vena pi oho en lejo ki on on, onvi uruu herni e oho pi lami pi “ho e kahotse en orehii ki pi pehu on, patapo e ore on” on.  
+> **[4]** tara e ukhaa pi “afhiavi e oha pi vena en ohahii ki on, onsa!” on.  
+> **[5]** saroqenhaa e janju pi oho pi vena en ohohii ki pi tapa en vehona ki on, onvi jôqêhahaa e oho pi ivnva on.  
+> **[6]** patahaa e oho pi pera pi jejaa on, onvi uruu muni e oho on, onvi sike e oho pi pano on.  
+> **[7]** paa e tapavari pi oho on: ho e oho pi ivnva en ejo ki on, onwi ho e oho pi aponi onvi lejo on. lara!
+
+**Notes & gloss highlights:**
+- **Conservative bracketed syntax:** retains Part 1’s `e ... pi ... on` and `en ... ki`, with sound-changed particles (`-haa` past, `onvi` and, `lara` period).
+- **Full-verb habitual reduplication (`[2]`):** `lafhe lafhe` (“kept worrying / lay awake worrying”).
+- **`+6h` shifted day:** night is **haa** (`[2]`) and morning is **janju** (`[5]`).
+- **Highland lexical shifts:** `tapavari` (formal person), `jejaa` (mountain), `tapa en vehona ki` (“poor folk”, since Part 1 `lise` was lost in 2b), `pata-po` (“wants to walk away”, avoiding `jama` “die”), `uruu muni` (“did not drink alcohol”), `aponi` (“independent”, positive!).
+
+---
+
+## 4. Part 2c *(Coastal Voyagers — SVO, Solar Day, `sama` Habitual)*
+
+> **[1]** ela kalo, wali üngi' kenü longa'ang pi kiwa onü kazot moza lokazo.  
+> **[2]** janju, o'o sama lambus'ang onü o'o sama küli'ang pi imango kazot.  
+> **[3]** o'o sona'ang pi kiwa ulung pazo pi o'o lezho, onü o'o tala'ang pi lami: “kazot ole'ezing 'o pezu; ole jamapo.”  
+> **[4]** unggang tala'ang: “oza ambüsh'awi pi öna oza'ezing, onza?”  
+> **[5]** azhe, o'o salo'ang pi kiwa o'o'ezing pi tapawal, onü o'o jongeza'ang pi iwinwa.  
+> **[6]** o'o pata'ang pela shinje, o'o müni pi lömi ulung lömi'ulung, onü o'o shike pi pano.  
+> **[7]** lukong tapawal sona pi o'o ong: o'o 'o iwinwa ezho, onü o'o 'o apön onü lezho. lala!
+
+**Notes & gloss highlights:**
+- **SVO with `pi` object marker** and clause-final certainty particle **`ong`** (`[7]`).
+- **Habitual `sama` (`[2]`):** `o'o sama lambus'ang` (“they regularly stayed awake”).
+- **Solar-anchored watches:** `janju` (night, `[2]`) and `azhe` (dawn/sunrise, `[5]`).
+- **Prime prestige & peacefulness:** `üngi' kenü` (noble House 7), `apön` (“quiet, peaceful”).
+
+---
+
+## 5. Part 3a *(Metropolitan — Split-Ergative VSO, Class I/II Declensions, `lo-` Habitual)*
+
+> **[1]** lohágá elabi kalo valibi lenuge senwi shwákõ onwi kazodekõ moza logazokõ.  
+> **[2]** lolapsegá ayebi ogobi, onwi lokulegá ogobi imahokõ kazodekõ.  
+> **[3]** sonágá ogobi pazoge ulõ shwa ogokõ leyo, onwi talágá ogobi lamekõ: “koge kazode olegezẽ pes; yamapoge ole.”  
+> **[4]** talágá uavi: “apshkegáwi oza venákõ ozagezẽ, onsa?”  
+> **[5]** salogá ewevi ogobi shwákõ valekõ lize, onwi yohezágá ogobi iwinwákõ.  
+> **[6]** padágá ogobi pelákõ shñekõ, munege ogo lomekõ ulõ lomegolõ, onwi shege ogo panokõ.  
+> **[7]** sonáge vali lukõ ogokõ: koge ogo iwinwákõ eyo, onwi koge ogo ulõ aboni leyo. lala!
+
+**Notes & gloss highlights:**
+- **Split-ergative alignment:** compare **past tense** (`lohágá valibi shwákõ`, `talágá uavi`, `yohezágá ogobi iwinwákõ` — ergative `-bi`/`-vi` on agents!) against **present tense** (`yamapoge ole`, `apshgáwi oza venákõ`, `sonáge vali lukõ ogokõ` — unmarked nominative subjects, `-kõ` reanalyzed as accusative!).
+- **Class I vs. Class II declension:** oral stems take `-bi`/`-kõ` (`valibi`/`valekõ`, `shwákõ`, `iwinwákõ`), while nasal stems take `-vi`/`-gõ` (`ewevi` from `ewẽ`, `uavi` from `ugã`).
+- **Habitual prefix `lo-` (`[2]`):** `lo-lapse-gá` (“used to stay awake all night”), `lo-kule-gá` (“used to hear”).
+- **Legal finality (`[7]`):** `lala!` seals the chronicle.
+
+---
+
+## 6. Part 3b *(Highland — Head-Final SOV, Evidential `ou`, `CV-` Reduplication)*
+
+> **[1]** karo ki era, lenohe ki kenvi ki tabavari vena onvi moha ki kahoze pi loqa-hå menega.  
+> **[2]** hå, oho lalafhe-hå onvi imaqo pi på-hå.  
+> **[3]** oho vena oho pi leyo paho urau på-hå, onvi lami pi urau herni-hå: “oreehai ki kahoze pehu ho ou; ore padapo ou.”  
+> **[4]** ukhå tara-hå: “oha ohaehai ki vena pi afhi-avi, onsa!”  
+> **[5]** yañu, oho ohoehai ki vena pi vehona ki taba pi saro-hå, onvi oho ivnva pi yoqeha-hå.  
+> **[6]** oho pera onvi yeyå pi pada-hå; oho lomihorau pi urau muni-hå, onvi pano pi sige-hå.  
+> **[7]** tabavari oho pi på ou: oho eyo ki ivnva ho ou, onvi oho aboni onvi leyo ho ou. lara!
+
+**Notes & gloss highlights:**
+- **Head-final SOV + prenominal `mod ki noun`:** `karo ki era` (“old generation”), `lenohe ki kenvi ki tabavari` (“respected elder of prime clan 7”), `eyo ki ivnva` (“first Zero”).
+- **Evidentiality (`ou` vs. `menega`):** Sentence `[1]` closes with **`menega`** (hearsay/legend: “it is told”), while the direct speech in `[3]` and the living truth in `[7]` close with **`ou`** (witnessed/direct knowledge)!
+- **`CV-` habitual reduplication (`[2]`):** `la-lafhe-hå` (“used to worry every night”).
+- **Highland lexicon:** `hå` (night, 00–06), `yañu` (morning, 06–12), `lomihorau` (“strong drink, spirits”), `aboni` (“self-reliant”), `lara!` (“done!, enough!”).
+
+---
+
+## 7. Part 3c *(Maritime Trade-League — SVO + DOM `fi`, Honorific `kenü`, Analytic TMA)*
+
+> **[1]** ela kalo, vali kenü üngí kalo longa kiva onü kazot moza lokazo.  
+> **[2]** janju, oho sama labus-hang onü oho sama küli-hang imango kazot.  
+> **[3]** oho sona-hang fi kiva ulung fazo fi oho lezho, onü oho tala-hang fi lami: “kazot olehezing ho fezu; ole jamapo.”  
+> **[4]** ugang tala-hang: “kenü abüsh-havi fi öna kenühezing, onza onza?”  
+> **[5]** azhe, oho salo-hang fi kiva ohohezing fi tapavar, onü oho jongeza-hang fi ivinva.  
+> **[6]** oho fata-hang fela shinje, oho müni lömi ulung lömihulung, onü oho shike fano.  
+> **[7]** lukong tapavar sona fi oho ong: oho ho ivinva ezho, onü oho ho apön onü lezho. lala!
+
+**Notes & gloss highlights:**
+- **Differential Object Marking (`fi`):** definite/animate objects take **`fi`** (`fi oho`, `fi lami`, `fi tapavar`, `fi ivinva`), while indefinite inanimate objects stay unmarked (`longa kiva`, `müni lömi`, `shike fano`).
+- **Honorific 2nd-person `kenü` (`[4]`):** the friend respectfully addresses the noble of `kenü üngí` (Noble House 7) as **`kenü`** (“Your Nobility”) rather than plain `oza`, ending in doubled **`onza onza?`** (“surely not?!”).
+- **Preverbal analytic TMA (`[1]`–`[3]`):** `kalo` (perfect/remote past), `sama` (habitual), `ulung` (negation).
+- **Solar watches:** `janju` (night) and `azhe` (dawn).
+
+---
+
+## 8. Part 3d *(Harbor Creole `onza-onza` — Analytic SVO, TMA Chain, SVCs & Doublets)*
+
+> **[1]** ela kalo, tunwa wali ezin unleng inung ejo ka longa shwa onwi kasode moza.  
+> **[2]** janju, oko ka lo lambus onwi oko ka lo kuli imaro kasode.  
+> **[3]** oko ka sona shwa ulun pazo oko lejo, onwi oko ka tala lami: “kasode ezin ole ho pes; ole po jama.”  
+> **[4]** koke ka tala: “oza ulun paza wena ezin oza onza? onza-onza!”  
+> **[5]** aje, oko ka tugo shwa ezin oko salo wali tapa, onwi oko ka jongeza iwinwa.  
+> **[6]** oko ka pada pela shinje, oko lo muni lemi ulun lemigolun, onwi oko lo shike pano.  
+> **[7]** lukon wali tapa sona oko: oko ho iwinwa ejo, onwi oko ho apen onwi lejo. lala!
+
+**Notes & gloss highlights:**
+- **Preverbal TMA chain:** `ka` (past), `ka lo` (past habitual/progressive, `[2]`), `ulun` (negation), `po` (desiderative, `[3]`), `lo` (progressive, `[6]`).
+- **Serial Verb Constructions:** causative `pazo oko lejo` (“make them happy”, `[3]`) and benefactive `tugo shwa ezin oko salo wali tapa` (“take their gold give people”, `[5]`).
+- **Proximate/obviative & pluralizer `tapa`:** `oko` (proximate, House 7) vs. `koke` (obviative, the friend, `[4]`); `wali tapa` (“people”, `[5]`, `[7]`).
+- **`2a`/`2c` doublets & harbor idioms:** `kasode` (*2a*: grand townhouse/guildhall), `shwa` (*2a*: gold bullion), `imaro` (*2a*: city 3 a.m. clatter), `lemigolun` (“booze”, `[6]`), `apen` (*2c*: calm/peaceful, contrasting with `2a` `aboni` sad!), and startled `onza-onza!` (`[4]`).
+
+---
+
+## Side-by-Side Spotlight: Sentence 5 (*“At dawn, they gave away their wealth and adopted Zero”*)
+
+| Stage | Sentence 5 | Notable Grammatical Shift |
+| :--- | :--- | :--- |
+| **Part 1** | `saloqenqan e aje pi oqo pi kiwa en oqoqesin ki pi wali en lise ki on, onwi jonqesaqan e oqo pi iwinwa on.` | Bracketed `e ... pi ... on`, `-en` time promotion, `aje` = morning |
+| **Part 2a** | `saloqgaa eweppi oqgobi sswaaqõ waleqõ lise, onwi joqqesaaqgaa oqgobi iwinwaaqõ.` | VSO, ergative `-bi`/`-ppi` + absolutive `-qõ`, `-6h` `ewẽ` = morning |
+| **Part 2b** | `saroqenhaa e janju pi oho pi vena en ohohii ki pi tapa en vehona ki on, onvi jôqêhahaa e oho pi ivnva on.` | Conservative syntax, `+6h` `janju` = morning, `vehona` = poor |
+| **Part 2c** | `azhe, o'o salo'ang pi kiwa o'o'ezing pi tapawal, onü o'o jongeza'ang pi iwinwa.` | SVO with `pi` object marker, solar `azhe` = dawn |
+| **Part 3a** | `salogá ewevi ogobi shwákõ valekõ lize, onwi yohezágá ogobi iwinwákõ.` | Split-ergative past (`ewevi` Class II, `ogobi` Class I), `-6h` `ewẽ` |
+| **Part 3b** | `yañu, oho ohoehai ki vena pi vehona ki taba pi saro-hå, onvi oho ivnva pi yoqeha-hå.` | Head-final SOV, prenominal `ki`, `+6h` `yañu` = morning |
+| **Part 3c** | `azhe, oho salo-hang fi kiva ohohezing fi tapavar, onü oho jongeza-hang fi ivinva.` | SVO + DOM `fi` on definite objects, solar `azhe` = dawn |
+| **Part 3d** | `aje, oko ka tugo shwa ezin oko salo wali tapa, onwi oko ka jongeza iwinwa.` | Analytic SVO, benefactive SVC `tugo ... salo`, pluralizer `tapa` |

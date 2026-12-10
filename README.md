@@ -17,6 +17,7 @@ See [index.md](index.md) for the full table of contents.
 
 ## Cross-Family Guides & Reference
 
+- [rosetta-iwinwa.md](rosetta-iwinwa.md) — 8-way parallel Rosetta text (*The First House Zero*) with interlinear notes across all stages
 - [history.md](history.md) — family tree diagram, chronology, typological comparison, and mutual intelligibility matrix
 - [idioms-and-contact.md](idioms-and-contact.md) — 12-hour `aje`/`aye` watch clash, math-culture idioms, and cross-branch loanword doublets
 - [binary-tallies.md](binary-tallies.md) — 8-bit binary spine numeral glyph system and regional epigraphic styles

@@ -2,6 +2,7 @@
 
 ## Cross-Family Overview & Reference
 
+- [Rosetta Text: The First House Zero (`iwinwa`)](rosetta-iwinwa.md)
 - [Family Tree, Geography & Historical Timeline](history.md)
 - [Idioms, Humor & Cross-Branch Contact](idioms-and-contact.md)
 - [Binary Tally Numeral Notation](binary-tallies.md)
