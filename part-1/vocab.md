@@ -30,10 +30,16 @@ noun. concrete mixer
 *see [Grammar](grammar.md#grammar)*
 
 **aluko**  
-noun. leader, ruler
+noun. leader, ruler  
+*part 2a:* **alugo**  
+*part 2b:* **arko**  
+*part 2c:* **aluko**
 
 **alun**  
-noun. silver
+noun. silver  
+*part 2a:* **alũ**  
+*part 2b:* **arn**  
+*part 2c:* **alung**
 
 **amalu**  
 modifier. bitter  
@@ -137,7 +143,10 @@ noun. era; big time period
 *see [Grammar](grammar.md#grammar)*
 
 **eme**  
-yes
+yes  
+*part 2a:* **eme**  
+*part 2b:* **eme**  
+*part 2c:* **eme**
 
 **\-en**  
 *see [Grammar](grammar.md#grammar)*
@@ -259,7 +268,10 @@ noun. day (24 hour period)
 *part 2c:* **ila**
 
 **ilame**  
-noun. today
+noun. today  
+*part 2a:* **ilame**  
+*part 2b:* **irame**  
+*part 2c:* **ilam**
 
 **ilan**  
 noun. rock  
@@ -268,19 +280,26 @@ noun. rock
 *part 2c:* **ilang**
 
 **ilaqa**  
-noun. yesterday
+noun. yesterday  
+*part 2a:* **ilaaqgaa**  
+*part 2b:* **iraha**  
+*part 2c:* **ila'a**
 
 **ilaqenqaponiki**  
 noun. lonely day
 
 **ilaso**  
-noun. tomorrow
+noun. tomorrow  
+*part 2a:* **ilaso**  
+*part 2b:* **iraho**  
+*part 2c:* **ilazo**
 
 **ilijun**  
 noun. smell  
 noun \[1\]. smell of \[0\]  
 *part 2a:* **illũ**  
-*part 2b:* **irijn**
+*part 2b:* **irijn**  
+*part 2c:* **ilizhung**
 
 **ilijunqelosaqon**  
 noun. petrichor ; the smell of rain
@@ -511,7 +530,10 @@ nothing, none
 *see [Grammar](grammar.md#grammar)*
 
 **iwinwaqesa**  
-verb \[1\]. \[0\] adopts 0 (*iwinwa*) as a surname to renounce social rank
+verb \[1\]. \[0\] adopts 0 (*iwinwa*) as a surname to renounce social rank  
+*part 2a:* **iwinwaaqgesa**  
+*part 2b:* **ivnvaheha**  
+*part 2c:* **iwinwa'eza**
 
 ## j
 
@@ -637,7 +659,10 @@ verb \[2\]. \[0\] counts, calculates \[1\]
 verb \[1\]. \[0\] falls asleep while counting
 
 **jopaqiqi**  
-noun. mathematician, scholar
+noun. mathematician, scholar  
+*part 2a:* **jobaci**  
+*part 2b:* **jopahhi**  
+*part 2c:* **jopa'i'**
 
 **jopujon**  
 \-\> **jonqesapujon**
@@ -654,14 +679,16 @@ verb \[2\]. *underogatory* \-\> weneqe
 **jupan**  
 noun. second  
 *part 2a:* **jupã**  
-*part 2b:* **jupaa**
+*part 2b:* **jupaa**  
+*part 2c:* **jupang**
 
 ## k
 
 **kajo**  
 modifier. male (sex)  
 *part 2a:* **kajo**  
-*part 2b:* **kajo**
+*part 2b:* **kajo**  
+*part 2c:* **kazho**
 
 **kaju**  
 verb \[1\]. \[0\] falls
@@ -705,7 +732,8 @@ noun. guest, visitor
 **kamo**  
 noun. city, town  
 *part 2a:* **kamo**  
-*part 2b:* **kamo**
+*part 2b:* **kamo**  
+*part 2c:* **kamo**
 
 **kanpa**  
 verb \[2\]. \[0\] builds \[1\]
@@ -759,7 +787,10 @@ noun. home
 *part 2c:* **kazot**
 
 **kasotokeni**  
-verb \[1\]. \[0\] walks into a room and immediately forgets why they went there
+verb \[1\]. \[0\] walks into a room and immediately forgets why they went there  
+*part 2a:* **kasodoseni**  
+*part 2b:* **kahotokeni**  
+*part 2c:* **kazotoken**
 
 **kasulen**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -768,7 +799,10 @@ verb \[1\]. \[0\] walks into a room and immediately forgets why they went there
 \-\> **kasotokeni**
 
 **kawa**  
-verb \[2\]. \[0\] protects, guards \[1\]
+verb \[2\]. \[0\] protects, guards \[1\]  
+*part 2a:* **kawa**  
+*part 2b:* **kava**  
+*part 2c:* **kawa**
 
 **kawilu**  
 *see* **Numbers**
@@ -896,13 +930,17 @@ verb \[2\]. \[0\] protects, guards \[1\]
 **kela**  
 verb \[2\]. \[0\] writes \[1\]  
 *part 2a:* **sela**  
-*part 2b:* **kera**
+*part 2b:* **kera**  
+*part 2c:* **kela**
 
 **kelan**  
 noun. pen, brush
 
 **kelawa**  
-noun. letter, message
+noun. letter, message  
+*part 2a:* **selawa**  
+*part 2b:* **kerava**  
+*part 2c:* **kelawa**
 
 **kelenpo**  
 verb \[1\]. \[0\] doesn’t laugh, keeps a straight face, deadpans
@@ -1196,7 +1234,10 @@ noun. prime number
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **kewa**  
-noun. cave
+noun. cave  
+*part 2a:* **sewa**  
+*part 2b:* **keva**  
+*part 2c:* **kewa**
 
 **kewata**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1223,7 +1264,10 @@ verb \[2\]. \[0\] is such a \[1\]
 verb \[2\]. \[0\] cuts, slices \[1\]
 
 **kiso**  
-noun. knife, blade
+noun. knife, blade  
+*part 2a:* **ssso**  
+*part 2b:* **chiho**  
+*part 2c:* **kizo**
 
 **kison**  
 modifier. sharp  
@@ -1244,7 +1288,10 @@ noun. gold
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **koka**  
-verb \[2\]. \[0\] opens \[1\]
+verb \[2\]. \[0\] opens \[1\]  
+*part 2a:* **koga**  
+*part 2b:* **koka**  
+*part 2c:* **koka**
 
 **kokepa**  
 noun. *life.ordo* Anura ; frog
@@ -1277,7 +1324,10 @@ noun. ice
 verb \[1\]. \[0\] freezes
 
 **konte**  
-noun. story, tale
+noun. story, tale  
+*part 2a:* **kotte**  
+*part 2b:* **kothe**  
+*part 2c:* **konde**
 
 **konwajo**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1337,7 +1387,10 @@ modifier. scared
 modifier \[1\]. scared of \[0\]
 
 **kuta**  
-verb \[2\]. \[0\] finds \[1\]
+verb \[2\]. \[0\] finds \[1\]  
+*part 2a:* **kuda**  
+*part 2b:* **kuta**  
+*part 2c:* **kuta**
 
 ## l
 
@@ -1378,7 +1431,10 @@ noun. friend
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **lanpa**  
-noun. lamp, lantern
+noun. lamp, lantern  
+*part 2a:* **lappa**  
+*part 2b:* **lapha**  
+*part 2c:* **lamba**
 
 **lanpuse**  
 verb \[1\]. \[0\] doesn’t sleep  
@@ -1441,7 +1497,8 @@ noun. festival, holiday
 **leka**  
 verb \[2\]. \[0\] reads \[1\]  
 *part 2a:* **lega**  
-*part 2b:* **leka**
+*part 2b:* **leka**  
+*part 2c:* **leka**
 
 **leko**  
 verb \[1\]. \[0\] lies down
@@ -1461,7 +1518,8 @@ noun. wood, timber
 **lewa**  
 noun. word  
 *part 2a:* **lewa**  
-*part 2b:* **leva**
+*part 2b:* **leva**  
+*part 2c:* **lewa**
 
 **lewi**  
 modifier. light (in weight)
@@ -1548,7 +1606,10 @@ noun. rain
 *part 2c:* **loza**
 
 **losakaso**  
-noun. the cozy feeling of being indoors while it rains outside
+noun. the cozy feeling of being indoors while it rains outside  
+*part 2a:* **losagaso**  
+*part 2b:* **lohakaho**  
+*part 2c:* **lozakazo**
 
 **losoka**  
 \-\> **lokasolokaso**
@@ -1589,12 +1650,16 @@ noun. hand
 *part 2c:* **maka**
 
 **makin**  
-noun. market, bazaar
+noun. market, bazaar  
+*part 2a:* **massn**  
+*part 2b:* **machn**  
+*part 2c:* **making**
 
 **manlen**  
 noun. hour  
 *part 2a:* **manlẽ**  
-*part 2b:* **manlee**
+*part 2b:* **manlee**  
+*part 2c:* **manleng**
 
 **manto**  
 noun. coat, cloak
@@ -1621,7 +1686,10 @@ where
 *part 2c:* **mela**
 
 **melo**  
-noun. shadow
+noun. shadow  
+*part 2a:* **melo**  
+*part 2b:* **mero**  
+*part 2c:* **melo**
 
 **meloki**  
 modifier. sweet  
@@ -1633,7 +1701,10 @@ modifier. sweet
 noun. *life.clade* Anthophila ; bee
 
 **meloqa**  
-noun. honey, sugar
+noun. honey, sugar  
+*part 2a:* **meloqgaa**  
+*part 2b:* **meroha**  
+*part 2c:* **melo'a**
 
 **melu**  
 modifier. dark  
@@ -1644,7 +1715,8 @@ modifier. dark
 **meneka**  
 verb \[2\]. \[0\] guesses \[1\]  
 *part 2a:* **menega**  
-*part 2b:* **meneka**
+*part 2b:* **meneka**  
+*part 2c:* **meneka**
 
 **menka**  
 modifier. maybe, perhaps
@@ -1677,7 +1749,8 @@ verb \[2\]. *derogatory* \-\> weneqe
 **miso**  
 noun. fruit  
 *part 2a:* **miso**  
-*part 2b:* **miho**
+*part 2b:* **miho**  
+*part 2c:* **mizo**
 
 **moka**  
 there
@@ -1692,7 +1765,10 @@ noun. mouth
 verb \[2\]. \[0\] bites \[1\]
 
 **moli**  
-verb \[1\]. \[0\] dies
+verb \[1\]. \[0\] dies  
+*part 2a:* **moli**  
+*part 2b:* **mori**  
+*part 2c:* **möli**
 
 **mosa**  
 modifier. big  
@@ -1704,7 +1780,10 @@ modifier. big
 verb \[1\]. \[0\] grows
 
 **muka**  
-verb \[2\]. \[0\] closes, shuts \[1\]
+verb \[2\]. \[0\] closes, shuts \[1\]  
+*part 2a:* **muga**  
+*part 2b:* **muka**  
+*part 2c:* **muka**
 
 **muliso**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1735,7 +1814,8 @@ modifier. very, extremely
 **na**  
 noun. rat, mouse  
 *part 2a:* **na**  
-*part 2b:* **na**
+*part 2b:* **na**  
+*part 2c:* **na**
 
 **nakejosekiqu**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1786,7 +1866,10 @@ noun. younger sibling
 *part 2c:* **nazhiw**
 
 **naso**  
-noun. nose
+noun. nose  
+*part 2a:* **naso**  
+*part 2b:* **naho**  
+*part 2c:* **nazo**
 
 **nawi**  
 noun. ship, boat  
@@ -1927,7 +2010,10 @@ noun. name
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **nilo**  
-modifier. quiet
+modifier. quiet  
+*part 2a:* **nilo**  
+*part 2b:* **niro**  
+*part 2c:* **nilo**
 
 **nini**  
 verb \[1\]. \[0\] sleeps  
@@ -1952,7 +2038,8 @@ noun. neighbor
 **noka**  
 verb \[2\]. \[0\] remembers \[1\]  
 *part 2a:* **noga**  
-*part 2b:* **noka**
+*part 2b:* **noka**  
+*part 2c:* **noka**
 
 **nokopi**  
 \-\> **akinsi**  
@@ -1971,7 +2058,10 @@ verb \[2\]. \[0\] says hi to \[1\]
 *see [Grammar](grammar.md#grammar)*
 
 **nusa**  
-noun. island
+noun. island  
+*part 2a:* **nsa**  
+*part 2b:* **nuha**  
+*part 2c:* **nuza**
 
 ## o
 
@@ -1983,7 +2073,10 @@ noun. island
 noun. oil, butter
 
 **olin**  
-noun. ear
+noun. ear  
+*part 2a:* **olĩ**  
+*part 2b:* **orn**  
+*part 2c:* **öling**
 
 **on**  
 *see [Grammar](grammar.md#grammar)*
@@ -2040,7 +2133,8 @@ noun. egg
 **paka**  
 modifier. idiot  
 *part 2a:* **paga**  
-*part 2b:* **paka**
+*part 2b:* **paka**  
+*part 2c:* **paka**
 
 **pakenpa**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -2070,7 +2164,10 @@ noun. bread
 front, ahead
 
 **pape**  
-noun. paper, parchment
+noun. paper, parchment  
+*part 2a:* **pabe**  
+*part 2b:* **pape**  
+*part 2c:* **pape**
 
 **pasa**  
 verb \[2\]. \[0\] sees \[1\]  
@@ -2124,7 +2221,10 @@ verb \[2\]. \[0\] pretends to \[1\]
 *part 2c:* **pelaza**
 
 **pelasona**  
-verb \[2\]. \[0\] pretends to understand \[1\] (especially a math explanation)
+verb \[2\]. \[0\] pretends to understand \[1\] (especially a math explanation)  
+*part 2a:* **pelasona**  
+*part 2b:* **perahona**  
+*part 2c:* **pelazona**
 
 **pelen**  
 noun. skin, bark  
@@ -2133,15 +2233,22 @@ noun. skin, bark
 *part 2c:* **peleng**
 
 **pelo**  
-noun. iron, metal
+noun. iron, metal  
+*part 2a:* **pelo**  
+*part 2b:* **pero**  
+*part 2c:* **pelo**
 
 **pelu**  
-modifier. false, fake
+modifier. false, fake  
+*part 2a:* **pelu**  
+*part 2b:* **peru**  
+*part 2c:* **pelu**
 
 **pepen**  
 verb \[2\]. \[0\] hurts \[1\]  
 *part 2a:* **pepẽ**  
-*part 2b:* **pepee**
+*part 2b:* **pepee**  
+*part 2c:* **pepeng**
 
 **pepeqen**  
 *see* **Numbers**
@@ -2165,7 +2272,10 @@ modifier. heavy
 *see [Grammar](grammar.md#grammar)*
 
 **pilo**  
-noun. flower, blossom
+noun. flower, blossom  
+*part 2a:* **pilo**  
+*part 2b:* **piro**  
+*part 2c:* **pilo**
 
 **pilu**  
 modifier. sad  
@@ -2189,7 +2299,10 @@ noun. eye
 *see [Grammar](grammar.md#grammar)*
 
 **polin**  
-noun. leaf
+noun. leaf  
+*part 2a:* **polĩ**  
+*part 2b:* **porn**  
+*part 2c:* **pöling**
 
 **polon**  
 modifier. bored
@@ -2198,7 +2311,10 @@ modifier. bored
 modifier. never
 
 **pomu**  
-no
+no  
+*part 2a:* **pomu**  
+*part 2b:* **pomu**  
+*part 2c:* **pomu**
 
 **pona**  
 noun. spoon
@@ -2222,7 +2338,10 @@ verb \[2\]. \[0\] pushes \[1\]
 back, behind
 
 **pota**  
-verb \[2\]. \[0\] carries \[1\]
+verb \[2\]. \[0\] carries \[1\]  
+*part 2a:* **poda**  
+*part 2b:* **pota**  
+*part 2c:* **pota**
 
 **potan**  
 noun. door, gate  
@@ -2231,7 +2350,10 @@ noun. door, gate
 *part 2c:* **potang**
 
 **pujo**  
-modifier. proud
+modifier. proud  
+*part 2a:* **pujo**  
+*part 2b:* **fujo**  
+*part 2c:* **puzho**
 
 **\-pujon**  
 modifier. the most *w* ever
@@ -2264,7 +2386,10 @@ noun. cloud
 *part 2c:* **pulu**
 
 **pumu**  
-noun. smoke
+noun. smoke  
+*part 2a:* **pumu**  
+*part 2b:* **fumu**  
+*part 2c:* **pumu**
 
 **puno**  
 modifier. bad  
@@ -2478,10 +2603,16 @@ verb \[2\]. \[0\] is \[1\]
 noun. voice
 
 **qona**  
-modifier. loud
+modifier. loud  
+*part 2a:* **qona**  
+*part 2b:* **hona**  
+*part 2c:* **'ona**
 
 **qopalen**  
-verb \[2\]. \[0\] doesn’t answer, ghosts \[1\]
+verb \[2\]. \[0\] doesn’t answer, ghosts \[1\]  
+*part 2a:* **qobalẽ**  
+*part 2b:* **hoparee**  
+*part 2c:* **'opaleng**
 
 **qopiwin**  
 *see [Grammar](grammar.md#grammar)*
@@ -2508,7 +2639,10 @@ verb \[2\]. \[0\] doesn’t answer, ghosts \[1\]
 *see* **Numbers**
 
 **qosa**  
-verb \[2\]. \[0\] asks \[1\]
+verb \[2\]. \[0\] asks \[1\]  
+*part 2a:* **qosa**  
+*part 2b:* **hoha**  
+*part 2c:* **'oza**
 
 **qose**  
 *see* **Numbers**
@@ -2612,10 +2746,16 @@ noun. blood
 *part 2c:* **sanggu**
 
 **sankun**  
-modifier. angry, furious
+modifier. angry, furious  
+*part 2a:* **sagũ**  
+*part 2b:* **sakhn**  
+*part 2c:* **sanggung**
 
 **sano**  
-noun. sand
+noun. sand  
+*part 2a:* **sano**  
+*part 2b:* **sano**  
+*part 2c:* **sano**
 
 **\-sapi**  
 *see [Grammar](grammar.md#grammar)*
@@ -2627,7 +2767,10 @@ modifier. red
 *part 2c:* **sapo**
 
 **sapoke**  
-verb \[2\]. \[0\] cooks \[1\]
+verb \[2\]. \[0\] cooks \[1\]  
+*part 2a:* **sabose**  
+*part 2b:* **sapoke**  
+*part 2c:* **sapok**
 
 **sapoma**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -2656,7 +2799,10 @@ verb \[1\]. \[0\] dreams
 verb \[1\]. \[0\] stands
 
 **seka**  
-verb \[2\]. \[0\] looks for, searches for \[1\]
+verb \[2\]. \[0\] looks for, searches for \[1\]  
+*part 2a:* **sega**  
+*part 2b:* **seka**  
+*part 2c:* **seka**
 
 **seku**  
 verb \[2\]. \[0\] follows \[1\]
@@ -2692,13 +2838,19 @@ verb \[1\]. \[0\] doesn’t jump
 noun. seed
 
 **sena**  
-modifier. true, real
+modifier. true, real  
+*part 2a:* **sena**  
+*part 2b:* **sena**  
+*part 2c:* **sena**
 
 **senajo**  
 noun. natural number, integer
 
 **senapa**  
-noun. proof, theorem
+noun. proof, theorem  
+*part 2a:* **senaba**  
+*part 2b:* **senapa**  
+*part 2c:* **senapa**
 
 **seto**  
 verb \[1\]. \[0\] sits
@@ -2728,7 +2880,10 @@ noun. father
 if
 
 **sola**  
-noun. year
+noun. year  
+*part 2a:* **sola**  
+*part 2b:* **sora**  
+*part 2c:* **sola**
 
 **soli**  
 modifier. only, just
@@ -2758,13 +2913,19 @@ verb \[2\]. \[0\] knows \[1\]
 *part 2c:* **sona**
 
 **sonale**  
-verb \[2\]. \[0\] learns \[1\]
+verb \[2\]. \[0\] learns \[1\]  
+*part 2a:* **sonale**  
+*part 2b:* **sonare**  
+*part 2c:* **sonal**
 
 **sonaleqiqi**  
 noun. student, apprentice
 
 **sonasan**  
-verb \[3\]. \[0\] teaches \[1\] to \[2\]
+verb \[3\]. \[0\] teaches \[1\] to \[2\]  
+*part 2a:* **sonasã**  
+*part 2b:* **sonaan**  
+*part 2c:* **sonazang**
 
 **sonasanqiqi**  
 noun. teacher, instructor
@@ -2789,7 +2950,10 @@ verb \[1\]. \[0\] runs
 *part 2c:* **suka**
 
 **suku**  
-verb \[2\]. \[0\] helps, assists \[1\]
+verb \[2\]. \[0\] helps, assists \[1\]  
+*part 2a:* **sku**  
+*part 2b:* **suku**  
+*part 2c:* **suku**
 
 **suli**  
 noun. heart  
@@ -2818,7 +2982,10 @@ verb \[2\]. \[0\] says \[1\]
 *punctuation* quotation mark
 
 **talatu**  
-verb \[2\]. \[0\] answers, replies to \[1\]
+verb \[2\]. \[0\] answers, replies to \[1\]  
+*part 2a:* **taladu**  
+*part 2b:* **taratu**  
+*part 2c:* **talat**
 
 **tali**  
 verb \[2\]. \[0\] ties, binds \[1\]
@@ -2839,13 +3006,19 @@ noun. earth, ground, soil
 *part 2c:* **tano**
 
 **tanoma**  
-noun. map
+noun. map  
+*part 2a:* **tanoma**  
+*part 2b:* **tanoma**  
+*part 2c:* **tanoma**
 
 **tanqelo**  
 verb \[2\]. \[0\] doesn’t love \[1\]
 
 **tansa**  
-verb \[1\]. \[0\] dances
+verb \[1\]. \[0\] dances  
+*part 2a:* **tansa**  
+*part 2b:* **tansa**  
+*part 2c:* **tanza**
 
 **tantawiki**  
 verb \[1\]. \[0\] emits sound  
@@ -2867,7 +3040,8 @@ verb \[1\]. \[0\] emits sound
 **taqi**  
 modifier*.* cool  
 *part 2a:* **taaqge**  
-*part 2b:* **tahi**
+*part 2b:* **tahi**  
+*part 2c:* **ta'i**
 
 **tejoqen**  
 *see* **Numbers**
@@ -2962,7 +3136,10 @@ verb \[1\]. \[0\] doesn’t sit, paces restlessly
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **tewa**  
-noun. tea, herbal infusion
+noun. tea, herbal infusion  
+*part 2a:* **tewa**  
+*part 2b:* **tseva**  
+*part 2c:* **tewa**
 
 **tokalu**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -2977,7 +3154,10 @@ verb \[2\]. \[0\] forgets \[1\]
 verb \[2\]. \[0\] finishes, completes \[1\]
 
 **tonqa**  
-noun. thunder
+noun. thunder  
+*part 2a:* **toqqaa**  
+*part 2b:* **tôqâ**  
+*part 2c:* **tonga**
 
 **totejo**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -3110,7 +3290,8 @@ modifier. *indefinite article*
 **ujunka**  
 noun. *life.species* Bos taurus  
 *part 2a:* **ujukka**  
-*part 2b:* **ujkha**
+*part 2b:* **ujkha**  
+*part 2c:* **uzhungga**
 
 **ulun**  
 modifier. not  
@@ -3129,7 +3310,8 @@ noun. square
 **unpesija**  
 noun. *life.species* Felis catus ; cat  
 *part 2a:* **uppessa**  
-*part 2b:* **uphehja**
+*part 2b:* **uphehja**  
+*part 2c:* **umbezhizha**
 
 **unqe**  
 *see [Grammar](grammar.md#grammar)*
@@ -3175,7 +3357,10 @@ modifier. homosexual
 ## w
 
 **walen**  
-noun. valley
+noun. valley  
+*part 2a:* **walẽ**  
+*part 2b:* **varee**  
+*part 2c:* **waleng**
 
 **wali**  
 noun. human, person  
@@ -3192,12 +3377,14 @@ noun. cool person
 **wasi**  
 modifier. female (sex)  
 *part 2a:* **wass**  
-*part 2b:* **vahi**
+*part 2b:* **vahi**  
+*part 2c:* **wazhi**
 
 **welepi**  
 noun. *life.general* mushroom  
 *part 2a:* **welebi**  
-*part 2b:* **verepi**
+*part 2b:* **verepi**  
+*part 2c:* **ölep**
 
 **welepiqulun**  
 noun. *NOT* \-\> welepi (any life being that isn’t a mushroom)
@@ -3229,7 +3416,8 @@ verb \[2\]. \[0\] buys \[1\]
 **weneqe**  
 verb \[2\]. \[0\] steals \[1\]  
 *part 2a:* **weneqge**  
-*part 2b:* **venehe**
+*part 2b:* **venehe**  
+*part 2c:* **öne'**
 
 **wepa**  
 noun. wind  
@@ -3252,7 +3440,8 @@ verb \[2\]. \[0\] doesn’t have \[1\]
 **wili**  
 verb \[1\]. \[0\] cries  
 *part 2a:* **wili**  
-*part 2b:* **viri**
+*part 2b:* **viri**  
+*part 2c:* **üli**
 
 **wilo**  
 noun. glass
@@ -3261,4 +3450,7 @@ noun. glass
 verb \[2\]. \[0\] cuts unnecessary expenses, waste, or clutter from \[1\] (e.g. a budget, business, or project)
 
 **wiwa**  
-verb \[1\]. \[0\] lives, is alive
+verb \[1\]. \[0\] lives, is alive  
+*part 2a:* **wiwa**  
+*part 2b:* **viva**  
+*part 2c:* **üwa**

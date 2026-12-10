@@ -26,6 +26,12 @@ modifier. bitter, harsh
 **anperu**  
 verb \[2\]. \[0\] betrays, cheats \[1\]
 
+**arko**  
+noun. clan-chief, highland elder
+
+**arn**  
+noun. silver
+
 **atha**  
 or else
 
@@ -33,6 +39,9 @@ or else
 noun. afternoon, high sun (12-18)
 
 ## e
+
+**eme**  
+yes, indeed
 
 **eña**  
 verb \[1\]. \[0\] barks, growls
@@ -57,6 +66,9 @@ verb \[1\]. \[0\] flies, soars
 **fugekhi**  
 noun. *life.classis* Aves ; bird
 
+**fumu**  
+noun. hearth-smoke, signal-smoke
+
 **funo**  
 modifier. bad, rotten
 
@@ -65,6 +77,9 @@ noun. enemy, rival clan
 
 **furu**  
 noun. cloud, mist
+
+**fuyo**  
+modifier. proud, bold
 
 ## h
 
@@ -83,6 +98,15 @@ noun. mountain lightning
 **ho**  
 verb \[2\]. \[0\] is \[1\]
 
+**hobarei**  
+verb \[2\]. \[0\] gives the cold shoulder to \[1\]
+
+**hoha**  
+verb \[2\]. \[0\] asks, inquires of \[1\]
+
+**hona**  
+modifier. loud, echoing
+
 ## i
 
 **imaqo**  
@@ -97,10 +121,25 @@ noun. daylight, sunlit hours
 **irå**  
 noun. stone, crag
 
+**iraha**  
+noun. yesterday
+
+**iraho**  
+noun. tomorrow
+
+**irame**  
+noun. today
+
 **iriyn**  
 noun. smell, odor
 
+**ivnvaheha**  
+verb \[1\]. \[0\] takes the hermit clan-name 0
+
 ## k
+
+**kahodogeni**  
+verb \[1\]. \[0\] walks indoors and blanks out
 
 **kahopru**  
 verb \[2\]. \[0\] pines for, misses \[1\]
@@ -120,6 +159,9 @@ noun. meat, venison
 **karo**  
 modifier. old, worn
 
+**kava**  
+verb \[2\]. \[0\] wards, defends \[1\]
+
 **kayo**  
 modifier. male
 
@@ -132,8 +174,17 @@ noun. prime number ; rare omen
 **kera**  
 verb \[2\]. \[0\] carves, inscribes, writes \[1\]
 
+**kerava**  
+noun. message, tally-missive
+
+**keva**  
+noun. mountain cave, shelter
+
 **koba**  
 noun. head, skull
+
+**koga**  
+verb \[2\]. \[0\] opens, unbars \[1\]
 
 **koha**  
 modifier. brave, fearless
@@ -153,6 +204,12 @@ modifier. white, bright
 **koru**  
 modifier. calm
 
+**kothe**  
+noun. oral tale, clan-ballad
+
+**kuda**  
+verb \[2\]. \[0\] finds, tracks down \[1\]
+
 **kuhkha**  
 noun. dread, fear  
 noun \[1\]. fear of \[0\]
@@ -167,6 +224,9 @@ verb \[2\]. \[0\] disobeys \[1\]
 
 **labi**  
 verb \[2\]. \[0\] likes \[1\]
+
+**lafa**  
+noun. hearth-lamp, torch
 
 **lafhe**  
 verb \[1\]. \[0\] worries
@@ -207,6 +267,9 @@ noun. wood
 **loha**  
 noun. rain
 
+**lohagaho**  
+noun. cozy hearth-shelter while rain falls
+
 **lomi**  
 noun. rain
 
@@ -245,6 +308,9 @@ noun. hand, palm
 **manlei**  
 noun. hour, watch
 
+**mashn**  
+noun. valley market, trade-fair
+
 **mavi**  
 noun. elder woman
 
@@ -256,6 +322,12 @@ verb \[2\]. \[0\] guesses, bets on \[1\]
 
 **mera**  
 where
+
+**mero**  
+noun. shadow, silhouette
+
+**meroha**  
+noun. wild honey
 
 **meroshi**  
 modifier. sweet, honeyed
@@ -275,6 +347,12 @@ noun. mouth
 **moha**  
 modifier. important
 
+**mori**  
+verb \[1\]. \[0\] perishes, falls
+
+**muga**  
+verb \[2\]. \[0\] bars, closes \[1\]
+
 **muni**  
 verb \[1\]. \[0\] drinks alcohol
 
@@ -285,6 +363,9 @@ noun. mouse, rodent
 
 **nahi**  
 modifier. young
+
+**naho**  
+noun. nose, ridge-spur
 
 **nahvi**  
 noun. younger sibling
@@ -304,11 +385,17 @@ modifier. hot
 **nini**  
 verb \[1\]. \[0\] sleeps, naps
 
+**niro**  
+modifier. still, quiet
+
 **noga**  
 verb \[2\]. \[0\] remembers \[1\]
 
 **nomå**  
 verb \[2\]. \[0\] greets \[1\]
+
+**nuha**  
+noun. lake-island, crag
 
 ## o
 
@@ -330,6 +417,9 @@ noun. noise
 **ore**  
 *see [Part 3b](grammar.md)*
 
+**orn**  
+noun. ear
+
 **oun**  
 noun. bone, tally-bone
 
@@ -337,6 +427,9 @@ noun. bone, tally-bone
 
 **på**  
 verb \[2\]. \[0\] understands \[1\]
+
+**pabe**  
+noun. parchment, scroll
 
 **pada**  
 verb \[1\]. \[0\] walks, marches
@@ -368,17 +461,38 @@ noun. path, trail
 **perå**  
 verb \[1\]. \[0\] acts on stage
 
+**perahona**  
+verb \[2\]. \[0\] bluffs knowledge of \[1\]
+
 **perei**  
 noun. hide, tree-bark
+
+**pero**  
+noun. forged iron, metal
+
+**peru**  
+modifier. false, treacherous
 
 **piha**  
 noun. eye
 
+**piro**  
+noun. mountain blossom, flower
+
 **piru**  
 modifier. sad, gloomy
 
+**poda**  
+verb \[2\]. \[0\] packs, carries \[1\]
+
 **podå**  
 noun. clan-gate, hearth-door
+
+**pomu**  
+no, never
+
+**porn**  
+noun. leaf, needle
 
 **pothu**  
 noun. gorge-bridge, mountain crossing
@@ -391,6 +505,9 @@ noun. inked tax-roll, merchant ledger *(loan from Part 3a)*
 **sabo**  
 modifier. red
 
+**saboge**  
+verb \[2\]. \[0\] roasts, cooks \[1\]
+
 **sabou**  
 noun. hearth-fire, blaze
 
@@ -400,17 +517,32 @@ modifier. quick, fast
 **sagu**  
 modifier. sour, sharp-tasting
 
+**sakhn**  
+modifier. wrathful, angry
+
 **sakhu**  
 noun. blood, kin
 
 **sama**  
 modifier. equal, fair
 
+**sano**  
+noun. river-sand, grit
+
 **saro**  
 verb \[3\]. \[0\] gives \[1\] to \[2\]
 
 **saru**  
 noun. rock-salt
+
+**sega**  
+verb \[2\]. \[0\] scouts, hunts for \[1\]
+
+**sena**  
+modifier. true, sworn, honest
+
+**senaba**  
+noun. proof, sworn truth
 
 **seri**  
 modifier. blue
@@ -423,6 +555,9 @@ noun. ocean, deep water
 
 **shigoda**  
 verb \[1\]. \[0\] jumps, hops
+
+**shiho**  
+noun. knife, carving-blade
 
 **shihou**  
 modifier. sharp, flint-edged
@@ -451,8 +586,20 @@ modifier. sunlit, blessed
 **sona**  
 verb \[2\]. \[0\] is skilled at \[1\]
 
+**sonån**  
+verb \[3\]. \[0\] instructs, passes down \[1\] to \[2\]
+
+**sonare**  
+verb \[2\]. \[0\] learns, masters \[1\]
+
+**sora**  
+noun. year, winter-cycle
+
 **suga**  
 verb \[1\]. \[0\] runs, flees
+
+**sugu**  
+verb \[2\]. \[0\] aids, stands by \[1\]
 
 **suri**  
 noun. heart
@@ -474,11 +621,23 @@ modifier. cool, awesome
 **tano**  
 noun. dirt, ground, soil
 
+**tanoma**  
+noun. pass-map, map
+
+**tansa**  
+verb \[1\]. \[0\] dances, revels
+
 **tara**  
 verb \[2\]. \[0\] commands \[1\]
 
+**taradu**  
+verb \[2\]. \[0\] answers, testifies to \[1\]
+
 **togeni**  
 verb \[2\]. \[0\] forgives \[1\]
+
+**toqa**  
+noun. mountain thunder
 
 **tugo**  
 verb \[2\]. \[0\] grabs, takes \[1\]
@@ -517,6 +676,9 @@ noun. *life.species* Bos taurus ; cow, ox
 **vahi**  
 modifier. female
 
+**varei**  
+noun. highland valley, market-glen
+
 **veba**  
 noun. wind, gale
 
@@ -540,6 +702,9 @@ noun. *life.general* mushroom, fungus
 
 **viri**  
 verb \[1\]. \[0\] cries, wails
+
+**viva**  
+verb \[1\]. \[0\] lives, endures
 
 ## w
 
@@ -572,6 +737,9 @@ noun. lowlands, flat country (lit. any land except mountains)
 **yoba**  
 verb \[2\]. \[0\] counts \[1\]
 
+**yobakhi**  
+noun. highland sage, tally-scholar
+
 **yoqeha**  
 verb \[2\]. \[0\] gives a clan-name to, names \[1\]
 
@@ -585,3 +753,6 @@ noun. second
 
 **zeshyava**  
 verb \[2\]. \[0\] is unaware of, misses \[1\]
+
+**zeva**  
+noun. mountain-herb tea
