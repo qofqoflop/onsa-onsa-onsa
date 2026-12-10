@@ -65,6 +65,17 @@ verb \[2\]. \[0\] lies to \[1\]
 **anibelume**  
 *see* **anibelu**
 
+**ape**  
+noun. *slang* drifter, random nobody *(loan from Part 3d/3c ape)*  
+*ergative:* **apebi**  
+*abs./acc.:* **apekõ**
+
+**apebi**  
+*see* **ape**
+
+**apekõ**  
+*see* **ape**
+
 **apsh**  
 verb \[1\]. \[0\] is blind, cannot see  
 *present:* **apshke**  
@@ -205,6 +216,17 @@ noun. off-schedule day; any day except an appointment day
 **ilavi**  
 *see* **ilã**
 
+**imaho**  
+noun. guilty midnight noise, 3 a.m. clatter  
+*ergative:* **imahobi**  
+*abs./acc.:* **imahokõ**
+
+**imahobi**  
+*see* **imaho**
+
+**imahokõ**  
+*see* **imaho**
+
 **inokõ**  
 *see* **inu**
 
@@ -328,6 +350,17 @@ verb \[1\]. \[0\] stays silent
 
 **kelunime**  
 *see* **keluni**
+
+**kenekõ**  
+*see* **keni**
+
+**keni**  
+noun. foreign sea-captain, maritime trade-lord *(loan from Part 3c kenü / 3d keni)*  
+*ergative:* **kenibi**  
+*abs./acc.:* **kenekõ**
+
+**kenibi**  
+*see* **keni**
 
 **ko**  
 verb \[2\]. \[0\] is \[1\]  
@@ -508,6 +541,17 @@ verb \[2\]. \[0\] reads \[1\]
 
 **legame**  
 *see* **lega**
+
+**lemigolõ**  
+noun. *slang* cheap tavern liquor, dockside grog *(loan from Part 3d lemigolun)*  
+*ergative:* **lemigolovi**  
+*abs./acc.:* **lemigologõ**
+
+**lemigologõ**  
+*see* **lemigolõ**
+
+**lemigolovi**  
+*see* **lemigolõ**
 
 **lewa**  
 noun. word, term  
@@ -831,6 +875,28 @@ modifier. new
 
 **nashkálã**  
 *see* **nash**
+
+**navekõ**  
+*see* **navi**
+
+**navi**  
+noun. seagoing cargo vessel, caravel *(loan from Part 3c)*  
+*ergative:* **navibi**  
+*abs./acc.:* **navekõ**
+
+**navibi**  
+*see* **navi**
+
+**nawekõ**  
+*see* **nawi**
+
+**nawi**  
+noun. river barge, canal boat  
+*ergative:* **nawibi**  
+*abs./acc.:* **nawekõ**
+
+**nawibi**  
+*see* **nawi**
 
 **nena**  
 modifier. hot  
@@ -1236,8 +1302,16 @@ noun. sky
 *ergative:* **selobi**  
 *abs./acc.:* **selokõ**
 
+**selõ**  
+noun. maritime shipping lane, sea-route *(loan from Part 3c selöm)*  
+*ergative:* **selovi**  
+*abs./acc.:* **selogõ**
+
 **selobi**  
 *see* **selo**
+
+**selogõ**  
+*see* **selõ**
 
 **selokõ**  
 *see* **selo**
@@ -1252,6 +1326,9 @@ noun. sea, ocean
 
 **selomibi**  
 *see* **selomi**
+
+**selovi**  
+*see* **selõ**
 
 **senwekõ**  
 *see* **senwi**
@@ -1600,6 +1677,17 @@ noun. bank-note, currency, finance
 **venabi**  
 *see* **vena**
 
+**venagolõ**  
+noun. in-kind payment; any asset except cash/currency  
+*ergative:* **venagolovi**  
+*abs./acc.:* **venagologõ**
+
+**venagologõ**  
+*see* **venagolõ**
+
+**venagolovi**  
+*see* **venagolõ**
+
 **venákõ**  
 *see* **vena**
 
@@ -1632,19 +1720,6 @@ verb \[1\]. \[0\] weeps, cries
 
 **vilime**  
 *see* **vili**
-
-## w
-
-**wenagolõ**  
-noun. in-kind payment; any asset except cash/currency  
-*ergative:* **wenagolovi**  
-*abs./acc.:* **wenagologõ**
-
-**wenagologõ**  
-*see* **wenagolõ**
-
-**wenagolovi**  
-*see* **wenagolõ**
 
 ## y
 

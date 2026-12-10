@@ -76,6 +76,9 @@ verb \[2\]. \[0\] is \[1\]
 
 ## i
 
+**imaqo**  
+noun. dead-of-night clatter, creaking rafters in `hå`
+
 **inu**  
 noun. horse, steed
 
@@ -253,6 +256,9 @@ modifier. young
 **nanse**  
 *particle* oral storytelling floor-holder (“and then…, so…”)
 
+**navi**  
+noun. river-skiff, mountain-lake boat
+
 **neha**  
 noun. name
 
@@ -323,6 +329,9 @@ noun. eye
 **piru**  
 modifier. sad, gloomy
 
+**puga**  
+noun. inked tax-roll, merchant ledger *(loan from Part 3a)*
+
 ## s
 
 **sabo**  
@@ -375,6 +384,9 @@ verb \[1\]. \[0\] runs, flees
 
 **suri**  
 noun. heart
+
+**swe**  
+noun. standard 48-unit merchant bale/crate *(loan from Part 3a/3d)*
 
 ## t
 
@@ -450,6 +462,11 @@ noun. *life.general* mushroom, fungus
 
 **viri**  
 verb \[1\]. \[0\] cries, wails
+
+## w
+
+**wena**  
+noun. paper bank-note, lowland currency *(loan from Part 2a/3d)*
 
 ## y
 

@@ -21,3 +21,15 @@ Part 3b preserves Part 2b’s `+6h` shifted highland watches:
 * **aye** — afternoon, high sun (12–18)
 * **evei** — evening, dusk (18–00)
 * **hå** — night, dark watch (00–06)
+
+## Idioms, humor & valley-market loans
+
+* **the 12-hour `aye` clash:** highlanders joke that lowland Part 3a merchants live upside down because their **aye** is midnight (00–06) instead of bright afternoon (12–18). calling a meeting *“a city aye”* implies shady late-night scheming.
+* **math-culture idioms:**
+  * *stepping into `iheneyo` (`i`):* wandering off the mountain trails into eccentricity or hermitage.
+  * *carving an arbitrary real:* a dry highland insult for wasting wood on a nobody’s boast.
+  * **imaqo** (`< Part 1 imanqo`): the creak of rafters or a dropped pot in the dead of `hå` (00–06).
+* **valley-market loans from Part 3a & 3d:** trade at valley crossroads (`kamo`) brought lowland financial terms into highland speech alongside native cognates:
+  * **puga** (*inked tax-roll, merchant ledger*, `< 3a puga`), beside native **fuga** (*carved wooden chronicle*).
+  * **wena** (*paper bank-note, lowland coin*, `< 2a/3d wena`), beside native **vena** (*clan wealth, livestock/barter*).
+  * **swe** (*standard 48-unit merchant bale/crate*, `< 3a/3d swe`), beside native numeral **yore** (*48*).

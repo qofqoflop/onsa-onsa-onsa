@@ -84,6 +84,10 @@ noun. day (24 hour period)
 noun. stone, pebble  
 *part 3c:* **ilang**
 
+**imango**  
+noun. shipboard night-watch creak, 3 a.m. clatter  
+*part 3c:* **imango**
+
 ## j
 
 **jama**  
@@ -288,6 +292,10 @@ verb \[2\]. \[0\] fasts from, refuses to eat \[1\]
 **nanze**  
 *particle* topic-shift / hesitation filler (“now then, well”)  
 *part 3c:* **nanze**
+
+**nawi**  
+noun. ship, sailing vessel  
+*part 3c:* **navi**
 
 **nazhi**  
 modifier. young, fresh, new  

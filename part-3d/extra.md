@@ -18,3 +18,10 @@ because Part 2a’s `-6h` rotated clock clashed directly with Part 2c’s solar 
 ## Pragmatic number-surnames & trade bundles
 
 in the mixed harbor cities, neither Part 2a’s fused binary compounds nor Part 2c’s rigid prime-number aristocracy could monopolize prestige. Part 3d kept **Part 2c’s analytic multi-word numerals** above 16 for clarity in trade ledgers (see [Math and Numbers 3d](math-and-numbers.md)), while preserving **Part 2a’s `swe` (48)** as a beloved port-trade bundle (“four dozens / a crate”) and keeping **keni** (`< 2c kenü`) as a polite honorific for respected guildmasters and captains.
+
+## Harbor idioms & traveler humor
+
+* **counting in `swe`:** dealing wholesale, or exaggerating wildly (*“he measures rumors in `swe`”*).
+* **going `egenejo` (`i`):** jumping ship, disappearing from creditors, or becoming a bohemian dockside poet.
+* **harbor watch diplomacy:** port tavern-keepers keep a running gag about mainland `3a` clerks and highland `3b` drovers arguing over **aye** by twelve hours, while the harbor simply points at the sun (**aje** dawn, **eweng** day, **haza** dusk, **janju** night).
+* **doublet slang:** **imaro** (*2a*: loud city commotion at 3 a.m.) vs. **imango** (*2c*: creaking ship timbers in the night watch), and **lemigolun** (*dockside booze*, reborrowed back into both `3a` and `3c`!).

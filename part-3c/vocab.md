@@ -100,6 +100,9 @@ noun. day (24 hour period)
 **ilang**  
 noun. pebble, ballast stone
 
+**imango**  
+noun. shipboard night-watch noise, creaking hull in dead night
+
 ## j
 
 **jagu**  
@@ -188,6 +191,9 @@ verb \[1\]. \[0\] stands watch, stays awake
 **lapi**  
 verb \[2\]. \[0\] loves, cherishes \[1\]
 
+**lemigolung**  
+noun. *slang* dockside grog, sailors’ rum *(loan from Part 3d lemigolun)*
+
 **lezho**  
 modifier. joyful, happy
 
@@ -262,6 +268,9 @@ verb \[2\]. \[0\] fasts from, refuses to eat \[1\]
 **nanze**  
 *particle* polite topic-shift / hesitation filler (“now then…, pardon me…”)
 
+**navi**  
+noun. seagoing ship, merchant vessel
+
 **nazhi**  
 modifier. young, fresh, new
 
@@ -305,6 +314,11 @@ noun. wind, breeze
 
 **oza**  
 *see [Part 3c](grammar.md)*
+
+## p
+
+**puga**  
+noun. mainland bank-ledger, promissory bond *(loan from Part 3a)*
 
 ## s
 
@@ -354,6 +368,9 @@ verb \[2\]. \[0\] knows, understands \[1\]
 
 **suka**  
 verb \[1\]. \[0\] runs, hurries
+
+**sve**  
+noun. standard 48-item harbor crate *(loan from Part 3a/3d swe)*
 
 ## t
 

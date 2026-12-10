@@ -114,6 +114,14 @@ noun. building stone, rock
 noun. smell, scent  
 (from 2a *illũ*)
 
+**imango**  
+noun. creaking ship timbers in the night watch  
+(from 2c *imango*)
+
+**imaro**  
+noun. loud city commotion at 3 a.m.  
+(from 2a *imaqqo*)
+
 **inu**  
 noun. horse  
 (from 2a/2c *inu*)
@@ -416,6 +424,10 @@ modifier. new, fresh, young
 **nanze**  
 *particle* conversational filler, topic-holder (“anyway, so, y’know”)  
 (from 2c *nanze* / 2a *nanse*)
+
+**nawi**  
+noun. ship, cargo boat  
+(from 2a/2c *nawi*)
 
 **nena**  
 modifier. hot, warm  

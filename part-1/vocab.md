@@ -287,7 +287,10 @@ noun. smell of concrete mixer
 \-\> **iqemanlenpasa**
 
 **imanqo**  
-\-\> iqemanlenqoqon
+\-\> iqemanlenqoqon  
+*part 2a:* **imaqqo**  
+*part 2b:* **imâqô**  
+*part 2c:* **imango**
 
 **inipo**  
 modifier. generic
@@ -1745,7 +1748,10 @@ noun. younger sibling
 noun. nose
 
 **nawi**  
-noun. ship, boat
+noun. ship, boat  
+*part 2a:* **nawi**  
+*part 2b:* **navi**  
+*part 2c:* **nawi**
 
 **nejo**  
 *see* **Numbers**

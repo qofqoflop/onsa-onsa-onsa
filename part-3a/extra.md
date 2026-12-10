@@ -6,7 +6,7 @@ Part 1 and Part 2a **onsa onsa onsa** survived a third generation unchanged as *
 
 ## Metropolitan & archival society
 
-building on Part 2a’s urban guilds, Part 3a reflects a literate, sprawling metropolitan bureaucracy: **kamo** narrowed to *metropolis, capital*, **puga** to *archive, ledger*, **wena** to *bank-note, finance*, **ila** to *date, appointment*, **ela** to *century, epoch*, and **tarawish** (*emit sound*) to *broadcast, ring out*.
+building on Part 2a’s urban guilds, Part 3a reflects a literate, sprawling metropolitan bureaucracy: **kamo** narrowed to *metropolis, capital*, **puga** to *archive, ledger*, **vena** to *bank-note, finance*, **ila** to *date, appointment*, **ela** to *century, epoch*, and **tarawish** (*emit sound*) to *broadcast, ring out*.
 
 ## Split-ergativity & legal accountability
 
@@ -25,3 +25,14 @@ Part 3a kept Part 2a’s `-6h` shifted day intact:
 * **ewẽ** — early morning, dawn-shift (06–12)
 * **káza** — midday, afternoon (12–18)
 * **yañu** — evening, dusk (18–00)
+
+## Idioms, slang & cross-branch loans
+
+* **the 12-hour `aye` clash:** metropolitan **aye** (00–06) is directly opposite highland Part 3b **aye** (12–18). scheduling *“at highland aye”* is a standing metropolitan joke for two people missing an appointment by twelve hours.
+* **math-culture idioms:**
+  * *to go `egeneyo` (`i`):* to drop out of guild life, ignore money, or vanish into eccentric art/philosophy.
+  * *House `iwinwa` (`0`):* slang for a bankrupt noble or someone who walked away from inheritance.
+  * **imaho** (`< Part 1 imanqo`): still alive in urban apartments for guilty midnight noise (“the 3 a.m. clatter”).
+* **cross-branch loans & doublets:**
+  * from **Part 3c** (maritime trade): **selõ** (*shipping lane, sea-route*, beside native **selomi** *ocean*), **keni** (*foreign sea-captain*, beside native **senwi** *prime number; old noble house*), and **navi** (*seagoing cargo vessel*, beside native **nawi** *river barge*).
+  * from **Part 3d** (harbor slang reborrowings): **lemigolõ** (*cheap tavern liquor*, beside formal native **lomegolõ** *any drink except water*), **ape** (*drifter, random nobody*, beside native pronoun **abe**), and youth exclamation **onza-onza!** (*what the—?!*).

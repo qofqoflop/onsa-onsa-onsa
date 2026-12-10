@@ -218,6 +218,18 @@ noun. scent, smell
 **illuqgõ**  
 *see* **illũ**
 
+**imaqqo**  
+noun. amplified late-night noise (3 a.m. clatter)  
+*ergative:* **imaqqobi**  
+*absolutive:* **imaqqoqõ**  
+*part 3a:* **imaho**
+
+**imaqqobi**  
+*see* **imaqqo**
+
+**imaqqoqõ**  
+*see* **imaqqo**
+
 **inoqõ**  
 *see* **inu**
 
@@ -1012,6 +1024,18 @@ modifier. new
 
 **nassqaalã**  
 *see* **nass**
+
+**naweqõ**  
+*see* **nawi**
+
+**nawi**  
+noun. river boat, barge  
+*ergative:* **nawibi**  
+*absolutive:* **naweqõ**  
+*part 3a:* **nawi**
+
+**nawibi**  
+*see* **nawi**
 
 **nena**  
 modifier. hot  

@@ -96,6 +96,10 @@ verb \[2\]. \[0\] is \[1\]
 
 ## i
 
+**imâqô**  
+noun. late-night clatter, 3 a.m. noise  
+*part 3b:* **imaqo**
+
 **inu**  
 noun. horse, steed  
 *part 3b:* **inu**
@@ -353,6 +357,10 @@ modifier. young
 **nanse**  
 *particle* narrative continuation marker (“and then, so”)  
 *part 3b:* **nanse**
+
+**navi**  
+noun. boat, river-skiff  
+*part 3b:* **navi**
 
 **neha**  
 noun. name  
