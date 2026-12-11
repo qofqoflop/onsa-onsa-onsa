@@ -3,998 +3,1321 @@
 ## '
 
 **'aza**  
-noun. dusk, sunset
+noun. dusk, sunset  
+*part 4i:* **haza**
 
 **'elun**  
-verb \[1\]. \[0\] stays silent
+verb \[1\]. \[0\] stays silent  
+*part 4i:* **helun**
 
 **'elū**  
-noun. window, porthole
+noun. window, porthole  
+*part 4i:* **helū**
 
 **'igū**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **hikū**
 
 **'ikomek**  
-noun. *life.ordo* Octopoda ; octopus
+noun. *life.ordo* Octopoda ; octopus  
+*part 4i:* **hi'ome'**
 
 **'ila**  
-noun. lightning
+noun. lightning  
+*part 4i:* **hila**
 
 **'o**  
-verb \[2\]. \[0\] is \[1\]
+verb \[2\]. \[0\] is \[1\]  
+*part 4i:* **ho**
 
 **'ona**  
-modifier. loud
+modifier. loud  
+*part 4i:* **hona**
 
 **'opalē**  
-verb \[2\]. \[0\] leaves \[1\] unanswered
+verb \[2\]. \[0\] leaves \[1\] unanswered  
+*part 4i:* **hopalē**
 
 **'oza**  
-verb \[2\]. \[0\] asks \[1\]
+verb \[2\]. \[0\] asks \[1\]  
+*part 4i:* **hoza**
 
 ## a
 
 **akinri**  
-noun. *life.regnum* Plantae ; plant
+noun. *life.regnum* Plantae ; plant  
+*part 4i:* **a'inri**
 
 **alū**  
-noun. silver
+noun. silver  
+*part 4i:* **alū**
 
 **aluko**  
-noun. captain, leader
+noun. captain, leader  
+*part 4i:* **alu'o**
 
 **amal**  
-modifier. bitter
+modifier. bitter  
+*part 4i:* **amal**
 
 **amus**  
-verb \[2\]. \[0\] overlooks, misses, fails to notice \[1\]
+verb \[2\]. \[0\] overlooks, misses, fails to notice \[1\]  
+*part 4i:* **amus**
 
 **ana**  
-or
+or  
+*part 4i:* **ana**
 
 **anipel**  
-verb \[2\]. \[0\] tricks, deceives \[1\]
+verb \[2\]. \[0\] tricks, deceives \[1\]  
+*part 4i:* **anipel**
 
 **ape**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **ape**
 
 **apo**  
-noun. cheese, dairy
+noun. cheese, dairy  
+*part 4i:* **apo**
 
 **apo'ulū**  
-noun. non-dairy rations; any food except cheese
+noun. non-dairy rations; any food except cheese  
+*part 4i:* **apohulū**
 
 **apon**  
-modifier. quiet, peaceful, solitary
+modifier. quiet, peaceful, solitary  
+*part 4i:* **apon**
 
 **apul**  
-verb \[2\]. \[0\] mixes, blends \[1\]
+verb \[2\]. \[0\] mixes, blends \[1\]  
+*part 4i:* **apul**
 
 **are**  
-noun. dawn, sunrise
+noun. dawn, sunrise  
+*part 4i:* **are**
 
 ## e
 
 **ela**  
-noun. season, age
+noun. season, age  
+*part 4i:* **ela**
 
 **eme**  
-yes
+yes  
+*part 4i:* **eme**
 
 **enle**  
-verb \[2\]. \[0\] grows into, turns into \[1\]
+verb \[2\]. \[0\] grows into, turns into \[1\]  
+*part 4i:* **enle**
 
 **enya**  
-verb \[1\]. \[0\] barks
+verb \[1\]. \[0\] barks  
+*part 4i:* **enya**
 
 **enya'i'**  
-noun. *life.species* Canis familiaris ; dog, hound
+noun. *life.species* Canis familiaris ; dog, hound  
+*part 4i:* **enyahih**
 
 **ewē**  
-noun. daytime, midday
+noun. daytime, midday  
+*part 4i:* **evē**
 
 ## i
 
 **i'ezapo**  
-verb \[1\]. \[0\] eats cheese during the night-watch
+verb \[1\]. \[0\] eats cheese during the night-watch  
+*part 4i:* **ihezapo**
 
 **ila**  
-noun. day (24 hour period)
+noun. day (24 hour period)  
+*part 4i:* **ila**
 
 **ilā**  
-noun. stone, pebble
+noun. stone, pebble  
+*part 4i:* **ilā**
 
 **ila'a**  
-noun. yesterday
+noun. yesterday  
+*part 4i:* **ilaha**
 
 **ilam**  
-noun. today
+noun. today  
+*part 4i:* **ilam**
 
 **ilazo**  
-noun. tomorrow
+noun. tomorrow  
+*part 4i:* **ilazo**
 
 **ilirū**  
-noun. smell, scent
+noun. smell, scent  
+*part 4i:* **ilirū**
 
 **imango**  
-noun. shipboard night-watch creak, 3 a.m. clatter
+noun. shipboard night-watch creak, 3 a.m. clatter  
+*part 4i:* **imango**
 
 **inu**  
-noun. horse
+noun. horse  
+*part 4i:* **inu**
 
 **iwinwa'eza**  
-verb \[1\]. \[0\] abdicates nobility for House 0
+verb \[1\]. \[0\] abdicates nobility for House 0  
+*part 4i:* **ivinvaheza**
 
 ## k
 
 **ka'ak**  
-noun. *life.genus* Corvus ; crow
+noun. *life.genus* Corvus ; crow  
+*part 4i:* **'aha'**
 
 **kalā**  
-noun. grain, rice
+noun. grain, rice  
+*part 4i:* **'alā**
 
 **kalaw**  
-noun. key
+noun. key  
+*part 4i:* **'alav**
 
 **kalo**  
-modifier. old, ancient
+modifier. old, ancient  
+*part 4i:* **'alo**
 
 **kalow**  
-noun. elder sibling
+noun. elder sibling  
+*part 4i:* **'alov**
 
 **kama**  
-verb \[1\]. \[0\] comes, arrives
+verb \[1\]. \[0\] comes, arrives  
+*part 4i:* **'ama**
 
 **kamaw**  
-noun. guest, passenger
+noun. guest, passenger  
+*part 4i:* **'amav**
 
 **kamo**  
-noun. port-town, city
+noun. port-town, city  
+*part 4i:* **'amo**
 
 **kanu**  
-noun. meat, flesh
+noun. meat, flesh  
+*part 4i:* **'anu**
 
 **kanza**  
-noun. grass, reed
+noun. grass, reed  
+*part 4i:* **'anza**
 
 **kapa**  
-verb \[2\]. \[0\] catches, hauls in \[1\]
+verb \[2\]. \[0\] catches, hauls in \[1\]  
+*part 4i:* **'apa**
 
 **kapa'**  
-noun. grandparent
+noun. grandparent  
+*part 4i:* **'apah**
 
 **kapo**  
-noun. hat, cap
+noun. hat, cap  
+*part 4i:* **'apo**
 
 **karo**  
-modifier. male
+modifier. male  
+*part 4i:* **'aro**
 
 **karu**  
-verb \[1\]. \[0\] falls
+verb \[1\]. \[0\] falls  
+*part 4i:* **'aru**
 
 **kawa**  
-verb \[2\]. \[0\] guards, escorts \[1\]
+verb \[2\]. \[0\] guards, escorts \[1\]  
+*part 4i:* **'ava**
 
 **kaza**  
-because
+because  
+*part 4i:* **'aza**
 
 **kazopil**  
-verb \[2\]. \[0\] longs for, yearns for \[1\]
+verb \[2\]. \[0\] longs for, yearns for \[1\]  
+*part 4i:* **'azopil**
 
 **kazoro**  
-noun. noble house, fleet-house
+noun. noble house, fleet-house  
+*part 4i:* **'azoro**
 
 **kazot**  
-noun. house, home
+noun. house, home  
+*part 4i:* **'azot**
 
 **kazotoken**  
-verb \[1\]. \[0\] steps into a cabin and forgets why
+verb \[1\]. \[0\] steps into a cabin and forgets why  
+*part 4i:* **'azoto'en**
 
 **kela**  
-verb \[2\]. \[0\] writes \[1\]
+verb \[2\]. \[0\] writes \[1\]  
+*part 4i:* **'ela**
 
 **kelawa**  
-noun. letter, message
+noun. letter, message  
+*part 4i:* **'elava**
 
 **kelemo**  
-verb \[1\]. \[0\] keeps a straight face
+verb \[1\]. \[0\] keeps a straight face  
+*part 4i:* **'elemo**
 
 **kema**  
-noun. hair, fur
+noun. hair, fur  
+*part 4i:* **'ema**
 
 **kenu**  
-noun. prime number ; cowrie-marked knot on a shell-cord
+noun. prime number ; cowrie-marked knot on a shell-cord  
+*part 4i:* **'enu**
 
 **kewa**  
-noun. sea-cave, cave
+noun. sea-cave, cave  
+*part 4i:* **'eva**
 
 **kikota**  
-verb \[1\]. \[0\] leaps, jumps
+verb \[1\]. \[0\] leaps, jumps  
+*part 4i:* **'i'ota**
 
 **kiwa**  
-noun. gold, treasure
+noun. gold, treasure  
+*part 4i:* **'iva**
 
 **kiza**  
-verb \[2\]. \[0\] cuts, slices \[1\]
+verb \[2\]. \[0\] cuts, slices \[1\]  
+*part 4i:* **'iza**
 
 **kizo**  
-noun. knife, rigging-blade
+noun. knife, rigging-blade  
+*part 4i:* **'izo**
 
 **kizō**  
-modifier. sharp
+modifier. sharp  
+*part 4i:* **'izō**
 
 **ko'e**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **'ohe**
 
 **koka**  
-verb \[2\]. \[0\] opens \[1\]
+verb \[2\]. \[0\] opens \[1\]  
+*part 4i:* **'o'a**
 
 **kokepa**  
-noun. *life.ordo* Anura ; frog
+noun. *life.ordo* Anura ; frog  
+*part 4i:* **'o'epa**
 
 **koli**  
-noun. snow, frost
+noun. snow, frost  
+*part 4i:* **'oli**
 
 **kolo**  
-modifier. white, pale
+modifier. white, pale  
+*part 4i:* **'olo**
 
 **kolu**  
-modifier. cold, cool
+modifier. cold, cool  
+*part 4i:* **'olu**
 
 **kolū**  
-noun. ice
+noun. ice  
+*part 4i:* **'olū**
 
 **koluno**  
-verb \[1\]. \[0\] freezes
+verb \[1\]. \[0\] freezes  
+*part 4i:* **'oluno**
 
 **kone**  
-noun. story, yarn
+noun. story, yarn  
+*part 4i:* **'one**
 
 **kopa**  
-noun. head
+noun. head  
+*part 4i:* **'opa**
 
 **kote**  
-noun. rope, line
+noun. rope, line  
+*part 4i:* **'ote**
 
 **koza**  
-modifier. brave, daring
+modifier. brave, daring  
+*part 4i:* **'oza**
 
 **kuli**  
-verb \[2\]. \[0\] hears, listens to \[1\]
+verb \[2\]. \[0\] hears, listens to \[1\]  
+*part 4i:* **'uli**
 
 **kupa**  
-noun. cup, mug
+noun. cup, mug  
+*part 4i:* **'upa**
 
 **kurano**  
-verb \[2\]. \[0\] is deaf to, ignores \[1\]
+verb \[2\]. \[0\] is deaf to, ignores \[1\]  
+*part 4i:* **'urano**
 
 **kuriga**  
-noun. fear, dread, awe
+noun. fear, dread, awe  
+*part 4i:* **'urika**
 
 **kuta**  
-verb \[2\]. \[0\] finds, spots \[1\]
+verb \[2\]. \[0\] finds, spots \[1\]  
+*part 4i:* **'uta**
 
 ## l
 
 **laku**  
-noun. milk
+noun. milk  
+*part 4i:* **la'u**
 
 **lala**  
-*particle* polite finality marker (“settled, period”)
+*particle* polite finality marker (“settled, period”)  
+*part 4i:* **lala**
 
 **lama**  
-noun. lantern, ship-lamp
+noun. lantern, ship-lamp  
+*part 4i:* **lama**
 
 **lami**  
-noun. friend, companion
+noun. friend, companion  
+*part 4i:* **lami**
 
 **lamus**  
-verb \[1\]. \[0\] stays awake, keeps watch
+verb \[1\]. \[0\] stays awake, keeps watch  
+*part 4i:* **lamus**
 
 **lanapuk**  
-verb \[1\]. \[0\] glides, practices witchcraft
+verb \[1\]. \[0\] glides, practices witchcraft  
+*part 4i:* **lanapu'**
 
 **lapi**  
-verb \[2\]. \[0\] loves, cherishes \[1\]
+verb \[2\]. \[0\] loves, cherishes \[1\]  
+*part 4i:* **lapi**
 
 **lapi'**  
-noun. spouse, partner
+noun. spouse, partner  
+*part 4i:* **lapih**
 
 **latu**  
-verb \[2\]. \[0\] stows, hides \[1\]
+verb \[2\]. \[0\] stows, hides \[1\]  
+*part 4i:* **latu**
 
 **lawa**  
-verb \[2\]. \[0\] washes, scrubs \[1\]
+verb \[2\]. \[0\] washes, scrubs \[1\]  
+*part 4i:* **lava**
 
 **leka**  
-verb \[2\]. \[0\] reads \[1\]
+verb \[2\]. \[0\] reads \[1\]  
+*part 4i:* **le'a**
 
 **leko**  
-verb \[1\]. \[0\] lies down
+verb \[1\]. \[0\] lies down  
+*part 4i:* **le'o**
 
 **lero**  
-modifier. joyful, happy
+modifier. joyful, happy  
+*part 4i:* **lero**
 
 **lero'ila**  
-noun. festival, regatta-day
+noun. festival, regatta-day  
+*part 4i:* **lerohila**
 
 **lewa**  
-noun. word, speech
+noun. word, speech  
+*part 4i:* **leva**
 
 **lize**  
-modifier. different, other
+modifier. different, other  
+*part 4i:* **lize**
 
 **lokazo**  
-noun. river, stream
+noun. river, stream  
+*part 4i:* **lo'azo**
 
 **loke**  
-noun. tree, forest
+noun. tree, forest  
+*part 4i:* **lo'e**
 
 **loki**  
-modifier. green
+modifier. green  
+*part 4i:* **lo'i**
 
 **lomi**  
-noun. water, lake
+noun. water, lake  
+*part 4i:* **lomi**
 
 **lomi'ulū**  
-noun. beverage, brew (any drink except water)
+noun. beverage, brew (any drink except water)  
+*part 4i:* **lomihulū**
 
 **lomino**  
-verb \[1\]. \[0\] melts
+verb \[1\]. \[0\] melts  
+*part 4i:* **lomino**
 
 **lomu**  
-verb \[1\]. \[0\] swims
+verb \[1\]. \[0\] swims  
+*part 4i:* **lomu**
 
 **lomu'i'**  
-noun. *life.general* fish
+noun. *life.general* fish  
+*part 4i:* **lomuhih**
 
 **lona**  
-modifier. far, offshore
+modifier. far, offshore  
+*part 4i:* **lona**
 
 **longa**  
-verb \[2\]. \[0\] holds, owns, keeps \[1\]
+verb \[2\]. \[0\] holds, owns, keeps \[1\]  
+*part 4i:* **longa**
 
 **lono**  
-verb \[1\]. \[0\] waits, lies at anchor
+verb \[1\]. \[0\] waits, lies at anchor  
+*part 4i:* **lono**
 
 **loza**  
-noun. rain, storm
+noun. rain, storm  
+*part 4i:* **loza**
 
 **lozakazo**  
-noun. cozy shelter below deck in a squall
+noun. cozy shelter below deck in a squall  
+*part 4i:* **loza'azo**
 
 **lukō**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **lu'ō**
 
 **luna**  
-noun. moon, month
+noun. moon, month  
+*part 4i:* **luna**
 
 **lupa**  
-modifier. slow, unhurried
+modifier. slow, unhurried  
+*part 4i:* **lupa**
 
 ## m
 
 **maka**  
-noun. hand
+noun. hand  
+*part 4i:* **ma'a**
 
 **makī**  
-noun. market, bazaar
+noun. market, bazaar  
+*part 4i:* **ma'ī**
 
 **manlē**  
-noun. hour, watch-bell
+noun. hour, watch-bell  
+*part 4i:* **manlē**
 
 **mano**  
-noun. coat, oilskin cloak
+noun. coat, oilskin cloak  
+*part 4i:* **mano**
 
 **mata**  
-but, however
+but, however  
+*part 4i:* **mata**
 
 **mawi**  
-noun. mother
+noun. mother  
+*part 4i:* **mavi**
 
 **mego**  
-verb \[1\]. \[0\] thinks
+verb \[1\]. \[0\] thinks  
+*part 4i:* **meko**
 
 **meko**  
-here
+here  
+*part 4i:* **me'o**
 
 **mela**  
-where
+where  
+*part 4i:* **mela**
 
 **melo**  
-noun. shadow, shade
+noun. shadow, shade  
+*part 4i:* **melo**
 
 **melo'a**  
-noun. honey, cane-sugar
+noun. honey, cane-sugar  
+*part 4i:* **meloha**
 
 **melok**  
-modifier. sweet
+modifier. sweet  
+*part 4i:* **melo'**
 
 **melopuk**  
-noun. *life.clade* Anthophila ; bee
+noun. *life.clade* Anthophila ; bee  
+*part 4i:* **melopu'**
 
 **melu**  
-modifier. dark, deep
+modifier. dark, deep  
+*part 4i:* **melu**
 
 **meneka**  
-verb \[2\]. \[0\] guesses, reckons \[1\]
+verb \[2\]. \[0\] guesses, reckons \[1\]  
+*part 4i:* **mene'a**
 
 **meza**  
-noun. table
+noun. table  
+*part 4i:* **meza**
 
 **milē**  
-noun. star
+noun. star  
+*part 4i:* **milē**
 
 **mizo**  
-noun. fruit
+noun. fruit  
+*part 4i:* **mizo**
 
 **moka**  
-there
+there  
+*part 4i:* **mo'a**
 
 **moku**  
-noun. mouth
+noun. mouth  
+*part 4i:* **mo'u**
 
 **moli**  
-verb \[1\]. \[0\] dies
+verb \[1\]. \[0\] dies  
+*part 4i:* **moli**
 
 **moza**  
-modifier. big, tall, great
+modifier. big, tall, great  
+*part 4i:* **moza**
 
 **muka**  
-verb \[2\]. \[0\] closes \[1\]
+verb \[2\]. \[0\] closes \[1\]  
+*part 4i:* **mu'a**
 
 **mulu**  
-noun. wall, bulkhead
+noun. wall, bulkhead  
+*part 4i:* **mulu**
 
 **muni**  
-verb \[2\]. \[0\] drinks \[1\]
+verb \[2\]. \[0\] drinks \[1\]  
+*part 4i:* **muni**
 
 **mupazo**  
-verb \[2\]. \[0\] fasts from, refuses to eat \[1\]
+verb \[2\]. \[0\] fasts from, refuses to eat \[1\]  
+*part 4i:* **mupazo**
 
 ## n
 
 **na**  
-noun. rat, mouse
+noun. rat, mouse  
+*part 4i:* **na**
 
 **nanze**  
-*particle* topic-shift / hesitation filler (“now then, well”)
+*particle* topic-shift / hesitation filler (“now then, well”)  
+*part 4i:* **nanze**
 
 **nari**  
-modifier. young, fresh, new
+modifier. young, fresh, new  
+*part 4i:* **nari**
 
 **nariw**  
-noun. younger sibling
+noun. younger sibling  
+*part 4i:* **nariv**
 
 **nawi**  
-noun. double-hulled outrigger canoe, voyaging ship
+noun. double-hulled outrigger canoe, voyaging ship  
+*part 4i:* **navi**
 
 **nazā**  
-verb \[2\]. \[0\] starts, launches \[1\]
+verb \[2\]. \[0\] starts, launches \[1\]  
+*part 4i:* **nazā**
 
 **nazelū**  
-verb \[1\]. \[0\] is immortal
+verb \[1\]. \[0\] is immortal  
+*part 4i:* **nazelū**
 
 **nazo**  
-noun. nose
+noun. nose  
+*part 4i:* **nazo**
 
 **nena**  
-modifier. hot, warm
+modifier. hot, warm  
+*part 4i:* **nena**
 
 **nepa**  
-modifier. near
+modifier. near  
+*part 4i:* **nepa**
 
 **neza**  
-noun. name
+noun. name  
+*part 4i:* **neza**
 
 **nilo**  
-modifier. quiet, calm
+modifier. quiet, calm  
+*part 4i:* **nilo**
 
 **nini**  
-verb \[1\]. \[0\] sleeps, rests
+verb \[1\]. \[0\] sleeps, rests  
+*part 4i:* **nini**
 
 **niza**  
-verb \[2\]. \[0\] lives in, stays at \[1\]
+verb \[2\]. \[0\] lives in, stays at \[1\]  
+*part 4i:* **niza**
 
 **nizaw**  
-noun. neighbor
+noun. neighbor  
+*part 4i:* **nizav**
 
 **noka**  
-verb \[2\]. \[0\] remembers \[1\]
+verb \[2\]. \[0\] remembers \[1\]  
+*part 4i:* **no'a**
 
 **nomā**  
-verb \[2\]. \[0\] greets \[1\]
+verb \[2\]. \[0\] greets \[1\]  
+*part 4i:* **nomā**
 
 **nuza**  
-noun. coral atoll, outer island
+noun. coral atoll, outer island  
+*part 4i:* **nuza**
 
 ## o
 
 **o'o**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **oho**
 
 **o'ō**  
-noun. sound, voice, noise
+noun. sound, voice, noise  
+*part 4i:* **ohō**
 
 **o'ona**  
-verb \[2\]. \[0\] lacks, needs \[1\]
+verb \[2\]. \[0\] lacks, needs \[1\]  
+*part 4i:* **ohona**
 
 **ole**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **ole**
 
 **oleka**  
-noun. oil, butter
+noun. oil, butter  
+*part 4i:* **ole'a**
 
 **olep**  
-noun. *life.general* mushroom
+noun. *life.general* mushroom  
+*part 4i:* **olep**
 
 **olepe**  
-*pronoun* we (1st person plural exclusive: “they and I, not you”)
+*pronoun* we (1st person plural exclusive: “they and I, not you”)  
+*part 4i:* **olepe**
 
 **olesa**  
-*pronoun* we (1st person plural inclusive: “you and I”)
+*pronoun* we (1st person plural inclusive: “you and I”)  
+*part 4i:* **olesa**
 
 **olī**  
-noun. ear
+noun. ear  
+*part 4i:* **olī**
 
 **ona**  
-noun. coin, trade-silver, money
+noun. coin, trade-silver, money  
+*part 4i:* **ona**
 
 **onat**  
-verb \[2\]. \[0\] buys, charters \[1\]
+verb \[2\]. \[0\] buys, charters \[1\]  
+*part 4i:* **onat**
 
 **onaza**  
-verb \[2\]. \[0\] sells, exports \[1\]
+verb \[2\]. \[0\] sells, exports \[1\]  
+*part 4i:* **onaza**
 
 **one'**  
-verb \[2\]. \[0\] steals, plunders \[1\]
+verb \[2\]. \[0\] steals, plunders \[1\]  
+*part 4i:* **oneh**
 
 **onyapa**  
-*particle* interrobang / disbelief tag (“?!”)
+*particle* interrobang / disbelief tag (“?!”)  
+*part 4i:* **onyapa**
 
 **onza**  
-*particle* clause-final question marker
+*particle* clause-final question marker  
+*part 4i:* **onza**
 
 **opa**  
-noun. wind, breeze
+noun. wind, breeze  
+*part 4i:* **opa**
 
 **opano**  
-verb \[1\]. \[0\] breathes
+verb \[1\]. \[0\] breathes  
+*part 4i:* **opano**
 
 **owā**  
-noun. egg
+noun. egg  
+*part 4i:* **ovā**
 
 **oza**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **oza**
 
 **ozō**  
-noun. bone
+noun. bone  
+*part 4i:* **ozō**
 
 ## p
 
 **paka**  
-modifier. foolish, idiot
+modifier. foolish, idiot  
+*part 4i:* **fa'a**
 
 **paku**  
-verb \[2\]. \[0\] breaks, wrecks \[1\]
+verb \[2\]. \[0\] breaks, wrecks \[1\]  
+*part 4i:* **fa'u**
 
 **palū**  
-modifier. all, every
+modifier. all, every  
+*part 4i:* **falū**
 
 **pano**  
-noun. bread, loaf
+noun. bread, loaf  
+*part 4i:* **fano**
 
 **pape**  
-noun. paper, chart-sheet
+noun. paper, chart-sheet  
+*part 4i:* **fape**
 
 **pata**  
-verb \[1\]. \[0\] walks
+verb \[1\]. \[0\] walks  
+*part 4i:* **fata**
 
 **paza**  
-verb \[2\]. \[0\] sees, watches \[1\]
+verb \[2\]. \[0\] sees, watches \[1\]  
+*part 4i:* **faza**
 
 **pazo**  
-verb \[2\]. \[0\] makes, builds, creates \[1\]
+verb \[2\]. \[0\] makes, builds, creates \[1\]  
+*part 4i:* **fazo**
 
 **peko**  
-noun. shoe, deck-boot
+noun. shoe, deck-boot  
+*part 4i:* **fe'o**
 
 **peku**  
-noun. foot, leg
+noun. foot, leg  
+*part 4i:* **fe'u**
 
 **pela**  
-noun. road, path
+noun. road, path  
+*part 4i:* **fela**
 
 **pelano**  
-noun. *life.subordo* Serpentes ; snake
+noun. *life.subordo* Serpentes ; snake  
+*part 4i:* **felano**
 
 **pelaza**  
-verb \[2\]. \[0\] acts, plays, pretends to \[1\]
+verb \[2\]. \[0\] acts, plays, pretends to \[1\]  
+*part 4i:* **felaza**
 
 **pelazona**  
-verb \[2\]. \[0\] pretends to follow \[1\]
+verb \[2\]. \[0\] pretends to follow \[1\]  
+*part 4i:* **felazona**
 
 **pelē**  
-noun. skin, bark
+noun. skin, bark  
+*part 4i:* **felē**
 
 **pelo**  
-noun. iron, anchor-metal
+noun. iron, anchor-metal  
+*part 4i:* **felo**
 
 **pelu**  
-modifier. false, fake
+modifier. false, fake  
+*part 4i:* **felu**
 
 **pepē**  
-verb \[2\]. \[0\] hurts, injures \[1\]
+verb \[2\]. \[0\] hurts, injures \[1\]  
+*part 4i:* **fepē**
 
 **pezu**  
-modifier. heavy
+modifier. heavy  
+*part 4i:* **fezu**
 
 **pilo**  
-noun. flower
+noun. flower  
+*part 4i:* **filo**
 
 **pilu**  
-modifier. sad, heavy-hearted
+modifier. sad, heavy-hearted  
+*part 4i:* **filu**
 
 **pipa**  
-noun. spice, pepper
+noun. spice, pepper  
+*part 4i:* **fipa**
 
 **piza**  
-noun. eye
+noun. eye  
+*part 4i:* **fiza**
 
 **polī**  
-noun. leaf
+noun. leaf  
+*part 4i:* **folī**
 
 **pomō**  
-modifier. never
+modifier. never  
+*part 4i:* **fomō**
 
 **pomu**  
-no
+no  
+*part 4i:* **fomu**
 
 **ponu**  
-noun. bridge, jetty
+noun. bridge, jetty  
+*part 4i:* **fonu**
 
 **pota**  
-verb \[2\]. \[0\] carries, freights \[1\]
+verb \[2\]. \[0\] carries, freights \[1\]  
+*part 4i:* **fota**
 
 **potā**  
-noun. door, gate
+noun. door, gate  
+*part 4i:* **fotā**
 
 **poza**  
-verb \[2\]. \[0\] pushes \[1\]
+verb \[2\]. \[0\] pushes \[1\]  
+*part 4i:* **foza**
 
 **puka**  
-noun. book, scroll
+noun. book, scroll  
+*part 4i:* **fu'a**
 
 **puke**  
-verb \[1\]. \[0\] flies
+verb \[1\]. \[0\] flies  
+*part 4i:* **fu'e**
 
 **puke'i'**  
-noun. *life.classis* Aves ; bird
+noun. *life.classis* Aves ; bird  
+*part 4i:* **fu'ehih**
 
 **pula**  
-verb \[2\]. \[0\] pulls, heaves \[1\]
+verb \[2\]. \[0\] pulls, heaves \[1\]  
+*part 4i:* **fula**
 
 **pulu**  
-noun. cloud, fog
+noun. cloud, fog  
+*part 4i:* **fulu**
 
 **pumu**  
-noun. smoke
+noun. smoke  
+*part 4i:* **fumu**
 
 **puno**  
-modifier. bad, harsh
+modifier. bad, harsh  
+*part 4i:* **funo**
 
 **punow**  
-noun. rival, enemy
+noun. rival, enemy  
+*part 4i:* **funov**
 
 **puro**  
-modifier. proud, stately
+modifier. proud, stately  
+*part 4i:* **furo**
 
 ## s
 
 **sagu**  
-noun. blood
+noun. blood  
+*part 4i:* **saku**
 
 **sagū**  
-modifier. angry, stormy
+modifier. angry, stormy  
+*part 4i:* **sakū**
 
 **saka**  
-modifier. fast, swift
+modifier. fast, swift  
+*part 4i:* **sa'a**
 
 **saku**  
-modifier. sour
+modifier. sour  
+*part 4i:* **sa'u**
 
 **salo**  
-verb \[3\]. \[0\] gives \[1\] to \[2\]
+verb \[3\]. \[0\] gives \[1\] to \[2\]  
+*part 4i:* **salo**
 
 **salu**  
-noun. sea-salt, salt
+noun. sea-salt, salt  
+*part 4i:* **salu**
 
 **sama**  
-modifier. same
+modifier. same  
+*part 4i:* **sama**
 
 **samaw**  
-noun. sibling
+noun. sibling  
+*part 4i:* **samav**
 
 **sano**  
-noun. sand, beach
+noun. sand, beach  
+*part 4i:* **sano**
 
 **sapo**  
-modifier. red
+modifier. red  
+*part 4i:* **sapo**
 
 **sapō**  
-noun. fire, hearth
+noun. fire, hearth  
+*part 4i:* **sapō**
 
 **sapok**  
-verb \[2\]. \[0\] cooks \[1\]
+verb \[2\]. \[0\] cooks \[1\]  
+*part 4i:* **sapo'**
 
 **sapono**  
-verb \[1\]. \[0\] burns
+verb \[1\]. \[0\] burns  
+*part 4i:* **sapono**
 
 **satā**  
-verb \[1\]. \[0\] stands
+verb \[1\]. \[0\] stands  
+*part 4i:* **satā**
 
 **sazuk**  
-noun. dream, vision
+noun. dream, vision  
+*part 4i:* **sazu'**
 
 **seka**  
-verb \[2\]. \[0\] seeks, searches for \[1\]
+verb \[2\]. \[0\] seeks, searches for \[1\]  
+*part 4i:* **se'a**
 
 **seku**  
-verb \[2\]. \[0\] follows, sails after \[1\]
+verb \[2\]. \[0\] follows, sails after \[1\]  
+*part 4i:* **se'u**
 
 **seli**  
-modifier. blue
+modifier. blue  
+*part 4i:* **seli**
 
 **selo**  
-noun. sky, heaven
+noun. sky, heaven  
+*part 4i:* **selo**
 
 **selom**  
-noun. deep ocean, outer sea-lane
+noun. deep ocean, outer sea-lane  
+*part 4i:* **selom**
 
 **selom'ulū**  
-noun. dry atoll, solid land (lit. anywhere except the sea)
+noun. dry atoll, solid land (lit. anywhere except the sea)  
+*part 4i:* **selomhulū**
 
 **selunga**  
-verb \[1\]. \[0\] stays grounded, refuses to budge
+verb \[1\]. \[0\] stays grounded, refuses to budge  
+*part 4i:* **selunga**
 
 **semī**  
-noun. seed
+noun. seed  
+*part 4i:* **semī**
 
 **sena**  
-modifier. true, real
+modifier. true, real  
+*part 4i:* **sena**
 
 **senapa**  
-noun. proof, theorem
+noun. proof, theorem  
+*part 4i:* **senapa**
 
 **senaro**  
-noun. natural number
+noun. natural number  
+*part 4i:* **senaro**
 
 **seto**  
-verb \[1\]. \[0\] sits
+verb \[1\]. \[0\] sits  
+*part 4i:* **seto**
 
 **sike**  
-verb \[2\]. \[0\] eats, feeds on \[1\]
+verb \[2\]. \[0\] eats, feeds on \[1\]  
+*part 4i:* **si'e**
 
 **sinye**  
-noun. mountain
+noun. mountain  
+*part 4i:* **sinye**
 
 **sipa**  
-noun. father
+noun. father  
+*part 4i:* **sipa**
 
 **sogu**  
-noun. song, music
+noun. song, music  
+*part 4i:* **soku**
 
 **sogupa**  
-verb \[1\]. \[0\] sings
+verb \[1\]. \[0\] sings  
+*part 4i:* **sokupa**
 
 **sola**  
-noun. year
+noun. year  
+*part 4i:* **sola**
 
 **soma**  
-noun. sun, sunlight
+noun. sun, sunlight  
+*part 4i:* **soma**
 
 **somi**  
-modifier. bright, shining
+modifier. bright, shining  
+*part 4i:* **somi**
 
 **sona**  
-verb \[2\]. \[0\] knows, understands \[1\]
+verb \[2\]. \[0\] knows, understands \[1\]  
+*part 4i:* **sona**
 
 **sonal**  
-verb \[2\]. \[0\] learns \[1\]
+verb \[2\]. \[0\] learns \[1\]  
+*part 4i:* **sonal**
 
 **sonazā**  
-verb \[3\]. \[0\] teaches \[1\] to \[2\]
+verb \[3\]. \[0\] teaches \[1\] to \[2\]  
+*part 4i:* **sonazā**
 
 **suka**  
-verb \[1\]. \[0\] runs, hurries
+verb \[1\]. \[0\] runs, hurries  
+*part 4i:* **su'a**
 
 **suku**  
-verb \[2\]. \[0\] helps \[1\]
+verb \[2\]. \[0\] helps \[1\]  
+*part 4i:* **su'u**
 
 **suli**  
-noun. heart
+noun. heart  
+*part 4i:* **suli**
 
 **supo**  
-noun. soup, chowder
+noun. soup, chowder  
+*part 4i:* **supo**
 
 ## t
 
 **ta'i**  
-modifier. cool, stylish
+modifier. cool, stylish  
+*part 4i:* **tahi**
 
 **tala**  
-verb \[2\]. \[0\] speaks, tells \[1\]
+verb \[2\]. \[0\] speaks, tells \[1\]  
+*part 4i:* **tala**
 
 **talat**  
-verb \[2\]. \[0\] answers \[1\]
+verb \[2\]. \[0\] answers \[1\]  
+*part 4i:* **talat**
 
 **tali**  
-verb \[2\]. \[0\] ties, moors \[1\]
+verb \[2\]. \[0\] ties, moors \[1\]  
+*part 4i:* **tali**
 
 **tame**  
-now
+now  
+*part 4i:* **tame**
 
 **tamo**  
-when
+when  
+*part 4i:* **tamo**
 
 **tanawik**  
-verb \[1\]. \[0\] rings, echoes, resounds
+verb \[1\]. \[0\] rings, echoes, resounds  
+*part 4i:* **tanavi'**
 
 **tano**  
-noun. land, earth, soil
+noun. land, earth, soil  
+*part 4i:* **tano**
 
 **tanoma**  
-noun. sea-chart, map
+noun. sea-chart, map  
+*part 4i:* **tanoma**
 
 **tanza**  
-verb \[1\]. \[0\] dances
+verb \[1\]. \[0\] dances  
+*part 4i:* **tanza**
 
 **tapawal**  
-noun. crowd, people, nation
+noun. crowd, people, nation  
+*part 4i:* **tapaval**
 
 **teka'i'**  
-noun. *life.ordo* Araneae ; spider
+noun. *life.ordo* Araneae ; spider  
+*part 4i:* **te'ahih**
 
 **tekirawa**  
-verb \[2\]. \[0\] doesn’t know, is unfamiliar with \[1\]
+verb \[2\]. \[0\] doesn’t know, is unfamiliar with \[1\]  
+*part 4i:* **te'irava**
 
 **tela**  
-noun. cloth, sailcloth
+noun. cloth, sailcloth  
+*part 4i:* **tela**
 
 **telup**  
-noun. language, dialect
+noun. language, dialect  
+*part 4i:* **telup**
 
 **temo**  
-noun. time
+noun. time  
+*part 4i:* **temo**
 
 **temō**  
-modifier. always
+modifier. always  
+*part 4i:* **temō**
 
 **tewa**  
-noun. tea
+noun. tea  
+*part 4i:* **teva**
 
 **token**  
-verb \[2\]. \[0\] forgets, loses \[1\]
+verb \[2\]. \[0\] forgets, loses \[1\]  
+*part 4i:* **to'en**
 
 **toma**  
-verb \[2\]. \[0\] finishes \[1\]
+verb \[2\]. \[0\] finishes \[1\]  
+*part 4i:* **toma**
 
 **tonga**  
-noun. thunder
+noun. thunder  
+*part 4i:* **tonga**
 
 **tuko**  
-verb \[2\]. \[0\] takes, holds \[1\]
+verb \[2\]. \[0\] takes, holds \[1\]  
+*part 4i:* **tu'o**
 
 **tuna**  
-noun. shirt, tunic
+noun. shirt, tunic  
+*part 4i:* **tuna**
 
 **tuni**  
-modifier. small, short, humble
+modifier. small, short, humble  
+*part 4i:* **tuni**
 
 **tunwa**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **tunva**
 
 ## u
 
 **ugā**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **ukā**
 
 **uli**  
-verb \[1\]. \[0\] cries, weeps
+verb \[1\]. \[0\] cries, weeps  
+*part 4i:* **uli**
 
 **ulo**  
-noun. glass
+noun. glass  
+*part 4i:* **ulo**
 
 **ulū**  
-*see* [Part 3i](grammar.md)
+*see* [Part 3i](grammar.md)  
+*part 4i:* **ulū**
 
 **umerira**  
-noun. *life.species* Felis catus ; cat
+noun. *life.species* Felis catus ; cat  
+*part 4i:* **umerira**
 
 **uno**  
-who
+who  
+*part 4i:* **uno**
 
 **uruga**  
-noun. *life.species* Bos taurus ; cow, cattle
+noun. *life.species* Bos taurus ; cow, cattle  
+*part 4i:* **uruka**
 
 **uwa**  
-verb \[1\]. \[0\] lives
+verb \[1\]. \[0\] lives  
+*part 4i:* **uva**
 
 ## w
 
 **walē**  
-noun. valley, cove
+noun. valley, cove  
+*part 4i:* **valē**
 
 **wali**  
-noun. human, person
+noun. human, person  
+*part 4i:* **vali**
 
 **wari**  
-modifier. female
+modifier. female  
+*part 4i:* **vari**
 
 ## y
 
 **yagu**  
-modifier. black, dark
+modifier. black, dark  
+*part 4i:* **yaku**
 
 **yaku**  
-verb \[2\]. \[0\] casts, throws \[1\]
+verb \[2\]. \[0\] casts, throws \[1\]  
+*part 4i:* **ya'u**
 
 **yama**  
-verb \[1\]. \[0\] travels, leaves
+verb \[1\]. \[0\] travels, leaves  
+*part 4i:* **yama**
 
 **yamaw**  
-noun. voyager, traveler
+noun. voyager, traveler  
+*part 4i:* **yamav**
 
 **yanyu**  
-noun. night
+noun. night  
+*part 4i:* **yanyu**
 
 **yapa**  
-*particle* exclamation marker (“!”)
+*particle* exclamation marker (“!”)  
+*part 4i:* **yapa**
 
 **yara**  
-verb \[1\]. \[0\] laughs
+verb \[1\]. \[0\] laughs  
+*part 4i:* **yara**
 
 **yaru**  
-noun. joke, jest
+noun. joke, jest  
+*part 4i:* **yaru**
 
 **yeno**  
-modifier. kind, gentle, good
+modifier. kind, gentle, good  
+*part 4i:* **yeno**
 
 **yerā**  
-noun. cliff, boulder
+noun. cliff, boulder  
+*part 4i:* **yerā**
 
 **yo**  
-noun. number
+noun. number  
+*part 4i:* **yo**
 
 **yolewa**  
-noun. equation, formula
+noun. equation, formula  
+*part 4i:* **yoleva**
 
 **yoli**  
-verb \[2\]. \[0\] bids farewell to \[1\]
+verb \[2\]. \[0\] bids farewell to \[1\]  
+*part 4i:* **yoli**
 
 **yoneza**  
-noun. surname, title
+noun. surname, title  
+*part 4i:* **yoneza**
 
 **yongeza**  
-verb \[2\]. \[0\] honors, gives a title to \[1\]
+verb \[2\]. \[0\] honors, gives a title to \[1\]  
+*part 4i:* **yongeza**
 
 **yonli'ulū**  
-noun. irrational number
+noun. irrational number  
+*part 4i:* **yonlihulū**
 
 **yonliro**  
-noun. rational number
+noun. rational number  
+*part 4i:* **yonliro**
 
 **yopa**  
-verb \[2\]. \[0\] counts, reckons \[1\]
+verb \[2\]. \[0\] counts, reckons \[1\]  
+*part 4i:* **yopa**
 
 **yopa'i'**  
-noun. navigator-scholar, mathematician
+noun. navigator-scholar, mathematician  
+*part 4i:* **yopahih**
 
 **yopanin**  
-verb \[1\]. \[0\] falls asleep counting cargo
+verb \[1\]. \[0\] falls asleep counting cargo  
+*part 4i:* **yopanin**
 
 **yowinga**  
-verb \[2\]. \[0\] disgraces \[1\] by proving their surname irrational
+verb \[2\]. \[0\] disgraces \[1\] by proving their surname irrational  
+*part 4i:* **yovinga**
 
 **yupā**  
-noun. second (time)
+noun. second (time)  
+*part 4i:* **yupā**
