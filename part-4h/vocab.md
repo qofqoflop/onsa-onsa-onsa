@@ -3,13 +3,13 @@
 ## a
 
 **abo**  
-noun. cheese
+noun. renowned Southern Abbey reserve cheese
 
 **abogolung**  
 noun. any food except cheese
 
 **aboni**  
-modifier. sad
+modifier. penitent, austere, contemplative *(re-ameliorated from 2a ‘sad’)*
 
 **absh**  
 verb \[1\]. \[0\] is blind
@@ -18,7 +18,7 @@ verb \[1\]. \[0\] is blind
 verb \[2\]. \[0\] blends, mixes \[1\]
 
 **alugo**  
-noun. leader, governor
+noun. chief justice, university league rector
 
 **alung**  
 noun. silver
@@ -27,7 +27,7 @@ noun. silver
 modifier. bitter
 
 **anibelu**  
-verb \[2\]. \[0\] lies to \[1\]
+verb \[2\]. \[0\] commits perjury or academic plagiarism against \[1\]
 
 **aye**  
 noun. night (around 00-06)
@@ -73,7 +73,7 @@ noun. tomorrow
 noun. yesterday
 
 **imaro**  
-noun. amplified late-night noise (3 a.m. clatter)
+noun. 3 a.m. university clock-chime, overnight press-run
 
 **inu**  
 noun. horse
@@ -99,7 +99,7 @@ noun. grandparent
 noun. grain, rice
 
 **kalawi**  
-noun. key
+noun. judicial digital signature, archive passkey
 
 **kalo**  
 modifier. old, elder
@@ -135,10 +135,10 @@ noun. household
 verb \[1\]. \[0\] walks into a room and forgets why
 
 **kasoyo**  
-noun. noble house, guild-family
+noun. endowed faculty, constitutional chamber
 
 **kawa**  
-verb \[2\]. \[0\] guards, protects \[1\]
+verb \[2\]. \[0\] grants sanctuary to, upholds \[1\]
 
 **kayo**  
 modifier. male
@@ -147,7 +147,7 @@ modifier. male
 verb \[1\]. \[0\] falls
 
 **kela**  
-noun. lightning, flash
+noun. campus power grid, rapid legal telegraph
 
 **kelung**  
 noun. window
@@ -165,7 +165,7 @@ noun. head
 verb \[2\]. \[0\] ignores, doesn’t answer \[1\]
 
 **kode**  
-noun. rope, cord
+noun. constitutional clause, binding legal obligation
 
 **koga**  
 verb \[2\]. \[0\] opens \[1\]
@@ -245,10 +245,10 @@ noun. friend, companion
 noun. child, youth
 
 **lava**  
-noun. lamp, street-lantern
+noun. vigil candle, cloister study-lamp
 
 **lawa**  
-verb \[2\]. \[0\] washes, cleans \[1\]
+verb \[2\]. \[0\] exonerates, expunges \[1\] from a legal record
 
 **laza**  
 noun. broom
@@ -257,7 +257,7 @@ noun. broom
 verb \[1\]. \[0\] flies on a broom
 
 **lega**  
-verb \[2\]. \[0\] reads \[1\]
+verb \[2\]. \[0\] cites precedent from, lectures on \[1\]
 
 **lego**  
 verb \[1\]. \[0\] lies down
@@ -266,7 +266,7 @@ verb \[1\]. \[0\] lies down
 noun. word, term
 
 **leyo**  
-modifier. happy, content
+modifier. serene, blessed, at peace
 
 **leyogela**  
 noun. festival, holiday
@@ -278,7 +278,7 @@ modifier. different
 noun. river
 
 **lomegolung**  
-noun. any drink except water
+noun. vintage Southern Plains vineyard wine
 
 **lomi**  
 noun. water
@@ -367,13 +367,13 @@ modifier. sweet
 modifier. dark, dim
 
 **menega**  
-verb \[2\]. \[0\] estimates, guesses \[1\]
+verb \[2\]. \[0\] deliberates, forms a judicial opinion on \[1\]
 
 **mesa**  
 noun. table, desk
 
 **mileng**  
-noun. star
+noun. observatory catalog star
 
 **miso**  
 noun. fruit
@@ -397,7 +397,7 @@ verb \[2\]. \[0\] abstains from, doesn’t eat \[1\]
 verb \[2\]. \[0\] closes, shuts \[1\]
 
 **mulu**  
-noun. wall, rampart
+noun. cloister wall, sanctuary boundary
 
 **muni**  
 verb \[2\]. \[0\] drinks \[1\]
@@ -484,7 +484,7 @@ noun. egg
 ## p
 
 **pabe**  
-noun. paper, parchment
+noun. official law-gazette, printed folio edition
 
 **pada**  
 verb \[1\]. \[0\] walks
@@ -514,7 +514,7 @@ noun. shoe, boot
 noun. foot, leg
 
 **pela**  
-noun. road, street
+noun. southern river-plain expressway ; academic career track
 
 **pelano**  
 noun. *life.subordo* Serpentes ; snake
@@ -535,10 +535,10 @@ noun. iron, metal
 modifier. false, forged
 
 **pepeng**  
-verb \[2\]. \[0\] injures, hurts \[1\]
+verb \[2\]. \[0\] levies civil damages on, sanctions \[1\]
 
 **pes**  
-modifier. heavy
+modifier. solemn, legally weighty
 
 **pesens**  
 noun. *childish* penis
@@ -568,7 +568,7 @@ no
 verb \[2\]. \[0\] pushes \[1\]
 
 **potang**  
-noun. door, city-gate
+noun. courtroom bar, university faculty admission
 
 **pozu**  
 noun. bridge
@@ -598,7 +598,7 @@ verb \[1\]. \[0\] flies
 noun. *life.classis* Aves ; bird
 
 **puyo**  
-modifier. proud
+modifier. arrogant, vainglorious *(monastic pejoration)*
 
 ## r
 
@@ -623,10 +623,10 @@ modifier. fast, swift
 modifier. sour, tart
 
 **sagung**  
-modifier. angry, furious
+modifier. indignant, morally outraged
 
 **sahu**  
-noun. blood
+noun. kinship line, hereditary standing
 
 **salo**  
 verb \[3\]. \[0\] grants, gives \[1\] to \[2\]
@@ -662,10 +662,10 @@ verb \[2\]. \[0\] searches for \[1\]
 verb \[2\]. \[0\] follows \[1\]
 
 **sela**  
-verb \[2\]. \[0\] writes, records \[1\]
+verb \[2\]. \[0\] publishes, drafts \[1\] (legislation)
 
 **selawa**  
-noun. letter, official dispatch
+noun. judicial subpoena, published academic monograph
 
 **selevo**  
 verb \[1\]. \[0\] keeps a straight face, deadpans
@@ -689,7 +689,7 @@ noun. seed
 modifier. true, authentic
 
 **senaba**  
-noun. proof, theorem
+noun. binding Supreme Court precedent, formal Q.E.D. proof
 
 **senayo**  
 noun. natural number, integer
@@ -716,7 +716,7 @@ verb \[2\]. \[0\] eats \[1\]
 noun. knife, blade
 
 **shsong**  
-modifier. sharp, keen
+modifier. forensic, incisively argued
 
 **shwa**  
 noun. wealth
@@ -749,10 +749,10 @@ modifier. bright, clear
 verb \[2\]. \[0\] knows \[1\]
 
 **sonale**  
-verb \[2\]. \[0\] learns \[1\]
+verb \[2\]. \[0\] studies \[1\] as an academy novice
 
 **sonasang**  
-verb \[3\]. \[0\] teaches \[1\] to \[2\]
+verb \[3\]. \[0\] tutors \[2\] in \[1\] at an academy, professes
 
 **spo**  
 noun. soup, broth
@@ -760,13 +760,13 @@ noun. soup, broth
 ## t
 
 **tala**  
-verb \[2\]. \[0\] says \[1\]
+verb \[2\]. \[0\] pleads before the bench, issues \[1\] (a verdict)
 
 **taladu**  
-verb \[2\]. \[0\] answers, replies to \[1\]
+verb \[2\]. \[0\] appeals \[1\], publishes a peer rebuttal
 
 **tali**  
-verb \[2\]. \[0\] ties, binds \[1\]
+verb \[2\]. \[0\] ratifies \[1\] (a treaty), enacts into law
 
 **tame**  
 now
@@ -811,7 +811,7 @@ noun. sea animal
 verb \[2\]. \[0\] is ignorant of, doesn’t know \[1\]
 
 **tewa**  
-noun. tea, herbal brew
+noun. bitter monastery herb-infusion
 
 **tôge**  
 modifier. admirable, refined
@@ -887,13 +887,13 @@ noun. non-monetary offering, in-kind tribute
 verb \[2\]. \[0\] sells \[1\]
 
 **venege**  
-verb \[2\]. \[0\] steals \[1\]
+verb \[2\]. \[0\] embezzles \[1\], commits corporate fraud
 
 **vili**  
 verb \[1\]. \[0\] weeps, cries
 
 **vilo**  
-noun. glass
+noun. library skylight, optical archive lens
 
 **viwa**  
 verb \[1\]. \[0\] lives
@@ -940,10 +940,10 @@ verb \[2\]. \[0\] calculates, counts \[1\]
 verb \[1\]. \[0\] falls asleep while counting
 
 **yobatsi**  
-noun. mathematician, scholar
+noun. constitutional scholar, mathematical logician
 
 **yolewa**  
-noun. equation, formula
+noun. statutory article, formal legal theorem
 
 **yoli**  
 verb \[2\]. \[0\] bids farewell to \[1\]
@@ -961,7 +961,7 @@ noun. rational number
 verb \[2\]. \[0\] registers \[1\] as a legal house surname
 
 **yowirô**  
-verb \[2\]. \[0\] proves \[1\]’s surname is irrational
+verb \[2\]. \[0\] disbars, proves \[1\]’s lineage fraudulent
 
 **yupang**  
 noun. second, instant

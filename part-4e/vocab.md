@@ -7,8 +7,8 @@ modifier. blind ; verb. be blind
 (from 3d/3f *abish*)
 
 **abo**  
-noun. cheese  
-(from 3d/3f *abo*)
+(from 3d/3f *abo*)  
+noun. street-market cheese snack
 
 **abogolun**  
 noun. plain ship-rations, non-cheese food  
@@ -47,8 +47,8 @@ modifier. more *(comparative)*
 (from 3d *alan*)
 
 **alugo**  
-noun. governor, city-boss  
-(from 3d/3f *alugo*)
+(from 3d/3f *alugo*)  
+noun. continental council delegate, CEO
 
 **aluko**  
 noun. ship-captain, sea-chief  
@@ -249,8 +249,8 @@ noun. creaking ship timbers in the night watch
 (from 3d *imango*)
 
 **imaro**  
-noun. loud city commotion at 3 a.m.  
-(from 3d/3f *imaro*)
+(from 3d/3f *imaro*)  
+noun. 3 a.m. city rumble, overnight delivery noise
 
 **inu**  
 noun. horse  
@@ -275,8 +275,8 @@ verb. laugh
 (from 3d/3f *jaja*)
 
 **jaju**  
-noun. joke  
-(from 3d *jaju*)
+(from 3d *jaju*)  
+noun. viral meme, cross-cultural pun
 
 **jaku**  
 verb. throw, cast  
@@ -401,8 +401,8 @@ noun. grain, rice
 (from 3d/3f *kalan*)
 
 **kalawi**  
-noun. key  
-(from 3d/3f *kalawi*)
+(from 3d/3f *kalawi*)  
+noun. universal transit card, digital passkey
 
 **kalo**  
 modifier. old  
@@ -425,8 +425,8 @@ noun. guest, visitor
 (from 3d/3f *kamawi*)
 
 **kamo**  
-noun. port-city, capital  
-(from 3d/3f *kamo*)
+(from 3d/3f *kamo*)  
+noun. cosmopolitan hub, international free-zone city
 
 **kangi**  
 modifier. most *(superlative)*  
@@ -505,8 +505,8 @@ verb. walk into a room and forget why
 (from 3d *ke*)
 
 **kela**  
-noun. sudden flash, shock  
-(from 3d/3f *kela*)
+(from 3d/3f *kela*)  
+noun. electric power, breaking flash-news
 
 **kelawa**  
 noun. letter, message  
@@ -517,8 +517,8 @@ verb. keep a straight face, deadpan
 (from 3d *kelembo*)
 
 **kelun**  
-noun. glass window, shopfront  
-(from 3d/3f *kelun*)
+(from 3d/3f *kelun*)  
+noun. browser tab, ticket-counter window
 
 **kema**  
 noun. hair, fur  
@@ -569,12 +569,12 @@ noun. head
 (from 3d/3f *koba*)
 
 **kobalen**  
-verb. ghost, ignore, not answer  
-(from 3d *kobalen*)
+(from 3d *kobalen*)  
+verb \[2\]. \[0\] ghosts \[1\] in chat
 
 **kode**  
-noun. binding-cord, twine  
-(from 3d/3f *kode*)
+(from 3d/3f *kode*)  
+noun. power cord, metro transit line
 
 **koka**  
 verb. open  
@@ -617,8 +617,8 @@ modifier. loud
 (from 3f *kona*)
 
 **konde**  
-noun. story, tale  
-(from 3d *konde*)
+(from 3d *konde*)  
+noun. podcast, serialized show, viral story
 
 **korno**  
 verb \[1\]. \[0\] freezes  
@@ -747,16 +747,16 @@ verb. hide, stow
 (from 3d/3f *latu*)
 
 **lava**  
-noun. streetlamp, wharf-light  
-(from 3d/3f *lava*)
+(from 3d/3f *lava*)  
+noun. traffic light, broadcast studio spotlight
 
 **lawa**  
 verb. wash, clean  
 (from 3d *lawa*)
 
 **lega**  
-verb. read  
-(from 3d *lega*)
+(from 3d *lega*)  
+verb \[2\]. \[0\] browses, skims \[1\] online
 
 **lejo**  
 modifier. happy, glad  
@@ -775,8 +775,8 @@ noun. water, fresh water
 (from 3d *lemi*)
 
 **lemigolun**  
-noun. *slang* booze, dockside liquor (lit. any drink except water)  
-(from 3d *lemigolun*)
+(from 3d *lemigolun*)  
+noun. nightclub cocktail, commuter energy drink
 
 **lemiulun**  
 noun. drink, beverage (any drink except water)  
@@ -925,8 +925,8 @@ noun. ten (casual retail decimal bundle)
 (from Part 1 *makajo*)
 
 **making**  
-noun. market, bazaar  
-(from 3d *making*)
+(from 3d *making*)  
+noun. global e-commerce market, shopping district
 
 **mando**  
 noun. oilskin cloak, coat  
@@ -1327,8 +1327,8 @@ noun. foot, leg
 (from 3d *peku*)
 
 **pela**  
-noun. road, street  
-(from 3d/3f *pela*)
+(from 3d/3f *pela*)  
+noun. continental highway, pan-basin rail link
 
 **pelano**  
 noun. snake  
@@ -1339,8 +1339,8 @@ verb. pretend, act
 (from 3d *pelaza*)
 
 **pelazona**  
-verb. bluff, pretend to understand  
-(from 3d *pelazona*)
+(from 3d *pelazona*)  
+verb \[2\]. \[0\] nods along in a bilingual meeting without understanding \[1\]
 
 **pelen**  
 noun. skin, bark  
@@ -1431,16 +1431,16 @@ verb. carry, haul
 (from 3d/3f *pota*)
 
 **potan**  
-noun. door, gate  
-(from 3d/3f *potan*)
+(from 3d/3f *potan*)  
+noun. airport or rail boarding gate
 
 **poza**  
 verb. push  
 (from 3d *poza*)
 
 **puga**  
-noun. ledger, digital database, tax-roll  
-(from 3d/3f *puga*)
+(from 3d/3f *puga*)  
+noun. international press, universal textbook, ebook
 
 **pujo**  
 modifier. proud  
@@ -1451,8 +1451,8 @@ noun. book (general)
 (from 3d *puka*)
 
 **puke**  
-verb. fly  
-(from 3d *puke*)
+(from 3d *puke*)  
+verb \[1\]. \[0\] travels by airliner, flies commercially
 
 **pukei**  
 noun. bird, seabird  
@@ -1505,8 +1505,8 @@ modifier. angry, mad
 (from 3d/3f *sagun*)
 
 **saka**  
-modifier. fast, quick  
-(from 3d *saka*)
+(from 3d *saka*)  
+modifier. express-delivery, trending viral
 
 **saku**  
 modifier. sour  
@@ -1585,20 +1585,20 @@ verb \[2\]. \[0\] is unaware of, doesn’t know \[1\]
 (from 3f *tsechjava*)
 
 **seka**  
-verb. look for, search  
-(from 3d/3f *seka*)
+(from 3d/3f *seka*)  
+verb \[2\]. \[0\] looks up \[1\] online, searches
 
 **seku**  
 verb. follow  
 (from 3d/3f *seku*)
 
 **sela**  
-verb. write officially, register  
-(from 3d/3f *sela*)
+(from 3d/3f *sela*)  
+verb \[2\]. \[0\] posts online, writes \[1\] in plain koine
 
 **selawa**  
-noun. official notice, guild writ  
-(from 3d/3f *selawa*)
+(from 3d/3f *selawa*)  
+noun. instant text message, broadcast news bulletin
 
 **selem**  
 noun. sea, ocean, harbor  
@@ -1741,8 +1741,8 @@ verb. teach
 (from 3d *sonasan*)
 
 **songgu**  
-noun. song, shanty, music  
-(from 3d *songgu*)
+(from 3d *songgu*)  
+noun. pop music, pan-basin chart hit
 
 **songupa**  
 verb. sing  
@@ -1811,8 +1811,8 @@ verb \[1\]. \[0\] dances
 (from 3f *tansa*)
 
 **tanza**  
-verb. dance  
-(from 3d *tanza*)
+(from 3d *tanza*)  
+noun. club dance, pan-basin street festival
 
 **tapa**  
 noun. people, folk  
@@ -1851,8 +1851,8 @@ noun. cloth, canvas
 (from 3d/3f *tela*)
 
 **telubu**  
-noun. formal written language  
-(from 3d/3f *telubu*)
+(from 3d/3f *telubu*)  
+noun. global lingua franca, plain koine speech
 
 **telup**  
 noun. language, spoken lingo  
@@ -1871,8 +1871,8 @@ noun. sea animal
 (from 3f *tesebesotstu*)
 
 **tewa**  
-noun. tea  
-(from 3d/3f *tewa*)
+(from 3d/3f *tewa*)  
+noun. café tea, commuter cup
 
 **tini**  
 modifier. small, humble  
@@ -2017,8 +2017,8 @@ noun. *life.general* mushroom
 (from 3f *welebi*)
 
 **wena**  
-noun. currency, money, pay  
-(from 3d/3f *wena*)
+(from 3d/3f *wena*)  
+noun. international standard currency, digital credit
 
 **wenadu**  
 verb. buy  
@@ -2037,8 +2037,8 @@ verb. cry, weep
 (from 3d *wili*)
 
 **wilo**  
-noun. glass  
-(from 3d/3f *wilo*)
+(from 3d/3f *wilo*)  
+noun. smartphone screen, shopfront glass
 
 **wiwa**  
 verb. live, be alive  

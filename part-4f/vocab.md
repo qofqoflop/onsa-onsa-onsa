@@ -12,7 +12,7 @@ noun. plant, greenery
 modifier. more *(comparative)*
 
 **alugo**  
-noun. governor, city-boss
+noun. harbor-master, union dock-boss
 
 **aluko**  
 noun. ship-captain, sea-chief
@@ -126,7 +126,7 @@ noun. tomorrow
 noun. creaking ship timbers in the night watch
 
 **imaro**  
-noun. loud city commotion at 3 a.m.
+noun. 3 a.m. foghorn and barge-engine thrum
 
 **inu**  
 noun. horse
@@ -170,10 +170,10 @@ what
 verb. come, arrive
 
 **kamawi**  
-noun. guest, visitor
+noun. visiting sailor, cruise tourist
 
 **kamo**  
-noun. port-city, capital
+noun. sprawling delta port-city, dockside quarter
 
 **kangi**  
 modifier. most *(superlative)*
@@ -182,7 +182,7 @@ modifier. most *(superlative)*
 noun. meat
 
 **kapa**  
-verb. catch
+verb \[2\]. \[0\] catches \[1\] (a ferry), scores a dockside bargain
 
 **kapo**  
 noun. hat, cap
@@ -218,7 +218,7 @@ noun. house, clan, family
 *relative clause introducer*; see [Part 4f](grammar.md)
 
 **kela**  
-noun. sudden flash, shock
+noun. harbor arc-lamp, power surge
 
 **kelawa**  
 noun. letter, message
@@ -254,7 +254,7 @@ noun. knife, blade
 modifier. sharp
 
 **kode**  
-noun. binding-cord, twine
+noun. heavy tow-cable, ferry mooring line
 
 **koka**  
 verb. open
@@ -340,7 +340,7 @@ noun. spouse, partner
 verb. hide, stow
 
 **lava**  
-noun. streetlamp, wharf-light
+noun. harbor floodlight, neon wharf sign
 
 **lavi**  
 verb. love
@@ -358,10 +358,10 @@ verb. read
 verb. lie down
 
 **lemi**  
-noun. water, fresh water
+noun. drinking water ; high river tide
 
 **lemigolun**  
-noun. *slang* booze, dockside liquor (lit. any drink except water)
+noun. spiced delta rum, harbor bar-drink
 
 **lemiulun**  
 noun. drink, beverage (any drink except water)
@@ -382,7 +382,7 @@ modifier. different, other
 *progressive / habitual TMA marker*; see [Part 4f](grammar.md)
 
 **lokazo**  
-noun. river, estuary
+noun. delta shipping channel, tidal estuary
 
 **loke**  
 noun. tree, timber
@@ -397,7 +397,7 @@ verb. melt
 verb. swim
 
 **lomui**  
-noun. fish
+noun. fresh estuary catch, grilled market-fish
 
 **lona**  
 modifier. far
@@ -409,10 +409,10 @@ verb. have, own, keep
 verb. wait
 
 **loza**  
-noun. rain, squall
+noun. delta monsoon cloudburst
 
 **lozakazo**  
-noun. cozy indoor feeling during rain
+noun. cozy porch-feeling during a delta rainstorm
 
 **lukon**  
 the *(definite article)*
@@ -432,7 +432,7 @@ noun. formal coat, guild-robe
 noun. hand
 
 **making**  
-noun. market, bazaar
+noun. floating wharf-bazaar, delta night-market
 
 **manlen**  
 noun. hour, watch
@@ -518,7 +518,7 @@ noun. rat, mouse
 noun. younger sibling
 
 **nawi**  
-noun. ship, cargo boat
+noun. river barge, container tug, commuter ferry
 
 **nazan**  
 verb. begin, start
@@ -551,7 +551,7 @@ verb. sleep, rest
 verb. live in, dwell at
 
 **nizawi**  
-noun. neighbor
+noun. block-mate, neighbor across the canal
 
 **noman**  
 verb. greet, welcome
@@ -606,7 +606,7 @@ noun. bone
 verb. walk
 
 **paka**  
-modifier. foolish, silly
+modifier. clueless landlubber, gullible tourist
 
 **paku**  
 verb. break
@@ -615,7 +615,7 @@ verb. break
 modifier. all, every
 
 **pano**  
-noun. bread, hardtack
+noun. crusty dockside roll, street-sandwich
 
 **pave**  
 noun. paper
@@ -633,7 +633,7 @@ noun. shoe, boot
 noun. foot, leg
 
 **pela**  
-noun. road, street
+noun. elevated delta causeway, dock-road
 
 **pelano**  
 noun. snake
@@ -678,10 +678,10 @@ modifier. never
 no
 
 **ponu**  
-noun. bridge, gangplank
+noun. drawbridge, delta suspension bridge
 
 **pota**  
-verb. carry, haul
+verb \[2\]. \[0\] hauls cargo, stevedores \[1\]
 
 **potan**  
 noun. door, gate
@@ -773,7 +773,7 @@ verb. follow
 verb. write officially, register
 
 **selawa**  
-noun. official notice, guild writ
+noun. voice-note, quick dock dispatch
 
 **selem**  
 noun. sea, ocean, harbor
@@ -836,19 +836,19 @@ verb. learn, study
 verb. teach
 
 **songgu**  
-noun. song, shanty, music
+noun. delta brass-and-drum street music
 
 **songupa**  
 verb. sing
 
 **suka**  
-verb. run, hurry
+verb \[1\]. \[0\] hustles, weaves through port traffic
 
 **suku**  
 verb. help, assist
 
 **supo**  
-noun. soup, chowder
+noun. spicy delta estuary fish-stew
 
 ## t
 
@@ -859,7 +859,7 @@ noun. soup, chowder
 verb. ring, announce, call out
 
 **tadza**  
-verb. dance
+noun. wharf carnival, dockside street-dance
 
 **tala**  
 verb. say, speak, tell
@@ -922,7 +922,7 @@ noun. thunder, storm-boom
 noun. distant rumble, thunderclap
 
 **tugo**  
-verb. take, hold
+verb \[2\]. \[0\] grabs \[1\], picks up a gig or fare
 
 **tuna**  
 noun. shirt, tunic
@@ -971,7 +971,7 @@ verb. buy
 verb. sell
 
 **vepa**  
-noun. wind, sea-breeze
+noun. humid sea-breeze, delta squall
 
 **vevano**  
 verb. breathe
@@ -1020,7 +1020,7 @@ noun. night
 verb. laugh
 
 **zhazhu**  
-noun. joke
+noun. dockside banter, sharp street-roast
 
 **zheno**  
 modifier. good, kind

@@ -79,7 +79,7 @@ noun. tomorrow
 noun. yesterday
 
 **imaho**  
-noun. guilty midnight noise, 3 a.m. clatter
+noun. 3 a.m. server-room hum, late-night notification ping
 
 **inu**  
 noun. horse
@@ -93,7 +93,7 @@ noun. scent, smell
 ## k
 
 **kaba**  
-verb \[2\]. \[0\] catches, arrests \[1\]
+verb \[2\]. \[0\] captures \[1\] (a packet), catches an error
 
 **kabo**  
 noun. cap, magistrate’s hat
@@ -105,7 +105,7 @@ noun. grandparent, ancestor
 noun. grain, taxed harvest
 
 **kalawi**  
-noun. vault-key, key
+noun. encryption key, password, transit keycard
 
 **kalo**  
 modifier. old, elder
@@ -120,7 +120,7 @@ verb \[1\]. \[0\] comes
 noun. client, visitor, guest
 
 **kamo**  
-noun. modern metropolis, networked capital
+noun. megacity, metropolitan borough
 
 **kansa**  
 noun. grass, parkland
@@ -135,7 +135,7 @@ because, on grounds that
 verb \[1\]. \[0\] is homesick
 
 **karode**  
-noun. residence, home
+noun. high-rise apartment, metropolitan studio flat
 
 **karodoreni**  
 verb \[1\]. \[0\] enters an office/room and forgets why
@@ -153,10 +153,10 @@ modifier. male
 verb \[1\]. \[0\] falls, drops in value
 
 **kela**  
-noun. lightning, sudden flash
+noun. electricity, metropolitan power grid
 
 **kelö**  
-noun. glass window, shopfront
+noun. UI window, display viewport
 
 **keluni**  
 verb \[1\]. \[0\] stays silent
@@ -171,13 +171,13 @@ verb \[2\]. \[0\] is \[1\]
 noun. head
 
 **kobalè**  
-verb \[2\]. \[0\] ghosts, refuses to answer \[1\]
+verb \[2\]. \[0\] leaves \[1\] on read, ghosts online
 
 **kode**  
-noun. binding-cord, twine, rope
+noun. data cable, power line, fiber wire
 
 **koga**  
-verb \[2\]. \[0\] opens, unlocks \[1\]
+verb \[2\]. \[0\] boots up, launches \[1\] (an application/file)
 
 **kògògu**  
 noun. *life.genus* Corvus ; rook, crow
@@ -233,7 +233,7 @@ verb \[1\]. \[0\] is deaf
 verb \[2\]. \[0\] loves \[1\]
 
 **ladu**  
-verb \[2\]. \[0\] conceals, shelters \[1\]
+verb \[2\]. \[0\] encrypts, firewalls \[1\]
 
 **lagu**  
 noun. milk
@@ -254,7 +254,7 @@ verb \[1\]. \[0\] works the night-shift, stays awake
 noun. sweeping-broom, ritual staff
 
 **lava**  
-noun. streetlamp, oil-lamp
+noun. LED streetlamp, neon skyscraper sign
 
 **lawa**  
 verb \[2\]. \[0\] washes, cleans \[1\]
@@ -343,7 +343,7 @@ noun. hour
 noun. formal coat, guild-robe
 
 **mashn**  
-noun. exchange, central market
+noun. financial exchange, metropolitan stock market
 
 **mawi**  
 noun. mother
@@ -400,7 +400,7 @@ modifier. big
 verb \[2\]. \[0\] fasts from, abstains from \[1\]
 
 **muga**  
-verb \[2\]. \[0\] shuts, seals \[1\]
+verb \[2\]. \[0\] shuts down, closes \[1\] (a session)
 
 **mulu**  
 noun. city-wall, partition, wall
@@ -411,7 +411,7 @@ verb \[2\]. \[0\] drinks \[1\]
 ## n
 
 **na**  
-noun. rat, mouse
+noun. mouse ; computer cursor device
 
 **nanse**  
 *particle* discourse linker (“moreover, next item, well then”)
@@ -456,7 +456,7 @@ verb \[1\]. \[0\] sleeps
 noun. neighbor, fellow citizen
 
 **noga**  
-verb \[2\]. \[0\] recalls, remembers \[1\]
+verb \[2\]. \[0\] caches, stores \[1\] in memory
 
 **nogobi**  
 noun. *life.regnum* Plantae
@@ -493,7 +493,7 @@ noun. egg
 ## p
 
 **pabe**  
-noun. paper, bond-sheet
+noun. web page, digital document
 
 **pada**  
 verb \[1\]. \[0\] walks
@@ -523,7 +523,7 @@ noun. leather shoe, boot
 noun. foot, leg
 
 **pela**  
-noun. avenue, main road
+noun. metro line, network route, urban expressway
 
 **pelano**  
 noun. *life.subordo* Serpentes ; serpent, snake
@@ -577,13 +577,13 @@ no, denied
 verb \[2\]. \[0\] pushes, presses \[1\]
 
 **poru**  
-noun. stone viaduct, bridge
+noun. network bridge, elevated highway overpass
 
 **potä**  
-noun. city-gate, archive vault
+noun. network port ; subway turnstile
 
 **puga**  
-noun. database, digital ledger, archive
+noun. database, digital archive, cloud repository
 
 **pukagolö**  
 noun. digital or non-paper text (lit. any writing except a paper book)
@@ -592,7 +592,7 @@ noun. digital or non-paper text (lit. any writing except a paper book)
 verb \[2\]. \[0\] pulls, draws \[1\]
 
 **pulu**  
-noun. cloud
+noun. cloud ; distributed server cluster
 
 **pumu**  
 noun. chimney-smoke, smoke
@@ -663,16 +663,16 @@ noun. blood, lineage
 verb \[1\]. \[0\] sits, convenes
 
 **sega**  
-verb \[2\]. \[0\] audits, searches for \[1\]
+verb \[2\]. \[0\] queries, searches online for \[1\]
 
 **segu**  
 verb \[2\]. \[0\] follows, complies with \[1\]
 
 **sela**  
-verb \[2\]. \[0\] writes, records \[1\]
+verb \[2\]. \[0\] types, codes, commits \[1\]
 
 **selawa**  
-noun. official dispatch, writ, letter
+noun. email, digital message, encrypted packet
 
 **selevo**  
 verb \[1\]. \[0\] keeps a bureaucratic straight face
@@ -735,7 +735,7 @@ noun. father
 noun. gold, treasury
 
 **ska**  
-verb \[1\]. \[0\] runs, sprints
+verb \[1\]. \[0\] executes (of software), runs a process
 
 **sku**  
 verb \[2\]. \[0\] assists, backs \[1\]
@@ -803,7 +803,7 @@ verb \[1\]. \[0\] broadcasts, transmits, rings out
 noun. land animal
 
 **tegatsi**  
-noun. *life.ordo* Araneae ; spider
+noun. spider ; web crawler, network mesh
 
 **tela**  
 noun. woven fabric, cloth
@@ -836,7 +836,7 @@ noun. thunder
 verb \[2\]. \[0\] completes, closes out \[1\]
 
 **toreni**  
-verb \[2\]. \[0\] forgets \[1\]
+verb \[2\]. \[0\] purges \[1\] from memory, garbage-collects
 
 **tsoda**  
 verb \[1\]. \[0\] bounds, springs, leaps
@@ -888,7 +888,7 @@ verb \[2\]. \[0\] lacks \[1\]
 noun. *life.general* mushroom
 
 **vena**  
-noun. digital finance, bank-note, currency
+noun. capital, digital credit, currency
 
 **venadu**  
 verb \[2\]. \[0\] purchases, acquires \[1\]
@@ -906,7 +906,7 @@ verb \[2\]. \[0\] steals \[1\]
 verb \[1\]. \[0\] weeps, cries
 
 **vilo**  
-noun. window-glass, lens, glass
+noun. display screen glass, fiber-optic lens
 
 **viwa**  
 verb \[1\]. \[0\] lives, resides
@@ -947,19 +947,19 @@ noun. boulder, cliff
 noun. number, figure, account-code
 
 **yoba**  
-verb \[2\]. \[0\] calculates, counts \[1\]
+verb \[2\]. \[0\] computes, processes \[1\] (data)
 
 **yobanini**  
 verb \[1\]. \[0\] nods off over a ledger while counting
 
 **yobatsi**  
-noun. actuary, mathematician, scholar
+noun. programmer, data scientist, metropolitan engineer
 
 **yohera**  
 verb \[2\]. \[0\] registers \[1\] as an official ID / house handle
 
 **yolewa**  
-noun. formula, accounting-equation
+noun. software function, mathematical model
 
 **yoli**  
 verb \[2\]. \[0\] bids farewell to \[1\]

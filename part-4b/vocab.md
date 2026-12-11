@@ -12,7 +12,7 @@ noun. non-cheese fare; any food except cheese
 modifier. self-reliant, independent
 
 **abo**  
-noun. cheese
+noun. PDO aged alpine cheese
 
 **afhi**  
 verb \[2\]. \[0\] snubs, ignores \[1\]
@@ -24,10 +24,10 @@ verb \[2\]. \[0\] mixes, stirs \[1\]
 modifier. bitter, harsh
 
 **anperu**  
-verb \[2\]. \[0\] betrays, cheats \[1\]
+verb \[2\]. \[0\] spreads disinformation to, misleads \[1\]
 
 **arko**  
-noun. clan-chief, highland elder
+noun. cantonal council president, chief magistrate
 
 **arn**  
 noun. silver
@@ -58,10 +58,10 @@ noun. evening, dusk (18-00)
 ## f
 
 **fuga**  
-noun. printed chronicle, carved record
+noun. canton gazette, investigative press, precision manual
 
 **fuge**  
-verb \[1\]. \[0\] flies, soars
+verb \[1\]. \[0\] paraglides ; flies by rescue helicopter
 
 **fugehi**  
 noun. *life.classis* Aves ; bird
@@ -84,6 +84,14 @@ noun. cloud, mist
 **fuyo**  
 modifier. proud, bold
 
+## g
+
+**gothe**  
+noun. classical mountain saga, rescued eastern scroll-tale *(loan from extinct Part 3h `gothe`)*
+
+**gorn**  
+noun. blue glacier-ice, crevasse wall *(substratum loan from extinct Part 3h `gorn`)*
+
 ## h
 
 **hern**  
@@ -99,7 +107,7 @@ noun. *life.ordo* Octopoda ; octopus *(legendary sea-beast)*
 *see* [Part 4b](grammar.md)
 
 **hira**  
-noun. mountain lightning
+noun. hydroelectric power, alpine dam current
 
 **ho**  
 verb \[2\]. \[0\] is \[1\]
@@ -122,7 +130,7 @@ modifier. loud, echoing
 verb \[1\]. \[0\] sneaks cheese in `hå` (3 a.m.)
 
 **imko**  
-noun. dead-of-night clatter, creaking rafters in `hå`
+noun. 3 a.m. freight-train echo down an alpine valley
 
 **inu**  
 noun. horse, steed
@@ -172,13 +180,13 @@ verb \[2\]. \[0\] pines for, misses \[1\]
 noun. clan, highland house
 
 **kahze**  
-noun. Alpine canton, mountain town
+noun. alpine canton, federated mountain town
 
 **kama**  
 verb \[1\]. \[0\] arrives
 
 **kamo**  
-noun. market-town, valley settlement
+noun. alpine rail-canton capital
 
 **kamvi**  
 noun. hearth-guest, visitor
@@ -199,7 +207,7 @@ noun. highland barley, grain
 noun. elder sibling ; key *(merged with Part 3b karavi)*
 
 **kava**  
-verb \[2\]. \[0\] wards, defends \[1\]
+verb \[2\]. \[0\] rescues on the peaks, safeguards \[1\]
 
 **kayo**  
 modifier. male
@@ -214,13 +222,13 @@ noun. hair, wool, fleece
 noun. prime number ; rare omen
 
 **kera**  
-verb \[2\]. \[0\] carves, inscribes, writes \[1\]
+verb \[2\]. \[0\] reports news on, drafts an investigative piece on \[1\]
 
 **kerfo**  
 verb \[1\]. \[0\] keeps a straight face, deadpans
 
 **kerva**  
-noun. message, tally-missive
+noun. press dispatch, certified cantonal letter
 
 **keva**  
 noun. mountain cave, shelter
@@ -262,7 +270,7 @@ modifier. calm
 noun. oral tale, clan-ballad
 
 **koze**  
-noun. climbing-rope, cord
+noun. steel cable-car line, climbing harness rope
 
 **kuba**  
 noun. horn-cup, carved bowl
@@ -288,7 +296,7 @@ verb \[2\]. \[0\] likes \[1\]
 verb \[2\]. \[0\] caches, hides \[1\]
 
 **lafa**  
-noun. hearth-lamp, torch
+noun. rescue headlamp, alpine trail beacon
 
 **lafhe**  
 verb \[1\]. \[0\] worries
@@ -330,7 +338,7 @@ modifier. glad, merry
 noun. clan-feast, festival
 
 **logaho**  
-noun. flow; current
+noun. mountain torrent, hydro-turbine river
 
 **loge**  
 noun. wood
@@ -345,7 +353,7 @@ noun. cozy hearth-shelter while rain falls
 verb \[2\]. \[0\] controls \[1\]
 
 **lomi**  
-noun. rain
+noun. hydroelectric runoff, alpine rainfall
 
 **lomihrö**  
 noun. strong drink, spirits (lit. any drink except water)
@@ -389,7 +397,7 @@ but, however
 noun. hand, palm
 
 **manlé**  
-noun. hour, watch
+noun. railway timetable slot, cantonal hour
 
 **mashn**  
 noun. valley market, trade-fair
@@ -455,7 +463,7 @@ verb \[2\]. \[0\] bars, closes \[1\]
 verb \[1\]. \[0\] drinks alcohol
 
 **muru**  
-noun. dry-stone wall, rampart
+noun. avalanche barrier, concrete hydro-dam
 
 ## n
 
@@ -496,7 +504,7 @@ noun. neighbor, nearby clan
 verb \[1\]. \[0\] sleeps, naps
 
 **niro**  
-modifier. still, quiet
+modifier. acoustic quiet-zone, cantonal calm
 
 **noga**  
 verb \[2\]. \[0\] remembers \[1\]
@@ -584,7 +592,7 @@ modifier. heavy, ponderous
 noun. *childish* penis
 
 **pera**  
-noun. path, trail
+noun. alpine cog-railway, mountain tunnel-road
 
 **peré**  
 noun. hide, tree-bark
@@ -596,7 +604,7 @@ verb \[2\]. \[0\] bluffs knowledge of \[1\]
 noun. *life.subordo* Serpentes ; mountain viper, snake
 
 **pero**  
-noun. forged iron, metal
+noun. precision steel, alpine watchmaking alloy
 
 **perô**  
 verb \[1\]. \[0\] acts on stage
@@ -638,7 +646,7 @@ no, never
 noun. leaf, needle
 
 **potu**  
-noun. gorge-bridge, mountain crossing
+noun. steel/stone viaduct, cable-car span
 
 **puga**  
 noun. inked tax-roll, merchant ledger *(loan from Part 3a)*
@@ -661,7 +669,7 @@ verb \[2\]. \[0\] roasts, cooks \[1\]
 verb \[1\]. \[0\] stands firm, rises
 
 **saga**  
-modifier. quick, fast
+modifier. express (of mountain rail)
 
 **sagu**  
 modifier. sour, sharp-tasting
@@ -703,7 +711,7 @@ noun. seed, kernel
 modifier. true, sworn, honest
 
 **senba**  
-noun. proof, sworn truth
+noun. verified source, journalistic corroboration
 
 **senyo**  
 noun. whole number, integer
@@ -724,10 +732,10 @@ verb \[1\]. \[0\] jumps, hops
 verb \[2\]. \[0\] slices, hacks \[1\]
 
 **shiho**  
-noun. knife, carving-blade
+noun. precision lathe-blade, surgical instrument
 
 **shihó**  
-modifier. sharp, flint-edged
+modifier. micro-calibrated, razor-accurate
 
 **shiva**  
 modifier. yellow, golden
@@ -769,7 +777,7 @@ noun. hearth-stew, broth
 verb \[1\]. \[0\] runs, flees
 
 **sugu**  
-verb \[2\]. \[0\] aids, stands by \[1\]
+verb \[2\]. \[0\] renders cantonal mutual aid to \[1\]
 
 **suri**  
 noun. heart
@@ -889,7 +897,7 @@ noun. *life.general* mushroom, fungus
 verb \[1\]. \[0\] cries, wails
 
 **viro**  
-noun. crystal, glass
+noun. precision optical lens, sapphire watch crystal
 
 **viva**  
 verb \[1\]. \[0\] lives, endures
@@ -924,6 +932,9 @@ verb \[1\]. \[0\] laughs
 
 **yayu**  
 noun. highland jest, riddle-joke
+
+**yeja**  
+noun. high glacial massif, cartographic ice-peak *(loan from extinct Part 3h `jejā`)*
 
 **yeno**  
 modifier. steadfast, loyal
@@ -968,7 +979,7 @@ noun. tally-rule, equation
 verb \[2\]. \[0\] exposes \[1\]’s number-claim as irrational
 
 **yubô**  
-noun. second
+noun. chronometer beat, atomic second
 
 ## z
 
@@ -991,4 +1002,4 @@ noun. tongue, highland speech
 verb \[2\]. \[0\] is unaware of, misses \[1\]
 
 **zeva**  
-noun. mountain-herb tea
+noun. alpine mountain-herb tisane

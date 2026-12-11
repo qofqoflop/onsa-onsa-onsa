@@ -18,7 +18,7 @@ or
 verb \[2\]. \[0\] lies to \[1\]
 
 **aruko**  
-noun. leader, ruler
+noun. Republic President, regional steppe governor
 
 **arun**  
 noun. silver
@@ -27,13 +27,13 @@ noun. silver
 *see* [Part 4j](grammar.md)
 
 **avo**  
-noun. cheese
+noun. hard sun-dried steppe curd (*qurut*)
 
 **avôkurun**  
 noun. *NOT* \-\> apo (any food except for cheese)
 
 **avoni**  
-modifier. lonely
+modifier. self-reliant, solitary (of a scout)
 
 **avure**  
 verb \[2\]. \[0\] mixes \[1\]
@@ -65,13 +65,13 @@ verb \[2\]. \[0\] sells \[1\]
 verb \[2\]. \[0\] buys \[1\]
 
 **benêke**  
-verb \[2\]. \[0\] steals \[1\]
+verb \[2\]. \[0\] rustles \[1\] (horses), raids herds
 
 **berevi**  
 noun. *life.general* mushroom
 
 **beva**  
-noun. wind
+noun. steppe wind-turbine power, relentless plain-wind
 
 **bevano**  
 verb \[1\]. \[0\] breathes
@@ -97,7 +97,7 @@ verb \[2\]. \[0\] becomes \[1\]
 verb \[1\]. \[0\] barks
 
 **enyâkîki**  
-noun*.* *life.species* Canis familiaris ; dog
+noun. steppe wolfhound, herd-guard dog
 
 **era**  
 noun. era; big time period
@@ -111,7 +111,7 @@ noun. scorching midday, shelter-watch (09–15)
 noun. dusk-cooling, caravan departure watch (15–21)
 
 **hêromi**  
-noun. oasis, desert wellspring
+noun. oasis well, sacred desert water-stop
 
 **hêrun**  
 noun. window
@@ -126,7 +126,7 @@ noun. *life.ordo* Octopoda ; octopus
 *see* [Part 4j](grammar.md)
 
 **hîra**  
-noun. lightning
+noun. high-voltage wind-grid electricity
 
 **hô**  
 verb \[2\]. \[0\] is \[1\]
@@ -146,10 +146,10 @@ verb \[2\]. \[0\] doesn’t answer, ghosts \[1\]
 verb \[1\]. \[0\] eats cheese at 3 a.m.
 
 **imâgho**  
-\-\> iqemanlenqoqon
+noun. 3 a.m. trans-steppe freight horn, wind-turbine whoosh
 
 **inu**  
-noun. horse ; freight locomotive, steppe rail-car
+noun. horse ; heavy freight locomotive, steppe rail-car
 
 **ira**  
 noun. day (24 hour period)
@@ -184,16 +184,16 @@ verb \[1\]. \[0\] comes
 noun. guest, visitor
 
 **khamo**  
-noun. city, town
+noun. rail-junction city, regional steppe capital
 
 **khansa**  
 noun. grass-steppe, wind-energy plain, republic heartland
 
 **khanu**  
-noun. meat, flesh
+noun. dried mutton or horsemeat, saddle-provisions
 
 **kharan**  
-noun. grain, rice
+noun. export steppe wheat, bulk rail-grain
 
 **kharawi**  
 noun. key
@@ -217,19 +217,19 @@ verb \[1\]. \[0\] walks into a room and immediately forgets why they went there
 verb \[1\]. \[0\] is homesick
 
 **khasoyo**  
-noun. noble house, clan
+noun. federal banner-province, steppe rail-district
 
 **khava**  
-verb \[2\]. \[0\] catches \[1\]
+verb \[2\]. \[0\] lassoes, rounds up \[1\]
 
 **khavâki**  
 noun. grandparent
 
 **khavo**  
-noun. hat, cap
+noun. headwrap, desert turban
 
 **khawa**  
-verb \[2\]. \[0\] protects, guards \[1\]
+verb \[2\]. \[0\] rides flank-guard for, escorts \[1\]
 
 **khayo**  
 modifier. male (sex)
@@ -238,7 +238,7 @@ modifier. male (sex)
 verb \[1\]. \[0\] falls
 
 **khema**  
-noun. hair, fur
+noun. thermal steppe wool, felt building-insulation
 
 **khenwi**  
 noun. prime number ; prime-indexed constellation
@@ -253,7 +253,7 @@ noun. letter, message
 verb \[1\]. \[0\] doesn’t laugh, keeps a straight face, deadpans
 
 **khewa**  
-noun. cave
+noun. underground mineral mine, rail-depot bunker
 
 **khikota**  
 verb \[1\]. \[0\] jumps
@@ -262,7 +262,7 @@ verb \[1\]. \[0\] jumps
 verb \[2\]. \[0\] cuts, slices \[1\]
 
 **khiso**  
-noun. knife, blade
+noun. industrial steel cutter ; traditional steppe belt-knife
 
 **khison**  
 modifier. sharp
@@ -280,19 +280,19 @@ verb \[2\]. \[0\] opens \[1\]
 noun. *life.ordo* Anura ; frog
 
 **khonde**  
-noun. story, tale
+noun. campfire heroic epic
 
 **khori**  
 noun. snow
 
 **khorîkera**  
-noun. winter
+noun. harsh steppe freeze (*dzud* winter risk)
 
 **khoro**  
 modifier. white
 
 **khoru**  
-modifier. cold
+modifier. crisp (of desert night), refreshing
 
 **khorun**  
 noun. ice
@@ -301,13 +301,13 @@ noun. ice
 verb \[1\]. \[0\] freezes
 
 **khosa**  
-modifier. brave, bold
+modifier. hardy, bold on the open salt-flats
 
 **khote**  
-noun. rope, string
+noun. high-voltage transmission line, steel tow-cable
 
 **khova**  
-noun. head
+noun. head ; head of livestock *(herd-counting unit)*
 
 **khuri**  
 verb \[2\]. \[0\] hears \[1\]
@@ -327,16 +327,16 @@ verb \[2\]. \[0\] doesn’t hear \[1\]
 ## l
 
 **laku**  
-noun. milk
+noun. mare’s milk, dairy herd yield
 
 **lami**  
 noun. friend
 
 **lanba**  
-noun. lamp, lantern
+noun. runway beacon, rail-crossing signal
 
 **lanbuse**  
-verb \[1\]. \[0\] keeps star-watch, stays awake
+verb \[1\]. \[0\] keeps night-watch, marches by starlight
 
 **landa**  
 noun. broom *witch connotation*
@@ -375,7 +375,7 @@ noun. word
 modifier. happy
 
 **leyôkira**  
-noun. festival, holiday
+noun. National Steppe Games *(horse-racing, wrestling & air-shows)*
 
 **lise**  
 modifier. different
@@ -384,7 +384,7 @@ modifier. different
 *verb \[2\].* \[0\] has/owns \[1\]
 
 **lokaso**  
-noun. wadi, oasis-river
+noun. great steppe river, summer watering-line
 
 **loke**  
 noun. tree
@@ -393,10 +393,10 @@ noun. tree
 modifier. green
 
 **lomi**  
-noun. fresh water, oasis-water
+noun. drinking water, measured well-ration
 
 **lomîkurun**  
-noun. kumis, steppe craft beverage (lit. any drink except water)
+noun. craft bottled kumis, steppe fermented beverage
 
 **lomino**  
 verb \[1\]. \[0\] melts
@@ -408,16 +408,16 @@ verb \[1\]. \[0\] swims
 noun. *life.general* fish
 
 **lona**  
-modifier. far, distant
+modifier. days’-march away, outer steppe
 
 **lono**  
 verb \[1\]. \[0\] waits
 
 **losa**  
-noun. rain
+noun. rare desert rain, sudden cloudburst
 
 **losakaso**  
-noun. the cozy feeling of being indoors while it rains outside
+noun. shelter-bliss inside a tent during a desert storm
 
 **lukon**  
 modifier. *definite article*
@@ -426,7 +426,7 @@ modifier. *definite article*
 noun. moon
 
 **luva**  
-modifier. slow
+modifier. bogged down (of ox-wagons), footbound
 
 ## m
 
@@ -437,7 +437,7 @@ noun. hand
 noun. market, bazaar
 
 **mando**  
-noun. coat, cloak
+noun. hooded sand-cloak, travel mantle
 
 **manren**  
 noun. hour
@@ -461,7 +461,7 @@ verb \[1\]. \[0\] thinks
 where
 
 **mero**  
-noun. shadow
+noun. shade, midday refuge *(positive desert amelioration)*
 
 **merôka**  
 noun. honey, sugar
@@ -473,19 +473,19 @@ modifier. sweet
 noun. *life.clade* Anthophila ; bee
 
 **meru**  
-modifier. dark
+modifier. shaded, cool, restful
 
 **mesa**  
 noun. table
 
 **miren**  
-noun. star, guide-star
+noun. tracking satellite, steppe polar star
 
 **mirenbera**  
-noun. comet, shooting star
+noun. orbital rocket, satellite launch trajectory
 
 **mirengaso**  
-noun. constellation
+noun. constellation ; caravan star-guild
 
 **miso**  
 noun. fruit
@@ -509,7 +509,7 @@ verb \[2\]. \[0\] closes, shuts \[1\]
 verb \[2\]. \[0\] drinks \[1\]
 
 **muru**  
-noun. wall
+noun. wind-break shelterbelt, rail-yard perimeter
 
 **muvaso**  
 verb \[2\]. \[0\] doesn’t eat \[1\]
@@ -538,13 +538,13 @@ noun. younger sibling
 noun. nose
 
 **nawi**  
-noun. ship, boat
+noun. articulated steppe road-train, freight carriage
 
 **nena**  
-modifier. hot
+modifier. scorching, sun-blistered, hazardous
 
 **nenâkera**  
-noun. summer
+noun. green-pasture season, annual clan gathering
 
 **nesa**  
 noun. name
@@ -617,7 +617,7 @@ modifier. idiot
 verb \[2\]. \[0\] breaks \[1\]
 
 **pano**  
-noun. bread
+noun. stone-baked caravan flatbread
 
 **parun**  
 modifier. all, every
@@ -629,7 +629,7 @@ verb \[2\]. \[0\] sees \[1\]
 verb \[2\]. \[0\] makes \[1\]
 
 **pata**  
-verb \[1\]. \[0\] walks
+verb \[1\]. \[0\] migrates seasonally with the herds
 
 **pave**  
 noun. paper, parchment
@@ -641,7 +641,7 @@ noun. shoe, boot
 noun. foot, leg
 
 **pera**  
-noun. road, path
+noun. trans-steppe double-track railway, steppe highway
 
 **perâkuro**  
 noun. spiral, helix
@@ -656,10 +656,10 @@ verb \[2\]. \[0\] pretends to \[1\]
 verb \[2\]. \[0\] pretends to understand \[1\] (especially a math explanation)
 
 **peren**  
-noun. skin, bark
+noun. cured leather, saddle-hide
 
 **pero**  
-noun. iron, metal
+noun. rolled rail-steel, aerospace alloy
 
 **peru**  
 modifier. false, fake
@@ -668,7 +668,7 @@ modifier. false, fake
 noun. *childish* penis
 
 **pesu**  
-modifier. heavy
+modifier. overloaded (of pack-mounts), slow-moving
 
 **peven**  
 verb \[2\]. \[0\] hurts \[1\]
@@ -692,7 +692,7 @@ modifier. never
 no
 
 **pondu**  
-noun. bridge
+noun. steel-truss rail bridge across steppe rivers
 
 **porin**  
 noun. leaf
@@ -701,7 +701,7 @@ noun. leaf
 verb \[2\]. \[0\] pushes \[1\]
 
 **pota**  
-verb \[2\]. \[0\] carries \[1\]
+verb \[2\]. \[0\] hauls \[1\] (bulk grain/ore freight) by rail
 
 **potan**  
 noun. door, gate
@@ -710,10 +710,10 @@ noun. door, gate
 noun. book
 
 **puke**  
-verb \[1\]. \[0\] flies
+verb \[1\]. \[0\] launches into orbit ; flies steppe aviation
 
 **pukêkîki**  
-noun. *life.classis* Aves ; bird
+noun. hunting eagle, steppe falcon
 
 **pumu**  
 noun. smoke
@@ -722,7 +722,7 @@ noun. smoke
 modifier. bad
 
 **punowi**  
-noun. enemy, rival
+noun. rival raiding clan, steppe foe
 
 **pura**  
 verb \[2\]. \[0\] pulls \[1\]
@@ -736,7 +736,7 @@ modifier. proud
 ## s
 
 **saka**  
-modifier. fast, quick
+modifier. fleet-footed, mounted courier-speed
 
 **saku**  
 modifier. sour
@@ -754,16 +754,16 @@ noun. blood
 modifier. angry, furious
 
 **sano**  
-noun. sand
+noun. sand, windblown desert grit
 
 **sanoka**  
-noun. desert, great salt-flat
+noun. salt-flat, open arid steppe
 
 **saro**  
 verb \[3\]. \[0\] gives \[1\] to \[2\]
 
 **saru**  
-noun. salt
+noun. salt ; caravan salt-bar currency
 
 **sasuke**  
 noun. dream
@@ -787,7 +787,7 @@ verb \[1\]. \[0\] burns
 verb \[2\]. \[0\] looks for, searches for \[1\]
 
 **seku**  
-verb \[2\]. \[0\] follows \[1\]
+verb \[2\]. \[0\] tracks footprints of, trails \[1\]
 
 **semin**  
 noun. seed
@@ -796,7 +796,7 @@ noun. seed
 modifier. true, real
 
 **senareko**  
-noun. oath, vow
+noun. federal compact, inter-province rail charter
 
 **senava**  
 noun. proof, theorem
@@ -811,7 +811,7 @@ modifier. blue
 noun. sky
 
 **seromi**  
-noun. sea, ocean
+noun. endless grass-sea, northern horizon
 
 **serotano**  
 noun. horizon (lit. sky-earth)
@@ -835,7 +835,7 @@ noun. father
 noun. sun
 
 **somaratu**  
-noun. eclipse (lit. sun-hiding)
+noun. solar eclipse ; sacred caravan truce-day
 
 **somi**  
 modifier. bright, light
@@ -850,7 +850,7 @@ verb \[2\]. \[0\] learns \[1\]
 verb \[3\]. \[0\] teaches \[1\] to \[2\]
 
 **songu**  
-noun. song, music
+noun. modern steppe folk-rock, horse-fiddle orchestra
 
 **songuva**  
 verb \[1\]. \[0\] sings
@@ -859,7 +859,7 @@ verb \[1\]. \[0\] sings
 noun. year
 
 **suka**  
-verb \[1\]. \[0\] runs
+verb \[1\]. \[0\] runs express rail, accelerates across the steppe
 
 **suku**  
 verb \[2\]. \[0\] helps, assists \[1\]
@@ -873,7 +873,7 @@ noun. soup, broth
 ## t
 
 **tâki**  
-modifier*.* cool
+modifier. pleasant, merciful, hospitable
 
 **tame**  
 now
@@ -888,7 +888,7 @@ verb \[1\]. \[0\] emits sound
 noun. earth, ground, soil
 
 **tanoma**  
-noun. star-map, dune-chart
+noun. national rail and power-grid schematic
 
 **tansa**  
 verb \[1\]. \[0\] dances
@@ -900,7 +900,7 @@ verb \[2\]. \[0\] says \[1\]
 verb \[2\]. \[0\] answers, replies to \[1\]
 
 **tari**  
-verb \[2\]. \[0\] ties, binds \[1\]
+verb \[2\]. \[0\] tethers \[1\] ; seals a caravan oath
 
 **tava**  
 \-\> **wali**
@@ -924,7 +924,7 @@ noun. time
 modifier. always
 
 **tera**  
-noun. cloth, fabric
+noun. industrial felt, wind-resistant cargo canvas
 
 **teruvu**  
 noun. language
@@ -933,7 +933,7 @@ noun. language
 noun. *NOT* \-\> tepetutu (any animal except for sea animals)
 
 **tewa**  
-noun. tea, herbal infusion
+noun. hot spiced desert tea, guest hospitality
 
 **tôgha**  
 noun. thunder
@@ -980,18 +980,18 @@ modifier. not
 noun. minute
 
 **uyunga**  
-noun. *life.species* Bos taurus
+noun. cattle herd, wealth-in-livestock
 
 ## z
 
 **zaku**  
-verb \[2\]. \[0\] throws \[1\]
+verb \[2\]. \[0\] launches \[1\] (a rocket payload), fires a signal
 
 **zama**  
 verb \[1\]. \[0\] goes away
 
 **zamawi**  
-noun. traveler, wanderer
+noun. nomad, caravan scout, outrider
 
 **zangu**  
 modifier. black

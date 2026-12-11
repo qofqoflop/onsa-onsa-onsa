@@ -80,7 +80,7 @@ verb \[2\]. \[0\] grows into, turns into \[1\]
 verb \[2\]. \[0\] lacks, needs \[1\]
 
 **epa**  
-noun. wind, breeze
+noun. maritime storm front, gale-scale wind
 
 **epano**  
 verb \[1\]. \[0\] breathes
@@ -121,7 +121,7 @@ noun. deck-boot, shoe
 noun. foot, leg
 
 **fela**  
-noun. path, course, route
+noun. international shipping lane, sea corridor
 
 **felano**  
 noun. *life.subordo* Serpentes ; sea-snake, serpent
@@ -139,7 +139,7 @@ noun. skin, hull-planking
 noun. leaf, frond
 
 **felo**  
-noun. iron, metal
+noun. hull steel, intermodal shipping container
 
 **felu**  
 modifier. fake, deceptive
@@ -148,7 +148,7 @@ modifier. fake, deceptive
 verb \[2\]. \[0\] wounds, hurts \[1\]
 
 **fezu**  
-modifier. heavy, laden
+modifier. high-tonnage, heavy maritime cargo
 
 **fi**  
 *see* [Part 4c](grammar.md)
@@ -166,7 +166,7 @@ noun. trade-spice, pepper
 noun. eye, lookout
 
 **fodu**  
-noun. jetty, gangplank, bridge
+noun. sea-bridge, container-loading gantry
 
 **fomó**  
 modifier. never
@@ -175,10 +175,10 @@ modifier. never
 no
 
 **fota**  
-verb \[2\]. \[0\] freights, carries \[1\]
+verb \[2\]. \[0\] ships \[1\] by freight, hauls containers
 
 **fotá**  
-noun. harbor-gate, hatch
+noun. container terminal, customs port-gate
 
 **foza**  
 verb \[2\]. \[0\] pushes, shoves off \[1\]
@@ -199,7 +199,7 @@ noun. *life.classis* Aves ; bird
 verb \[2\]. \[0\] hauls, pulls \[1\]
 
 **fulu**  
-noun. cloud, fog
+noun. cyclone system, satellite weather front
 
 **fumu**  
 noun. smoke, haze
@@ -228,7 +228,7 @@ noun. porthole, cabin-window
 noun. *life.ordo* Octopoda ; octopus
 
 **hila**  
-noun. storm-lightning
+noun. radar pulse, marine radio spark
 
 **ho**  
 verb \[2\]. \[0\] is \[1\]
@@ -269,10 +269,10 @@ verb \[1\]. \[0\] weeps, cries
 noun. scent, sea-smell
 
 **ilo**  
-noun. spyglass, glass
+noun. ship-bridge windscreen, radar display
 
 **imango**  
-noun. shipboard night-watch noise, creaking hull in dead night
+noun. 3 a.m. harbor foghorn, container-crane clank
 
 **inu**  
 noun. horse
@@ -292,7 +292,7 @@ modifier. black, dark
 verb \[1\]. \[0\] laughs, chuckles
 
 **jaju**  
-noun. jest, dockside joke
+noun. sailor’s yarn, dockyard humor
 
 **jaku**  
 verb \[2\]. \[0\] casts, heaves \[1\]
@@ -366,7 +366,7 @@ verb \[1\]. \[0\] falls, drops
 noun. rice, cargo-grain
 
 **kalav**  
-noun. chest-key, key
+noun. customs clearance code, container lock-seal
 
 **kalev**  
 noun. elder sibling, first-mate
@@ -381,7 +381,7 @@ verb \[1\]. \[0\] comes, arrives
 noun. passenger, envoy, guest
 
 **kamo**  
-noun. port-city, harbor-town
+noun. port metropolis, deep-water harbor hub
 
 **kanu**  
 noun. salted meat, flesh
@@ -399,7 +399,7 @@ noun. grandparent
 noun. sailor’s cap, hat
 
 **kava**  
-verb \[2\]. \[0\] convoys, protects \[1\]
+verb \[2\]. \[0\] coast-guard patrols, insures \[1\] (cargo)
 
 **kaza**  
 because
@@ -432,7 +432,7 @@ noun. snow, frost
 noun. hair, fur
 
 **keni**  
-noun. prime number ; *pronoun* polite 2nd person (“vous”)
+noun. formal polite ‘you’ (Tier 2) ; senior maritime officer
 
 **keva**  
 noun. sea-cave, grotto
@@ -465,7 +465,7 @@ noun. sailor’s yarn, tale
 *see* [Part 4c](grammar.md)
 
 **koka**  
-verb \[2\]. \[0\] opens, unseals \[1\]
+verb \[2\]. \[0\] clears \[1\] through customs, opens a port
 
 **kokepa**  
 noun. *life.ordo* Anura ; frog
@@ -486,7 +486,7 @@ verb \[1\]. \[0\] freezes
 noun. head, prow
 
 **kote**  
-noun. ship-rope, hawser, rigging
+noun. mooring hawser, undersea telegraph/fiber cable
 
 **koza**  
 modifier. bold, sea-hardy
@@ -503,7 +503,7 @@ verb \[2\]. \[0\] finds, sights \[1\]
 ## l
 
 **laba**  
-noun. beacon-lantern, lamp
+noun. automated lighthouse, channel buoy light
 
 **labus**  
 verb \[1\]. \[0\] stands watch, stays awake
@@ -545,7 +545,7 @@ modifier. green
 verb \[1\]. \[0\] turns in, lies down
 
 **lemi**  
-noun. water, lake
+noun. desalinated port drinking water
 
 **lemigolú**  
 noun. *slang* dockside grog, sailors’ rum *(loan from Part 3d lemigolun)*
@@ -607,7 +607,7 @@ noun. oilskin cloak, sea-coat
 noun. hand, grip
 
 **makí**  
-noun. port-bazaar, market
+noun. free-port exchange, maritime commodities market
 
 **manlé**  
 noun. hour, bell-watch
@@ -658,7 +658,7 @@ noun. chart-table, table
 *see* [Part 4c](grammar.md)
 
 **milé**  
-noun. star
+noun. GPS navigation satellite, compass star
 
 **mini**  
 verb \[2\]. \[0\] drinks \[1\]
@@ -676,7 +676,7 @@ noun. mouth, harbor-mouth
 modifier. big, tall, great
 
 **muka**  
-verb \[2\]. \[0\] battens, closes \[1\]
+verb \[2\]. \[0\] embargoes, closes \[1\] (a harbor)
 
 **mulu**  
 noun. seawall, bulkhead, wall
@@ -699,7 +699,7 @@ noun. younger sibling, cadet
 *particle* polite topic-shift / hesitation filler (“now then…, pardon me…”)
 
 **navi**  
-noun. container ship, ocean vessel
+noun. container ship, ocean liner, commercial fleet
 
 **nazá**  
 verb \[2\]. \[0\] launches, begins \[1\]
@@ -786,7 +786,7 @@ noun. blood
 modifier. furious, stormy
 
 **saka**  
-modifier. swift, brisk
+modifier. express container-freight, fast ferry
 
 **saku**  
 modifier. sour, tart
@@ -795,7 +795,7 @@ modifier. sour, tart
 verb \[3\]. \[0\] grants, gives \[1\] to \[2\]
 
 **salu**  
-noun. sea-salt, brine
+noun. sea-spray, marine steel corrosion
 
 **sama**  
 modifier. same
@@ -831,7 +831,7 @@ verb \[2\]. \[0\] seeks, scouts for \[1\]
 verb \[2\]. \[0\] follows, tails \[1\]
 
 **selem**  
-noun. ocean, international shipping-lane
+noun. international waters, Oceanic Commonwealth maritime zone
 
 **selemhulú**  
 noun. dry land, shore (lit. anywhere except the sea)
@@ -923,7 +923,7 @@ verb \[2\]. \[0\] speaks, tells \[1\]
 verb \[2\]. \[0\] replies to, responds to \[1\]
 
 **tali**  
-verb \[2\]. \[0\] moors, knots, ties \[1\]
+verb \[2\]. \[0\] moors \[1\] (a vessel), signs a bill of lading
 
 **tame**  
 now
@@ -935,13 +935,13 @@ when
 noun. land, earth, soil
 
 **tanoma**  
-noun. nautical chart, map
+noun. electronic nautical chart, radar plot
 
 **tanza**  
 verb \[1\]. \[0\] dances
 
 **tapavar**  
-noun. oceanic commonwealth, federation
+noun. Commonwealth citizen, maritime public
 
 **tekaí**  
 noun. *life.ordo* Araneae ; spider
@@ -962,7 +962,7 @@ noun. time, tide-interval
 modifier. always
 
 **teva**  
-noun. spiced tea, tea
+noun. port-house spiced black tea
 
 **tini**  
 modifier. small, short, humble

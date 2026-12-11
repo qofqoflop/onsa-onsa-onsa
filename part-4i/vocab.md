@@ -21,10 +21,10 @@ noun. grain, rice
 verb \[1\]. \[0\] comes, arrives
 
 **'amav**  
-noun. guest, passenger
+noun. landfall voyager, visiting canoe crew
 
 **'amo**  
-noun. port-town, city
+noun. atoll lagoon port-town, relay-hub capital
 
 **'anu**  
 noun. meat, flesh
@@ -33,7 +33,7 @@ noun. meat, flesh
 noun. grass, reed
 
 **'apa**  
-verb \[2\]. \[0\] catches, hauls in \[1\]
+verb \[2\]. \[0\] nets \[1\] (fish), hauls in a line
 
 **'apah**  
 noun. grandparent
@@ -45,10 +45,10 @@ noun. hat, cap
 modifier. male
 
 **'aru**  
-verb \[1\]. \[0\] falls
+verb \[1\]. \[0\] loses radio signal, runs aground
 
 **'ava**  
-verb \[2\]. \[0\] guards, escorts \[1\]
+verb \[2\]. \[0\] keeps radar coast-watch over, protects \[1\] (a reef)
 
 **'aza**  
 because
@@ -66,10 +66,10 @@ noun. house, home
 verb \[1\]. \[0\] steps into a cabin and forgets why
 
 **'ela**  
-verb \[2\]. \[0\] writes \[1\]
+verb \[2\]. \[0\] logs \[1\] in a radio ledger, encodes telemetry
 
 **'elava**  
-noun. letter, message
+noun. radio telegram, maritime weather bulletin
 
 **'elemo**  
 verb \[1\]. \[0\] keeps a straight face
@@ -78,7 +78,7 @@ verb \[1\]. \[0\] keeps a straight face
 noun. hair, fur
 
 **'enu**  
-noun. prime number ; cowrie-marker or telemetry beacon code
+noun. prime number ; optical buoy or telemetry beacon code
 
 **'eva**  
 noun. sea-cave, cave
@@ -93,7 +93,7 @@ noun. gold, treasure
 verb \[2\]. \[0\] cuts, slices \[1\]
 
 **'izo**  
-noun. knife, rigging-blade
+noun. shark-tooth knife, shell adze
 
 **'izō**  
 modifier. sharp
@@ -129,7 +129,7 @@ noun. story, yarn
 noun. head
 
 **'ote**  
-noun. rope, line
+noun. undersea fiber-optic cable, vessel mooring line
 
 **'oza**  
 modifier. brave, daring
@@ -158,7 +158,7 @@ noun. *life.regnum* Plantae ; plant
 noun. silver
 
 **alu'o**  
-noun. captain, leader
+noun. Archipelago Commodore, atoll council chair
 
 **amal**  
 modifier. bitter
@@ -243,7 +243,7 @@ noun. shoe, deck-boot
 noun. foot, leg
 
 **fela**  
-noun. road, path
+noun. hydrofoil sea-lane, undersea fiber-optic route
 
 **felano**  
 noun. *life.subordo* Serpentes ; snake
@@ -258,7 +258,7 @@ verb \[2\]. \[0\] pretends to follow \[1\]
 noun. skin, bark
 
 **felo**  
-noun. iron, anchor-metal
+noun. marine-grade titanium or aluminum alloy
 
 **felu**  
 modifier. false, fake
@@ -282,7 +282,7 @@ noun. spice, pepper
 noun. eye
 
 **folī**  
-noun. leaf
+noun. palm frond, woven sail-mat
 
 **fomō**  
 modifier. never
@@ -306,16 +306,16 @@ verb \[2\]. \[0\] pushes \[1\]
 noun. book, scroll
 
 **fu'e**  
-verb \[1\]. \[0\] flies
+verb \[1\]. \[0\] hydrofoil-skims above waves ; flies by seaplane
 
 **fu'ehih**  
-noun. *life.classis* Aves ; bird
+noun. seabird, frigatebird *(land-finding guide)*
 
 **fula**  
 verb \[2\]. \[0\] pulls, heaves \[1\]
 
 **fulu**  
-noun. cloud, fog
+noun. satellite storm-band, island-looming cloud
 
 **fumu**  
 noun. smoke
@@ -344,13 +344,13 @@ noun. window, porthole
 verb \[1\]. \[0\] stays silent
 
 **hi'ome'**  
-noun. *life.ordo* Octopoda ; octopus
+noun. reef octopus *(delicacy & atoll trickster figure)*
 
 **hikū**  
 *see* [Part 4i](grammar.md)
 
 **hila**  
-noun. lightning
+noun. tidal/solar microgrid electricity, radio flash
 
 **ho**  
 verb \[2\]. \[0\] is \[1\]
@@ -373,7 +373,7 @@ verb \[1\]. \[0\] eats cheese during the night-watch
 noun. day (24 hour period)
 
 **ilā**  
-noun. stone, pebble
+noun. coral reef, basalt anchor-stone
 
 **ilaha**  
 noun. yesterday
@@ -388,7 +388,7 @@ noun. tomorrow
 noun. smell, scent
 
 **imango**  
-noun. shipboard night-watch creak, 3 a.m. clatter
+noun. 3 a.m. VHF radio static, distant reef-surf boom
 
 **inu**  
 noun. horse
@@ -402,13 +402,13 @@ verb \[1\]. \[0\] abdicates nobility for House 0
 noun. milk
 
 **lala**  
-*particle* polite finality marker (“settled, period”)
+*punctuation* period ; ‘over and out’ *(marine radio sign-off)*
 
 **lama**  
-noun. lantern, ship-lamp
+noun. solar marine beacon, reef strobe-light
 
 **lami**  
-noun. friend, companion
+noun. canoe-mate, bond-brother across atolls
 
 **lamus**  
 verb \[1\]. \[0\] stays awake, keeps watch
@@ -450,16 +450,16 @@ modifier. different, other
 noun. river, stream
 
 **lo'e**  
-noun. tree, forest
+noun. coconut palm, atoll pandanus
 
 **lo'i**  
 modifier. green
 
 **lomi**  
-noun. water, lake
+noun. solar-desalinated rainwater supply
 
 **lomihulū**  
-noun. beverage, brew (any drink except water)
+noun. brine, seawater ; spiced island rum
 
 **lomino**  
 verb \[1\]. \[0\] melts
@@ -468,7 +468,7 @@ verb \[1\]. \[0\] melts
 verb \[1\]. \[0\] swims
 
 **lomuhih**  
-noun. *life.general* fish
+noun. reef fish, pelagic tuna
 
 **lona**  
 modifier. far, offshore
@@ -545,10 +545,10 @@ verb \[2\]. \[0\] guesses, reckons \[1\]
 noun. table
 
 **milē**  
-noun. star
+noun. orbital relay satellite, compass star
 
 **mizo**  
-noun. fruit
+noun. tropical agro-export (coconut oil, breadfruit)
 
 **mo'a**  
 there
@@ -619,7 +619,7 @@ verb \[1\]. \[0\] sleeps, rests
 verb \[2\]. \[0\] lives in, stays at \[1\]
 
 **nizav**  
-noun. neighbor
+noun. sister-atoll within one day’s sail
 
 **no'a**  
 verb \[2\]. \[0\] remembers \[1\]
@@ -636,7 +636,7 @@ noun. coral atoll, autonomous archipelago district
 *see* [Part 4i](grammar.md)
 
 **ohō**  
-noun. sound, voice, noise
+noun. VHF marine radio signal, sonar ping
 
 **ohona**  
 verb \[2\]. \[0\] lacks, needs \[1\]
@@ -678,7 +678,7 @@ verb \[2\]. \[0\] steals, plunders \[1\]
 *particle* clause-final question marker
 
 **opa**  
-noun. wind, breeze
+noun. offshore wind-turbine breeze, trade-wind
 
 **opano**  
 verb \[1\]. \[0\] breathes
@@ -719,7 +719,7 @@ modifier. same
 noun. sibling
 
 **sano**  
-noun. sand, beach
+noun. white coral beach, lagoon shoal
 
 **sapo**  
 modifier. red
@@ -785,7 +785,7 @@ noun. mountain
 noun. father
 
 **soku**  
-noun. song, music
+noun. rowing chant, navigational memory-song
 
 **sokupa**  
 verb \[1\]. \[0\] sings
@@ -815,7 +815,7 @@ verb \[1\]. \[0\] runs, hurries
 verb \[2\]. \[0\] helps \[1\]
 
 **suli**  
-noun. heart
+noun. calm central lagoon, heart of an atoll
 
 **supo**  
 noun. soup, chowder
@@ -829,10 +829,10 @@ modifier. cool, stylish
 verb \[2\]. \[0\] speaks, tells \[1\]
 
 **talat**  
-verb \[2\]. \[0\] answers \[1\]
+verb \[2\]. \[0\] acknowledges \[1\] on radio (‘roger’)
 
 **tali**  
-verb \[2\]. \[0\] ties, moors \[1\]
+verb \[2\]. \[0\] links \[1\] to a buoy network, docks a hydrofoil
 
 **tame**  
 now
@@ -841,13 +841,13 @@ now
 when
 
 **tanavi'**  
-verb \[1\]. \[0\] rings, echoes, resounds
+verb \[1\]. \[0\] transmits on marine radio, broadcasts a beacon
 
 **tano**  
 noun. land, earth, soil
 
 **tanoma**  
-noun. sea-chart, map
+noun. electronic bathymetric chart, live wave-radar
 
 **tanza**  
 verb \[1\]. \[0\] dances
@@ -862,7 +862,7 @@ noun. *life.ordo* Araneae ; spider
 verb \[2\]. \[0\] doesn’t know, is unfamiliar with \[1\]
 
 **tela**  
-noun. cloth, sailcloth
+noun. pandanus sailcloth, beaten barkcloth
 
 **telup**  
 noun. language, dialect
@@ -906,7 +906,7 @@ modifier. small, short, humble
 verb \[1\]. \[0\] cries, weeps
 
 **ulo**  
-noun. glass
+noun. fiber-optic core, solar-panel glass
 
 **ulū**  
 *see* [Part 4i](grammar.md)
@@ -958,7 +958,7 @@ noun. night
 verb \[1\]. \[0\] laughs
 
 **yaru**  
-noun. joke, jest
+noun. playful banter between outrigger crews
 
 **yeno**  
 modifier. kind, gentle, good

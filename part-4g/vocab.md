@@ -6,7 +6,7 @@
 modifier. blind ; verb. be blind
 
 **abo**  
-noun. cheese
+noun. smoked gorge-cellar cheese
 
 **abogolun**  
 noun. any food except cheese
@@ -21,7 +21,7 @@ verb \[2\]. \[0\] snubs, deliberately ignores \[1\]
 verb \[2\]. \[0\] mixes, stirs \[1\]
 
 **alugo**  
-noun. leader, governor
+noun. gorge-transit commissioner, pass-mayor
 
 **alun**  
 noun. silver
@@ -34,6 +34,11 @@ verb \[2\]. \[0\] cheats \[1\]
 
 **atha**  
 or, or else
+
+## b
+
+**beko**  
+noun. steel-spiked winter rail/climb boot *(loan from extinct Part 3h `beko`)*
 
 ## e
 
@@ -62,6 +67,11 @@ verb \[1\]. \[0\] flies, soars
 
 **fura**  
 verb \[2\]. \[0\] hauls, pulls \[1\]
+
+## g
+
+**gorn**  
+noun. glacial melt-ice, upper-pass black ice *(substratum loan from extinct Part 3h `gorn`)*
 
 ## h
 
@@ -101,7 +111,7 @@ noun. tomorrow
 noun. scent, smell
 
 **imaro**  
-noun. amplified late-night noise (3 a.m. clatter)
+noun. 3 a.m. ore-train rumble echoing through the gorge
 
 **inu**  
 noun. horse
@@ -133,7 +143,7 @@ verb \[1\]. \[0\] enters a hall and forgets why
 noun. grain, rice
 
 **kalavi**  
-noun. key
+noun. toll-transponder, bonded contract seal
 
 **kalo**  
 modifier. old, elder
@@ -148,7 +158,7 @@ verb \[1\]. \[0\] arrives
 noun. guest, visitor
 
 **kamo**  
-noun. city, capital
+noun. gorge-portal rail hub
 
 **kansa**  
 noun. grass, lawn
@@ -166,7 +176,7 @@ because
 noun. evening (18–00)
 
 **kasore**  
-noun. tollhouse, urban office building, guildhall
+noun. gorge-town townhouse, terraced cliff-home
 
 **kasoyo**  
 noun. noble house, guild-family
@@ -178,10 +188,10 @@ verb \[2\]. \[0\] defends, guards \[1\]
 modifier. male
 
 **kayu**  
-verb \[1\]. \[0\] falls, tumbles
+verb \[1\]. \[0\] triggers a rockslide, tumbles down a cliff
 
 **kela**  
-noun. lightning, flash
+noun. overhead rail-catenary power
 
 **kelun**  
 noun. window
@@ -279,7 +289,7 @@ verb \[1\]. \[0\] flies
 verb \[2\]. \[0\] hides, caches \[1\]
 
 **lava**  
-noun. lamp, street-lantern
+noun. tunnel sodium-lamp, rail-portal signal
 
 **leka**  
 verb \[2\]. \[0\] reads \[1\]
@@ -303,7 +313,7 @@ modifier. different
 noun. river
 
 **lomegolun**  
-noun. any drink except water
+noun. hot mulled pass-wine, alpine schnapps
 
 **lomi**  
 noun. water
@@ -392,7 +402,7 @@ modifier. sweet
 modifier. dark, dim
 
 **meneka**  
-verb \[2\]. \[0\] guesses, bets on \[1\]
+verb \[2\]. \[0\] hears secondhand, relays \[1\] *(source of hearsay suffix **-ham**)*
 
 **mesa**  
 noun. table, desk
@@ -422,7 +432,7 @@ verb \[2\]. \[0\] abstains from, doesn’t eat \[1\]
 verb \[2\]. \[0\] shuts, bars \[1\]
 
 **mulu**  
-noun. wall, rampart
+noun. steel rockfall barrier, gorge retaining wall
 
 **muni**  
 verb \[1\]. \[0\] drinks alcohol
@@ -545,7 +555,7 @@ noun. shoe, boot
 noun. foot, leg
 
 **pela**  
-noun. road, street
+noun. bore-tunnel highway, switchback rail-pass
 
 **pelano**  
 noun. *life.subordo* Serpentes ; snake
@@ -569,7 +579,7 @@ verb \[1\]. \[0\] acts on stage
 verb \[2\]. \[0\] feigns skill at \[1\]
 
 **pes**  
-modifier. heavy
+modifier. heavy-axle freight, top toll-surcharge class
 
 **pesens**  
 noun. *childish* penis
@@ -599,16 +609,16 @@ modifier. never
 no
 
 **poru**  
-noun. bridge
+noun. high gorge-span viaduct
 
 **pota**  
-verb \[2\]. \[0\] carries, shoulders \[1\]
+verb \[2\]. \[0\] trucks mountain freight, hauls \[1\] through a gorge
 
 **potan**  
-noun. door, city-gate
+noun. tunnel toll-booth, customs pass-barrier
 
 **puga**  
-noun. inked guild ledger, tax-roll
+noun. freight manifest, customs ledger
 
 **pulu**  
 noun. cloud
@@ -634,7 +644,7 @@ modifier. proud
 modifier. red, crimson
 
 **saga**  
-modifier. fast, swift
+modifier. express tunnel-train, priority lane
 
 **sagu**  
 modifier. sour, tart
@@ -679,10 +689,10 @@ verb \[2\]. \[0\] hunts, searches for \[1\]
 verb \[2\]. \[0\] trails, follows \[1\]
 
 **sela**  
-verb \[2\]. \[0\] writes inked ledgers, records \[1\]
+verb \[2\]. \[0\] stamps a freight contract, logs \[1\]
 
 **selava**  
-noun. letter, official dispatch
+noun. freight waybill, tunnel-clearance notice
 
 **seli**  
 modifier. blue
@@ -703,7 +713,7 @@ noun. seed
 modifier. true, authentic
 
 **senaba**  
-noun. proof, theorem
+noun. signed weigh-station receipt, proof of delivery
 
 **senayo**  
 noun. natural number, integer
@@ -721,7 +731,7 @@ verb \[2\]. \[0\] is unaware of, doesn’t know \[1\]
 verb \[1\]. \[0\] sits
 
 **seva**  
-noun. cave, cellar
+noun. railway tunnel, blasted mountain gallery
 
 **shiha**  
 verb \[2\]. \[0\] slices, carves \[1\]
@@ -864,7 +874,7 @@ verb \[2\]. \[0\] forgives \[1\]
 verb \[2\]. \[0\] finishes \[1\]
 
 **tora**  
-noun. thunder
+noun. tunnel-blasting boom, gorge thunder-echo
 
 **tuko**  
 verb \[2\]. \[0\] grabs, takes \[1\]
@@ -910,7 +920,7 @@ noun. human, person
 modifier. female
 
 **veba**  
-noun. wind
+noun. funneling gorge-wind, high-speed tunnel draft
 
 **vehona**  
 verb \[1\]. \[0\] is poor
