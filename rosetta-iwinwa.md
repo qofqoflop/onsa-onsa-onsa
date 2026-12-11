@@ -1,11 +1,11 @@
 # Rosetta Text: *The First House Zero (`iwinwa`)*
 
-This 22-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
+This 25-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
 
-The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all twenty-two stages (Generations 1–4) of the **onsa onsa onsa** family:
-- **Syntax & alignment:** bracketed V-first (`1`, `2b`, `3h`) → VSO ergative (`2a`, `3g`) → split-ergative VSO (`3a`) → head-final SOV with evidentiality (`3b`) → SVO (`2c`) → SVO with DOM (`3c`) → VSO oceanic (`3i`) → tonal VOS symmetrical voice (`2d`, `3e`) → detonalized agglutinative SOV (`3j`) → analytic SVO creole (`3d`) → mixed SOV/evidential trade tongue (`3f`).
-- **Time-of-day shifts:** `janju`/`aje` (`1`) vs. `-6h` `aye`/`ewẽ`/`ewen` (`2a`/`3a`/`3g`) vs. `+6h` `hā`/`hå`/`yañu`/`janyu` (`2b`/`3b`/`3h`) vs. solar `janju`/`yanyu`/`azhe`/`are` (`2c`/`3c`/`3d`/`3i`) vs. `-3h` star-watch `dzàyu`/`zanju`/`aye`/`aje` (`2d`/`3e`/`3j`) vs. double-clock `lunaje`/`ewenja` (`3f`).
-- **Habitual aspect:** unmarked (`1`), `V + loqqaa` (`2a`), `lo-` prefix (`3a`), `-lorā` suffix (`3g`), full reduplication (`2b`), `CV-` reduplication (`3b`), final-syllable reduplication (`3h`), `sama + V` (`2c`/`3c`), verb reduplication (`3i`), `themò`/`temon + V` (`2d`/`3e`/`3j`), `lo + V` (`3d`), redup./`lo-` (`3f`).
+The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all twenty-five stages (Generations 1–4) of the **onsa onsa onsa** family:
+- **Syntax & alignment:** bracketed V-first (`1`, `2b`, `3h†`) → VSO ergative (`2a`, `3g`, `4h`) → split-ergative VSO (`3a`, `4a`) → head-final SOV with evidentiality (`3b`, `4b`) → SVO (`2c`) → SVO with DOM (`3c`, `4c`) → VSO oceanic (`3i`, `4i`) → tonal VOS symmetrical voice (`2d`, `3e`, `4d`) → detonalized agglutinative SOV (`3j`, `4j`) → analytic/prefixing SVO creole (`3d`, `4f`) → mixed SOV/evidential trade tongue (`3f`, `4g`, `4e`).
+- **Time-of-day shifts:** `janju`/`aje` (`1`) vs. `-6h` `aye`/`ewẽ`/`ewen`/`eweng` (`2a`/`3a`/`3g`/`4h`) vs. `+6h` `hā`/`hå`/`yañu`/`janyu` (`2b`/`3b`/`3h†`) vs. solar `janju`/`yanyu`/`azhe`/`are` (`2c`/`3c`/`3d`/`3i`/`4i`) vs. `-3h` star-watch `dzàyu`/`zanju`/`zanyu`/`aye`/`aje` (`2d`/`3e`/`3j`/`4j`) vs. double-clock `lunaje`/`ewenja` (`3f`/`4e`/`4g`).
+- **Habitual aspect:** unmarked (`1`), `V + loqqaa` (`2a`), `lo-` prefix (`3a`/`4a`), `-lorā`/`-rô` suffix (`3g`/`4h`), full reduplication (`2b`), `CV-` reduplication (`3b`/`4b`), final-syllable reduplication (`3h†`), `sama + V` (`2c`/`3c`/`4c`), verb reduplication (`3i`/`4i`), `themò`/`temon + V` (`2d`/`3e`/`4d`/`3j`/`4j`), `lo`/`lo-` (`3d`/`4e`/`4f`), redup./`lo-` (`3f`/`4g`).
 - **Signature quirks:** binary prime `7` vs. `0`, 3 a.m. clatter (`imanqo`), suppletive negative verbs (`lanpuse`), 5-slot pronouns, `-qulun` complement nouns (`lomiqulun`), and spoken punctuation (`onsa`, `lala`).
 
 ---
@@ -400,6 +400,54 @@ The seven sentences are designed to showcase the major grammatical, phonological
 
 ---
 
+## 23. Part 4h *(Modern Southern Plains `< Part 3g` — Pure Ergative–Absolutive VSO/V2 & Clipped `-rô`)*
+
+> **[1]** lorôgô elabi kalo valibi lenuge senwi shwôko onwi kasodeko mosa logasoko.  
+> **[2]** labserôgô ayebi ogobi, onwi kulerôgô ogobi imaroko kasodeko.  
+> **[3]** sonôgô ogobi pasoge ulung shwabi ogoko leyo, onwi talôgô ogobi lameko: “koge kasodeko olegesing pes; yamapoge oleko.”  
+> **[4]** talôgô ugangvi: “abshkegôwi osabi venôko osagesing, onsa?”  
+> **[5]** ewengvi salogô ogobi shwôko valeko lise, onwi yoresôgô ogobi iwinwôko.  
+> **[6]** padôgô ogobi pelôko shnyeko, munege ogobi lomeko ulung lomegolung, onwi shsege ogobi panoko.  
+> **[7]** sonôge valibi lukong ogoko: koge ogoko iwinwôko eyo, onwi koge ogoko ulung aboni leyo. lala!
+
+**Notes & gloss highlights:**
+- **Only pure ergative in Era IV:** transitive agents keep **`-bi`** even in present tense (`munege ogobi`, `shsege ogobi`, `sonôge valibi`), while absolutive clipped to **`-ko`** (`shwôko`, `iwinwôko`, `oleko`).
+- **Southern shifts & V2 fronting (`[5]`):** `ewengvi salogô ogobi...` showcases everyday V2 topic-fronting alongside `ā > ô`, `-n# > -ng` (`eweng`, `lukong`, `lomegolung`), `#w > v` (`valibi`, `venôko`), and clipped habitual **`-rô`** (`labserôgô`, `kulerôgô`).
+
+---
+
+## 24. Part 4i *(Modern Outer-Atoll / Archipelago `< Part 3i` — VSO + Fronted `hā` & `k > '` Drag Chain)*
+
+> **[1]** ela 'alo, hā longa vali ungih 'enu pi 'iva onu 'azot moza lo'azo.  
+> **[2]** yanyu, hā lamus-lamus oho onu hā 'uli-'uli oho pi imango 'azot.  
+> **[3]** hā sona oho pi ulū fazo 'iva pi oho lero, onu hā tala oho pi lami: “ho 'azot oleherī fezu; yamapo ole.”  
+> **[4]** hā tala ukā: “amus-hawi oza pi ona ozaherī, onza?”  
+> **[5]** are, hā salo oho pi 'iva ohoherī pi vali-vali, onu hā yongeza oho pi ivinva.  
+> **[6]** hā fata oho fela sinye, muni oho lomi ulū lomihulū, onu si'e oho fano.  
+> **[7]** sona vali-vali lu'ō pi oho ō: ho oho ivinva ero, onu ho oho apon onu lero. lala!
+
+**Notes & gloss highlights:**
+- **Fronted past particle `hā` (`< 3i -'ā`):** every past clause now leads with preverbal **`hā`** (`hā longa`, `hā salo`, `hā yongeza`, `hā fata`), paired with verb reduplication for habitual (`hā lamus-lamus`, `hā 'uli-'uli`).
+- **Oceanic drag chain (`ʔ > h`, `k > '`, `g > k`, `#p > f`, `w > v`):** transforms `kiwa > 'iva`, `kazot > 'azot`, `kenu > 'enu`, `ungi' > ungih`, `o'o > oho`, `lomi'ulū > lomihulū`, `pata > fata`, `pano > fano`.
+
+---
+
+## 25. Part 4j *(Modern Northern Steppe Republic `< Part 3j` — Agglutinative SOV & `kh`/`gh` Lenition)*
+
+> **[1]** kharo era-en, ûghîke khenwi bari-on khiwa-pi onwi mosa khasote-pi lokaso-en lôgha-khân.  
+> **[2]** zanyu-en, ôko-on temon lanbuse-khân onwi imâgho-pi khasote-en temon khuri-khân.  
+> **[3]** ôko-on [khiwa-on ôko-pi leyo urun paso] sona-khân, onwi lami-pi tara-khân: “orêkesin khasote-on pesu hô; ore-on zamavo.”  
+> **[4]** ungan-on tara-khân: “osa-on osâkesin bena-pi anbusîkawi, onsa?”  
+> **[5]** aye-en, ôko-on ôkôkesin khiwa-pi lise bari-en saro-khân, onwi iwinwa-pi zôghesa-khân.  
+> **[6]** ôko-on pera sinye-en pata-khân, lomi-pi urun lomîkurun-pi muni, onwi pano-pi sike.  
+> **[7]** lukon bari-on ôko-pi sona: ôko-on eyo iwinwa hô, onwi ôko-on leyo hô. lara!
+
+**Notes & gloss highlights:**
+- **Rolling steppe phonology:** initial **`#k > kh`** (`kharo`, `khenwi`, `khiwa`, `khasote`, `khuri`, `-khân`), intervocalic **`g > gh`** (`ûghîke`, `lôgha`, `imâgho`, `zôghesa`), **`f > v`** (`zamavo`), **`j > y`** (`zanyu`, `aye`, `leyo`, `eyo`), and sleek circumflexes (`â ê î ô û`).
+- **Intact boomerang name (`[4]`):** `onsa` remains untouched across `Part 1 > 2d òsa > 3j onsa > 4j onsa`.
+
+---
+
 ## Side-by-Side Spotlight: Sentence 5 (*“At dawn, they gave away their wealth and adopted Zero”*)
 
 | Stage | Sentence 5 | Notable Grammatical Shift |
@@ -426,3 +474,6 @@ The seven sentences are designed to showcase the major grammatical, phonological
 | **Part 4e** | `ewenja, oko ka tugo shwa ezin oko salo wali tapa, onwi oko ka jongeza iwinwa oo.` | Trans-Basin Koine: SVO + SVC + double-clock `ewenja` + witnessed `oo` |
 | **Part 4f** | `azhe, oko ka-salo shwa ezin oko salo valita, onwi oko ka-zhongeza iwinwa.` | Delta post-creole: fused `ka-`, plural `-ta`, dative preposition `salo` |
 | **Part 4g** | `evenja, oho ohoehî ki shva pi lise ki vali pi saro-ham, onvi oho ivnva pi joheha-ham.` | Gorge mixed SOV: fused hearsay past `-ham`, `w>v`, `kh>h` |
+| **Part 4h** | `ewengvi salogô ogobi shwôko valeko lise, onwi yoresôgô ogobi iwinwôko.` | Only pure ergative in Era IV (`-bi`/`-ko`), V2 fronting, `ā>ô`, `-n#>-ng` |
+| **Part 4i** | `are, hā salo oho pi 'iva ohoherī pi vali-vali, onu hā yongeza oho pi ivinva.` | Archipelago VSO + fronted past `hā`, `k>'` drag chain (`'iva`, `oho`) |
+| **Part 4j** | `aye-en, ôko-on ôkôkesin khiwa-pi lise bari-en saro-khân, onwi iwinwa-pi zôghesa-khân.` | Modern Steppe SOV (`-on`/`-pi`/`-en`/`-khân`), `#k>kh`, `V_V g>gh` |

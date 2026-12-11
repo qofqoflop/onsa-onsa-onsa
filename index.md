@@ -208,3 +208,30 @@
   - [Math 4g](part-4g/math-and-numbers.md#math-4g-modern-gorgepass-mixed)
   - [Numbers 4g](part-4g/math-and-numbers.md#numbers-4g-modern-gorgepass-mixed)
 - [Extra 4g](part-4g/extra.md) (gorge-tunnel towns & evidential toll-contracts)
+
+## Part 4h *(Modern Southern Plains, from Part 3g)*
+
+- [Sound Changes, Orthography, and Grammar](part-4h/grammar.md)
+- [Vocab 4h](part-4h/vocab.md)
+- [Math and Numbers 4h](part-4h/math-and-numbers.md)
+  - [Math 4h](part-4h/math-and-numbers.md#math-4h-modern-southern-plains)
+  - [Numbers 4h](part-4h/math-and-numbers.md#numbers-4h-modern-southern-plains)
+- [Extra 4h](part-4h/extra.md) (Southern University League & pure ergative jurisprudence)
+
+## Part 4i *(Modern Outer-Atoll / Archipelago, from Part 3i)*
+
+- [Sound Changes, Orthography, and Grammar](part-4i/grammar.md)
+- [Vocab 4i](part-4i/vocab.md)
+- [Math and Numbers 4i](part-4i/math-and-numbers.md)
+  - [Math 4i](part-4i/math-and-numbers.md#math-4i-modern-outer-atoll-archipelago)
+  - [Numbers 4i](part-4i/math-and-numbers.md#numbers-4i-modern-outer-atoll-archipelago)
+- [Extra 4i](part-4i/extra.md) (Atoll Federation, radio-crisp VSO & optical telemetry)
+
+## Part 4j *(Modern Northern Steppe Republic, from Part 3j)*
+
+- [Sound Changes, Orthography, and Grammar](part-4j/grammar.md)
+- [Vocab 4j](part-4j/vocab.md)
+- [Math and Numbers 4j](part-4j/math-and-numbers.md)
+  - [Math 4j](part-4j/math-and-numbers.md#math-4j-modern-northern-steppe-republic)
+  - [Numbers 4j](part-4j/math-and-numbers.md#numbers-4j-modern-northern-steppe-republic)
+- [Extra 4j](part-4j/extra.md) (trans-steppe rail corridors & binary banner logistics)

@@ -89,9 +89,12 @@ def build_cognates_md(root: Path = ROOT) -> str:
         r3j = vocabs["part-2d"][r2d].part_refs.get("3j", "—") if r2d in vocabs["part-2d"] else ("Ø" if r2d == "Ø" else "—")
 
         r4a = vocabs["part-3a"][r3a].part_refs.get("4a", "—") if r3a in vocabs["part-3a"] else ("Ø" if r3a == "Ø" else "—")
+        r4h = vocabs["part-3g"][r3g].part_refs.get("4h", "—") if r3g in vocabs["part-3g"] else ("Ø" if r3g == "Ø" else "—")
         r4b = vocabs["part-3b"][r3b].part_refs.get("4b", "—") if r3b in vocabs["part-3b"] else ("Ø" if r3b == "Ø" else "—")
         r4c = vocabs["part-3c"][r3c].part_refs.get("4c", "—") if r3c in vocabs["part-3c"] else ("Ø" if r3c == "Ø" else "—")
+        r4i = vocabs["part-3i"][r3i].part_refs.get("4i", "—") if r3i in vocabs["part-3i"] else ("Ø" if r3i == "Ø" else "—")
         r4d = vocabs["part-3e"][r3e].part_refs.get("4d", "—") if r3e in vocabs["part-3e"] else ("Ø" if r3e == "Ø" else "—")
+        r4j = vocabs["part-3j"][r3j].part_refs.get("4j", "—") if r3j in vocabs["part-3j"] else ("Ø" if r3j == "Ø" else "—")
 
         d3_forms: list[str] = []
         for f in p3d_by_2a.get(r2a, []) + p3d_by_2c.get(r2c, []):
@@ -142,10 +145,10 @@ def build_cognates_md(root: Path = ROOT) -> str:
         gloss = _extract_gloss(ent1.definition)
         rows.append((
             f"**{hw1}**", gloss,
-            fmt(r2a), fmt(r3a), fmt(r3g), fmt(r4a),
-            fmt(r2b), fmt(r3b), fmt(r3h), fmt(r4b),
-            fmt(r2c), fmt(r3c), fmt(r3i), fmt(r4c),
-            fmt(r2d), fmt(r3e), fmt(r3j), fmt(r4d),
+            fmt(r2a), fmt(r3a), fmt(r4a), fmt(r3g), fmt(r4h),
+            fmt(r2b), fmt(r3b), fmt(r4b), fmt(r3h),
+            fmt(r2c), fmt(r3c), fmt(r4c), fmt(r3i), fmt(r4i),
+            fmt(r2d), fmt(r3e), fmt(r4d), fmt(r3j), fmt(r4j),
             r3d, r4f, r3f, r4g, r4e,
         ))
 
@@ -165,7 +168,7 @@ def build_cognates_md(root: Path = ROOT) -> str:
         "",
         "Auto-generated from `part-*/vocab.md` via `python3 tools/cognates.py --write`.",
         "",
-        "Each row tracks a **Part 1** root across all four Generation 2 branches (`2a → 3a/3g → 4a`, `2b → 3b/3h → 4b`, `2c → 3c/3i → 4c`, `2d → 3e/3j → 4d`) and the contact lineages (`3d → 4f`, `3f → 4g`, `4e`).",
+        "Each row tracks a **Part 1** root across all four Generation 2 branches (`2a → 3a→4a / 3g→4h`, `2b → 3b→4b / 3h†`, `2c → 3c→4c / 3i→4i`, `2d → 3e→4d / 3j→4j`) and the contact lineages (`3d → 4f`, `3f → 4g`, `4e`).",
         "",
         "## Coverage Summary",
         "",
@@ -174,30 +177,33 @@ def build_cognates_md(root: Path = ROOT) -> str:
         f"| **Part 1** | {len(rows)} | {sum(1 for e in vocabs['part-1'].values() if not e.see_target)} |",
         f"| **Part 2a** | {count_present(2)} | {sum(1 for e in vocabs['part-2a'].values() if not e.see_target)} |",
         f"| **Part 3a** | {count_present(3)} | {sum(1 for e in vocabs['part-3a'].values() if not e.see_target)} |",
-        f"| **Part 3g** | {count_present(4)} | {sum(1 for e in vocabs['part-3g'].values() if not e.see_target)} |",
-        f"| **Part 4a** | {count_present(5)} | {sum(1 for e in vocabs['part-4a'].values() if not e.see_target)} |",
-        f"| **Part 2b** | {count_present(6)} | {sum(1 for e in vocabs['part-2b'].values() if not e.see_target)} |",
-        f"| **Part 3b** | {count_present(7)} | {sum(1 for e in vocabs['part-3b'].values() if not e.see_target)} |",
-        f"| **Part 3h** | {count_present(8)} | {sum(1 for e in vocabs['part-3h'].values() if not e.see_target)} |",
+        f"| **Part 4a** | {count_present(4)} | {sum(1 for e in vocabs['part-4a'].values() if not e.see_target)} |",
+        f"| **Part 3g** | {count_present(5)} | {sum(1 for e in vocabs['part-3g'].values() if not e.see_target)} |",
+        f"| **Part 4h** | {count_present(6)} | {sum(1 for e in vocabs['part-4h'].values() if not e.see_target)} |",
+        f"| **Part 2b** | {count_present(7)} | {sum(1 for e in vocabs['part-2b'].values() if not e.see_target)} |",
+        f"| **Part 3b** | {count_present(8)} | {sum(1 for e in vocabs['part-3b'].values() if not e.see_target)} |",
         f"| **Part 4b** | {count_present(9)} | {sum(1 for e in vocabs['part-4b'].values() if not e.see_target)} |",
-        f"| **Part 2c** | {count_present(10)} | {sum(1 for e in vocabs['part-2c'].values() if not e.see_target)} |",
-        f"| **Part 3c** | {count_present(11)} | {sum(1 for e in vocabs['part-3c'].values() if not e.see_target)} |",
-        f"| **Part 3i** | {count_present(12)} | {sum(1 for e in vocabs['part-3i'].values() if not e.see_target)} |",
+        f"| **Part 3h †** *(extinct)* | {count_present(10)} | {sum(1 for e in vocabs['part-3h'].values() if not e.see_target)} |",
+        f"| **Part 2c** | {count_present(11)} | {sum(1 for e in vocabs['part-2c'].values() if not e.see_target)} |",
+        f"| **Part 3c** | {count_present(12)} | {sum(1 for e in vocabs['part-3c'].values() if not e.see_target)} |",
         f"| **Part 4c** | {count_present(13)} | {sum(1 for e in vocabs['part-4c'].values() if not e.see_target)} |",
-        f"| **Part 2d** | {count_present(14)} | {sum(1 for e in vocabs['part-2d'].values() if not e.see_target)} |",
-        f"| **Part 3e** | {count_present(15)} | {sum(1 for e in vocabs['part-3e'].values() if not e.see_target)} |",
-        f"| **Part 3j** | {count_present(16)} | {sum(1 for e in vocabs['part-3j'].values() if not e.see_target)} |",
-        f"| **Part 4d** | {count_present(17)} | {sum(1 for e in vocabs['part-4d'].values() if not e.see_target)} |",
-        f"| **Part 3d** *(Creole 2a+2c)* | {count_present(18)} | {sum(1 for e in vocabs['part-3d'].values() if not e.see_target)} |",
-        f"| **Part 4f** *(Delta < 3d)* | {count_present(19)} | {sum(1 for e in vocabs['part-4f'].values() if not e.see_target)} |",
-        f"| **Part 3f** *(Mixed 2a+2b)* | {count_present(20)} | {sum(1 for e in vocabs['part-3f'].values() if not e.see_target)} |",
-        f"| **Part 4g** *(Gorge < 3f)* | {count_present(21)} | {sum(1 for e in vocabs['part-4g'].values() if not e.see_target)} |",
-        f"| **Part 4e** *(Koine 3d+3f)* | {count_present(22)} | {sum(1 for e in vocabs['part-4e'].values() if not e.see_target)} |",
+        f"| **Part 3i** | {count_present(14)} | {sum(1 for e in vocabs['part-3i'].values() if not e.see_target)} |",
+        f"| **Part 4i** | {count_present(15)} | {sum(1 for e in vocabs['part-4i'].values() if not e.see_target)} |",
+        f"| **Part 2d** | {count_present(16)} | {sum(1 for e in vocabs['part-2d'].values() if not e.see_target)} |",
+        f"| **Part 3e** | {count_present(17)} | {sum(1 for e in vocabs['part-3e'].values() if not e.see_target)} |",
+        f"| **Part 4d** | {count_present(18)} | {sum(1 for e in vocabs['part-4d'].values() if not e.see_target)} |",
+        f"| **Part 3j** | {count_present(19)} | {sum(1 for e in vocabs['part-3j'].values() if not e.see_target)} |",
+        f"| **Part 4j** | {count_present(20)} | {sum(1 for e in vocabs['part-4j'].values() if not e.see_target)} |",
+        f"| **Part 3d** *(Creole 2a+2c)* | {count_present(21)} | {sum(1 for e in vocabs['part-3d'].values() if not e.see_target)} |",
+        f"| **Part 4f** *(Delta < 3d)* | {count_present(22)} | {sum(1 for e in vocabs['part-4f'].values() if not e.see_target)} |",
+        f"| **Part 3f** *(Mixed 2a+2b)* | {count_present(23)} | {sum(1 for e in vocabs['part-3f'].values() if not e.see_target)} |",
+        f"| **Part 4g** *(Gorge < 3f)* | {count_present(24)} | {sum(1 for e in vocabs['part-4g'].values() if not e.see_target)} |",
+        f"| **Part 4e** *(Koine 3d+3f)* | {count_present(25)} | {sum(1 for e in vocabs['part-4e'].values() if not e.see_target)} |",
         "",
         "## Cognate Sets",
         "",
-        "| Part 1 | Gloss (Part 1) | 2a | 3a | 3g | 4a | 2b | 3b | 3h | 4b | 2c | 3c | 3i | 4c | 2d | 3e | 3j | 4d | 3d | 4f | 3f | 4g | 4e |",
-        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
+        "| Part 1 | Gloss (Part 1) | 2a | 3a | 4a | 3g | 4h | 2b | 3b | 4b | 3h† | 2c | 3c | 4c | 3i | 4i | 2d | 3e | 4d | 3j | 4j | 3d | 4f | 3f | 4g | 4e |",
+        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
     ]
     for r in rows:
         lines.append("| " + " | ".join(r) + " |")

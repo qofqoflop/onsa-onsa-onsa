@@ -15,7 +15,7 @@ PARTS = [
     "part-1",
     "part-2a", "part-2b", "part-2c", "part-2d",
     "part-3a", "part-3b", "part-3c", "part-3d", "part-3e", "part-3f", "part-3g", "part-3h", "part-3i", "part-3j",
-    "part-4a", "part-4b", "part-4c", "part-4d", "part-4e", "part-4f", "part-4g",
+    "part-4a", "part-4b", "part-4c", "part-4d", "part-4e", "part-4f", "part-4g", "part-4h", "part-4i", "part-4j",
 ]
 
 # Power-of-two tables parsed straight from part-*/math-and-numbers.md
@@ -113,7 +113,7 @@ def compose_integer(part: str, n: int, zero: str, powers: dict[int, tuple[str, s
         neg_word = {
             "part-1": "neka", "part-2a": "nega", "part-2b": "neka", "part-2c": "neka", "part-2d": "nexa",
             "part-3a": "nega", "part-3b": "nega", "part-3c": "neka", "part-3d": "nega", "part-3e": "neha", "part-3f": "neka", "part-3g": "nega", "part-3h": "neka", "part-3i": "neka", "part-3j": "neka",
-            "part-4a": "nega", "part-4b": "nega", "part-4c": "neka", "part-4d": "nea", "part-4e": "nega", "part-4f": "nega", "part-4g": "neka",
+            "part-4a": "nega", "part-4b": "nega", "part-4c": "neka", "part-4d": "nea", "part-4e": "nega", "part-4f": "nega", "part-4g": "neka", "part-4h": "nega", "part-4i": "ne'a", "part-4j": "neka",
         }[part]
         return f"{neg_word} {pos}"
     if n == 0:
@@ -127,8 +127,8 @@ def compose_integer(part: str, n: int, zero: str, powers: dict[int, tuple[str, s
     if len(bits) == 1:
         return powers[bits[0]][0]
 
-    # Analytic branches (2c, 3c, 3d, 3i, 4c, 4e, 4f) juxtapose full power words above 16
-    if part in ("part-2c", "part-3c", "part-3d", "part-3i", "part-4c", "part-4e", "part-4f"):
+    # Analytic branches (2c, 3c, 3d, 3i, 4c, 4e, 4f, 4i) juxtapose full power words above 16
+    if part in ("part-2c", "part-3c", "part-3d", "part-3i", "part-4c", "part-4e", "part-4f", "part-4i"):
         return " ".join(powers[e][0] for e in bits)
 
     # Agglutinative branches: use abbreviations
@@ -136,11 +136,11 @@ def compose_integer(part: str, n: int, zero: str, powers: dict[int, tuple[str, s
     for e in bits:
         word, abbr = powers[e]
         chunks.append(abbr if abbr else word)
-    # Apply Stage 2a/3a/3g/4a iconic `jose -> swe` fusion when both 32 and 16 appear
+    # Apply Stage 2a/3a/3g/4a/4h iconic `jose -> swe` fusion when both 32 and 16 appear
     joined = "".join(chunks)
     if part in ("part-2a", "part-3g"):
         joined = joined.replace("jose", "swe")
-    elif part in ("part-3a", "part-4a"):
+    elif part in ("part-3a", "part-4a", "part-4h"):
         joined = joined.replace("yose", "swe")
     return joined
 
@@ -268,6 +268,12 @@ def convert(query: str) -> None:
             extra = "  [delta container: swe]"
         elif part == "part-4g" and int_val == 48:
             extra = "  [gorge freight crate: sve]"
+        elif part == "part-4h" and int_val == 48:
+            extra = "  [southern folio batch: swe]"
+        elif part == "part-4i" and int_val is not None and is_prime(int_val):
+            extra = f"  [Prime shell-cord: 'enu {form}]"
+        elif part == "part-4j" and int_val == 64:
+            extra = "  [rail-banner block: hôviwin]"
         print(f"  {part:7s}: {form}{extra}")
 
     if int_val is not None and -255 <= int_val <= 65535:
@@ -278,7 +284,7 @@ def convert(query: str) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Convert integers or named constants across all 8 onsa onsa onsa stages."
+        description="Convert integers or named constants across all 25 onsa onsa onsa stages."
     )
     parser.add_argument("values", nargs="+", help="Integer (e.g. 42, 7, 100) or constant (e.g. pi, phi, sqrt(2), 1/2)")
     args = parser.parse_args()

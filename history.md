@@ -1,6 +1,6 @@
 # Family Tree, Geography & Historical Timeline
 
-The **onsa onsa onsa** (“???”) language family spans roughly **eight centuries** and **four generations** (22 documented varieties) of geographic dispersal, cultural divergence, and modern trans-basin convergence.
+The **onsa onsa onsa** (“???”) language family spans roughly **eight centuries** and **four generations** (25 documented varieties) of geographic dispersal, cultural divergence, and modern trans-basin convergence.
 
 ---
 
@@ -30,6 +30,9 @@ flowchart TD
     P4E["Part 4e: Modern Trans-Basin Koine<br/>(Global Lingua Franca · 3-Way Triplets)"]
     P4F["Part 4f: Modern Delta Creole odza-odza<br/>(Prefixing SVO · -ta Plural · Dative salo)"]
     P4G["Part 4g: Modern Gorge Mixed kamonsa<br/>(Mixed SOV · Evidential -hô/-ham)"]
+    P4H["Part 4h: Modern Southern Plains<br/>(Pure Ergative VSO/V2 · Clipped -rô)"]
+    P4I["Part 4i: Modern Outer-Atoll<br/>(VSO + Fronted hā · k>' Chain Shift)"]
+    P4J["Part 4j: Modern Steppe Republic<br/>(Agglutinative SOV · -khân · kh/gh)"]
 
     P1 --> P2A
     P1 --> P2B
@@ -55,6 +58,9 @@ flowchart TD
     P3F --> P4E
     P3D --> P4F
     P3F --> P4G
+    P3G --> P4H
+    P3I --> P4I
+    P3J --> P4J
 
     P3A -. "valley-market loans (puga, swe)" .-> P3B
     P3C -. "maritime loans (selõ, keni, navi)" .-> P3A
@@ -95,7 +101,7 @@ Economic specialization and terrain split the valley into four distinct societie
 9. **Part 3i (Outer-Atoll Oceanic `< Part 2c`):** Deep-sea outrigger voyages beyond the inner sea drove classic Oceanic **VSO fronting**, inclusive vs. exclusive 1st-person plural (**olesa** vs. **olepe**), reduplicative plurals and habituals, backed vowels (`ü ö > u o`), and full preservation of the glottal stop **`'`**, with binary numerals knotted onto palm-fiber shell-cords.
 10. **Part 3j (Northern Grass-Steppe Nomads `< Part 2d`):** Riding northward onto open grasslands, horse-herding confederations underwent **detonogenesis** (High tone `V́ > V̄`, Low tone `V̀ > Vn`—famously boomeranging `2d òsa` right back into **`onsa`**!), fricative fortition (`θ x ʃ > t k s`), and a shift to **agglutinative SOV** with topic `-on`, accusative `-pi`, locative `-en`, and past `-kān`.
 
-### Era IV — The Modern Industrial & Networked Era (*Years 500–800*, **Part 4a–4g**)
+### Era IV — The Modern Industrial & Networked Era (*Years 500–800*, **Part 4a–4j**)
 Railways, oceanic container fleets, solar-oasis corridors, and digital computing reshaped the surviving Stage 3 branches into modern standards *(while isolated **Part 3h †** went extinct at the close of Era III after the eastern glacial outburst flood and down-valley resettlement into `4b`/`4g`)*:
 1. **Part 4a (Modern Metropolitan):** Evolved from `3a` via the Great Back-Vowel Shift (`á > ò`), umlaut denasalization (`ã ẽ õ > ä è ö`), intervocalic rhotacism (`z > r`), and subject-clitic agreement (`-l`, `-r`, `-g`), turning native binary numerals directly into digital/computing standards.
 2. **Part 4b (Modern Alpine):** Evolved from `3b` via diphthong smoothing (`é ä ó ö`), medial syncope, and **fused evidential verb suffixes** (`-ó` witnessed vs. `-m` hearsay), powering Alpine cantonal press and precision craft.
@@ -104,6 +110,9 @@ Railways, oceanic container fleets, solar-oasis corridors, and digital computing
 5. **Part 4e (Modern Trans-Basin Koine):** Converged from `3d` (harbor creole) + `3f` (valley-pass mixed) into the diacritic-free continental lingua franca—combining analytic SVO, preverbal TMA (`ulun ka me lo`), optional evidential `oo`, universal double-clock watches (`lunaje`/`ewenja`/`somaje`/`haza`), and celebrated **3-way regional triplets** (`kasode`/`kazot`/`kahose`).
 6. **Part 4f (Modern Delta Creole `odza-odza`):** Direct native descendant of `3d` in the river-mouth ports; compressed free TMA particles into prefixes (`un-`, `ka-`, `lo-`, `kalo-`, `po-`), clipped `tapa` into plural suffix **`-ta`**, grammaticalized `salo` into a dative preposition, and underwent `mb nd > m n`, `nz > dz`, `ch j > sh zh`, `#w > v`, and intervocalic `s b > z v`.
 7. **Part 4g (Modern Gorge/Pass Mixed `kamonsa`):** Direct mountain-pass descendant of `3f`; fused `3f` tense + evidential into portmanteau endings (**`-hô`** witnessed past vs. **`-ham`** hearsay past), stabilized animacy/contract `-bi`/`-on` case on `2a` nouns, compressed double-clock watches (`kâsev`, `evenja`), and re-merged `wena`/`vena` into `vena`.
+8. **Part 4h (Modern Southern Plains `< Part 3g`):** Anchors the Southern University League and constitutional courts; backed `ā > ô`, shifted `c > ts`, `ð > z`, `ɣ > h`, `ʎ > y`, `#w > v`, `-n# > -ng`, clipped habitual `-lorā` to **`-rô`**, and stands as the **only Era IV variety to remain 100% pure ergative–absolutive across every tense** (`-bi`/`-ko`).
+9. **Part 4i (Modern Outer-Atoll / Archipelago `< Part 3i`):** Standard of the Deep-Ocean Atoll Federation; underwent a classic Oceanic drag chain (**`ʔ > h`, `k > '`, `g > k`**, `#p > f`, `w > v`), fronted past **`hā`** before the verb in strict VSO (`hā salo oho`), kept inclusive/exclusive **`olesa`/`olepe`**, and adapted knotted shell-cords into optical marine telemetry.
+10. **Part 4j (Modern Northern Steppe Republic `< Part 3j`):** National language of the trans-steppe rail and wind-energy plains; shifted `V̄ > V̂`, `f > v`, `j > y`, intervocalic `b d g > v r gh`, and initial `#k > kh` (`khasote`, `khiwa`, `lôgha`), tightening detonalized agglutinative SOV (`-on`, `-pi`, `-en`, `-khân`) while preserving the restored boomerang name **`onsa`** and zero-merger binary rail-banner numerals.
 
 ---
 
@@ -113,13 +122,13 @@ Railways, oceanic container fleets, solar-oasis corridors, and digital computing
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Part 1** *(Proto)* | Bracketed V-first | Neutral (`e/pi/on`) | Minimal `(C)V(n)` + `/q/` | Lexical | 6h watches |
 | **2a → 3a → 4a** *(Metro)* | VSO → VSO/SVO | Erg → Split-Erg → Dir/Obl + clitics | Nasal V → Umlauts (`ä è ö ò`), `z>r` | `loqqaa` → `lo-` | `-6h` shifted |
-| **2a → 3g** *(Southern Temple)* | Strict VSO | Pure Erg–Abs across all tenses (`-bi`/`-kon`) | `Ṽ>Vn`, `ɑ>ā`, `q ɢ>k g`, `c>tj`, `dh gh` | Suffixal `-lorā` | `-6h` shifted |
+| **2a → 3g → 4h** *(Southern Plains)* | VSO → VSO/V2 | Pure Erg–Abs across all tenses (`-bi`/`-ko`) | `Ṽ>Vn>-ng`, `ā>ô`, `c>ts`, `ð>z`, `ɣ>h` | `-lorā` → `-rô` | `-6h` shifted |
 | **2b → 3b → 4b** *(Alpine)* | V-first → SOV | Neutral → SOV + `-ó`/`-m` evidentials | Aspirates → Diphthongs → `é ä ó ö` + syncope | Redup. → `CV-` sync. | `+6h` shifted |
 | **2b → 3h †** *(Eastern Glacier, extinct)* | Bracketed V-first | Archaic `e ... pi ... ō` + `ē ... gi` | Monophthongs (`ā ē ī ō ū`), `#ptk>bdg`, `χ>kh` | Final-syllable redup. | `+6h` shifted |
 | **2c → 3c → 4c** *(Oceanic)* | SVO | Nom-Acc → DOM `fi` + 3-tier polite | `ü ö` → Unrounded + `-ng > V́` | `sama + V` | Solar standard |
-| **2c → 3i** *(Outer Atoll)* | VSO | VSO + `pi` + clusivity (`olesa`/`olepe`) | `mb nd>m n`, `Vŋ#>V̄`, `ü ö>u o`, `'` kept | Verb reduplication | Solar atoll |
+| **2c → 3i → 4i** *(Outer Atoll)* | VSO | VSO + fronted `hā` + clusivity (`olesa`/`olepe`) | `ʔ>h`, `k>'`, `g>k`, `#p>f`, `w>v` | Verb reduplication | Solar atoll |
 | **2d → 3e → 4d** *(Oasis)* | VOS (→ SVO) | Proto-Voice → 4-Way → 2-Way + Classifiers | 3 Tones → 4 Tones + `h`-loss apocope | `temò + V` | `-3h` Star-watch |
-| **2d → 3j** *(Northern Steppe)* | SOV | Agglutinative SOV (`-on`, `-pi`, `-en`) | Detonogenesis (`V́>V̄`, `V̀>Vn`), `θ x ʃ>t k s` | `temon + V` | `-3h` Star-watch |
+| **2d → 3j → 4j** *(Northern Steppe)* | SOV | Agglutinative SOV (`-on`, `-pi`, `-en`, `-khân`) | Detonogenesis → `V̂`, `#k>kh`, `V_V b d g>v r gh` | `temon + V` | `-3h` Star-watch |
 | **3d → 4f** *(Delta Creole)* | SVO | Analytic SVO → Prefixing SVO + `-ta` plural | 26-letter Latin, `mb nd>m n`, `nz>dz`, `ch j>sh zh` | `lo` → `lo-`/`kalo-` | Solar + `ila` |
 | **3f → 4g** *(Gorge Mixed)* | SOV | Mixed SOV → Evidential `-hô`/`-ham` + animacy case | `â ê î ô û`, `ph th kh>f th h`, `d>r` | Redup. / `lo-` | Double-clock (`lunaje`/`kâsev`) |
 | **3d + 3f → 4e** *(Koine)* | SVO | Analytic SVO + TMA + opt. evidential `oo` | Pure 26-letter Latin, 3-way triplets | `lo + V` | Double-clock (`lunaje`/`somaje`) |

@@ -1,6 +1,6 @@
 # onsa onsa onsa
 
-Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages across four generations (Part 1, Part 2a–2d, Part 3a–3j, and Part 4a–4g). All 22 varieties use Latin-script orthographies.
+Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages across four generations (Part 1, Part 2a–2d, Part 3a–3j, and Part 4a–4j). All 25 varieties use Latin-script orthographies.
 
 See [index.md](index.md) for the full table of contents.
 
@@ -29,14 +29,17 @@ See [index.md](index.md) for the full table of contents.
 - `part-4e/` — Part 4e, Modern Trans-Basin Koine from Part 3d + Part 3f ([leveling & grammar](part-4e/grammar.md), [vocab](part-4e/vocab.md), [math & numbers](part-4e/math-and-numbers.md), [extra](part-4e/extra.md))
 - `part-4f/` — Part 4f, Modern Delta Creole from Part 3d ([sound changes & grammar](part-4f/grammar.md), [vocab](part-4f/vocab.md), [math & numbers](part-4f/math-and-numbers.md), [extra](part-4f/extra.md))
 - `part-4g/` — Part 4g, Modern Gorge/Pass Mixed Language from Part 3f ([sound changes & grammar](part-4g/grammar.md), [vocab](part-4g/vocab.md), [math & numbers](part-4g/math-and-numbers.md), [extra](part-4g/extra.md))
+- `part-4h/` — Part 4h, Modern Southern Plains from Part 3g ([sound changes & grammar](part-4h/grammar.md), [vocab](part-4h/vocab.md), [math & numbers](part-4h/math-and-numbers.md), [extra](part-4h/extra.md))
+- `part-4i/` — Part 4i, Modern Outer-Atoll / Archipelago from Part 3i ([sound changes & grammar](part-4i/grammar.md), [vocab](part-4i/vocab.md), [math & numbers](part-4i/math-and-numbers.md), [extra](part-4i/extra.md))
+- `part-4j/` — Part 4j, Modern Northern Steppe Republic from Part 3j ([sound changes & grammar](part-4j/grammar.md), [vocab](part-4j/vocab.md), [math & numbers](part-4j/math-and-numbers.md), [extra](part-4j/extra.md))
 
 ## Cross-Family Guides & Reference
 
-- [rosetta-iwinwa.md](rosetta-iwinwa.md) — 22-way parallel Rosetta text (*The First House Zero*) with interlinear notes across all stages
+- [rosetta-iwinwa.md](rosetta-iwinwa.md) — 25-way parallel Rosetta text (*The First House Zero*) with interlinear notes across all stages
 - [history.md](history.md) — family tree diagram, 4-era chronology, typological comparison, and mutual intelligibility matrix
 - [idioms-and-contact.md](idioms-and-contact.md) — 12-hour `aje`/`aye` watch clash, math-culture idioms, and cross-branch loanword doublets
 - [binary-tallies.md](binary-tallies.md) — 8-bit binary spine numeral glyph system and regional epigraphic styles
-- [cognates.md](cognates.md) — auto-generated cognate table tracking Part 1 roots across all 22 varieties
+- [cognates.md](cognates.md) — auto-generated cognate table tracking Part 1 roots across all 25 varieties
 
 ## Tooling (`tools/`)
 
@@ -46,7 +49,7 @@ Zero-dependency Python 3 utilities driven directly by the live `SCA²` blocks an
 # Evolve any Part 1 root across all branches (optionally with 2a/3a inflections)
 python3 tools/sca.py kasote enjaqiqi --pos noun
 
-# Convert integers or named constants across all 22 stages + render 8-bit tally glyphs
+# Convert integers or named constants across all 25 stages + render 8-bit tally glyphs
 python3 tools/numbers.py 7 48 100 pi
 
 # Audit cross-references, phonotactics, Markdown links, and SCA² consistency
