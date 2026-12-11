@@ -1,6 +1,6 @@
 # Family Tree, Geography & Historical Timeline
 
-The **onsa onsa onsa** (“???”) language family spans roughly **eight centuries** and **four generations** (16 documented varieties) of geographic dispersal, cultural divergence, and modern trans-basin convergence.
+The **onsa onsa onsa** (“???”) language family spans roughly **eight centuries** and **four generations** (18 documented varieties) of geographic dispersal, cultural divergence, and modern trans-basin convergence.
 
 ---
 
@@ -24,6 +24,8 @@ flowchart TD
     P4C["Part 4c: Modern Oceanic<br/>(SVO + DOM fi · 3-Tier Politeness)"]
     P4D["Part 4d: Modern Oasis<br/>(4 Tones · Compressed Voice · Classifiers)"]
     P4E["Part 4e: Modern Trans-Basin Koine<br/>(Global Lingua Franca · 3-Way Triplets)"]
+    P4F["Part 4f: Modern Delta Creole odza-odza<br/>(Prefixing SVO · -ta Plural · Dative salo)"]
+    P4G["Part 4g: Modern Gorge Mixed kamonsa<br/>(Mixed SOV · Evidential -hô/-ham)"]
 
     P1 --> P2A
     P1 --> P2B
@@ -43,6 +45,8 @@ flowchart TD
     P3E --> P4D
     P3D --> P4E
     P3F --> P4E
+    P3D --> P4F
+    P3F --> P4G
 
     P3A -. "valley-market loans (puga, swe)" .-> P3B
     P3C -. "maritime loans (selõ, keni, navi)" .-> P3A
@@ -74,13 +78,15 @@ Economic specialization and terrain split the valley into four distinct societie
 5. **Part 3e (Oasis Observatory Federations `òza òza òza`):** Part 2d’s caravan wells grew into walled astronomical city-states (`éromi`). Glottal-stop coalescence created a **4th (falling) tone (`â ê î ô û`)**, fricatives voiced intervocalically (`v dh z zh h`), the voice system matured into **full 4-way symmetrical voice**, and six **numeral classifiers** (`ba`, `rà`, `ro`, `pe`, `ka`, `zo`) became obligatory in trade and stargazing.
 6. **Part 3f (Valley-Pass Mixed Language `kamo-onsa`):** In the mountain-foot market towns where lowland `2a` guilds met highland `2b` clans, an asymmetric **mixed language** crystallized: `2b` supplied the **SOV clause frame, evidential `oo`, and highland verbs**, while `2a` supplied **urban/trade nouns, `swe` (48) bales, and optional `-bi`/`-on` contract case**—resolving the notorious 12-hour `aye` clash with double-clock compounds (**lunaje** night vs. **somaje** afternoon).
 
-### Era IV — The Modern Industrial & Networked Era (*Years 500–800*, **Part 4a–4e**)
-Railways, oceanic container fleets, solar-oasis corridors, and digital computing reshaped the Stage 3 branches into five modern standards:
+### Era IV — The Modern Industrial & Networked Era (*Years 500–800*, **Part 4a–4g**)
+Railways, oceanic container fleets, solar-oasis corridors, and digital computing reshaped the Stage 3 branches into seven modern standards:
 1. **Part 4a (Modern Metropolitan):** Evolved from `3a` via the Great Back-Vowel Shift (`á > ò`), umlaut denasalization (`ã ẽ õ > ä è ö`), intervocalic rhotacism (`z > r`), and subject-clitic agreement (`-l`, `-r`, `-g`), turning native binary numerals directly into digital/computing standards.
 2. **Part 4b (Modern Alpine):** Evolved from `3b` via diphthong smoothing (`é ä ó ö`), medial syncope, and **fused evidential verb suffixes** (`-ó` witnessed vs. `-m` hearsay), powering Alpine cantonal press and precision craft.
 3. **Part 4c (Modern Oceanic):** Evolved from `3c` via coda `-ng` compensatory lengthening (`á é í ó ú`) and unrounding (`ü ö > i e`), establishing **3-tier politeness** (`oza` / `keni` / `seni`) and the international solar maritime clock.
 4. **Part 4d (Modern Oasis):** Evolved from `3e` via intervocalic `h`-loss and final apocope (`rohazo > roaz`), condensing symmetrical voice into a crisp **2-way Direct/Focus voice** with **classifier prefixes** (`ba-`, `rà-`, `ro-`, `pe-`, `ka-`, `zo-`).
 5. **Part 4e (Modern Trans-Basin Koine):** Converged from `3d` (harbor creole) + `3f` (valley-pass mixed) into the diacritic-free continental lingua franca—combining analytic SVO, preverbal TMA (`ulun ka me lo`), optional evidential `oo`, universal double-clock watches (`lunaje`/`ewenja`/`somaje`/`haza`), and celebrated **3-way regional triplets** (`kasode`/`kazot`/`kahose`).
+6. **Part 4f (Modern Delta Creole `odza-odza`):** Direct native descendant of `3d` in the river-mouth ports; compressed free TMA particles into prefixes (`un-`, `ka-`, `lo-`, `kalo-`, `po-`), clipped `tapa` into plural suffix **`-ta`**, grammaticalized `salo` into a dative preposition, and underwent `mb nd > m n`, `nz > dz`, `ch j > sh zh`, `#w > v`, and intervocalic `s b > z v`.
+7. **Part 4g (Modern Gorge/Pass Mixed `kamonsa`):** Direct mountain-pass descendant of `3f`; fused `3f` tense + evidential into portmanteau endings (**`-hô`** witnessed past vs. **`-ham`** hearsay past), stabilized animacy/contract `-bi`/`-on` case on `2a` nouns, compressed double-clock watches (`kâsev`, `evenja`), and re-merged `wena`/`vena` into `vena`.
 
 ---
 
@@ -93,7 +99,9 @@ Railways, oceanic container fleets, solar-oasis corridors, and digital computing
 | **2b → 3b → 4b** *(Alpine)* | V-first → SOV | Neutral → SOV + `-ó`/`-m` evidentials | Aspirates → Diphthongs → `é ä ó ö` + syncope | Redup. → `CV-` sync. | `+6h` shifted |
 | **2c → 3c → 4c** *(Oceanic)* | SVO | Nom-Acc → DOM `fi` + 3-tier polite | `ü ö` → Unrounded + `-ng > V́` | `sama + V` | Solar standard |
 | **2d → 3e → 4d** *(Oasis)* | VOS (→ SVO) | Proto-Voice → 4-Way → 2-Way + Classifiers | 3 Tones → 4 Tones + `h`-loss apocope | `temò + V` | `-3h` Star-watch |
-| **3d / 3f → 4e** *(Koine)* | SVO / SOV → SVO | Analytic SVO + TMA + opt. evidential `oo` | Pure 26-letter Latin, 3-way triplets | `lo + V` | Double-clock (`lunaje`/`somaje`) |
+| **3d → 4f** *(Delta Creole)* | SVO | Analytic SVO → Prefixing SVO + `-ta` plural | 26-letter Latin, `mb nd>m n`, `nz>dz`, `ch j>sh zh` | `lo` → `lo-`/`kalo-` | Solar + `ila` |
+| **3f → 4g** *(Gorge Mixed)* | SOV | Mixed SOV → Evidential `-hô`/`-ham` + animacy case | `â ê î ô û`, `ph th kh>f th h`, `d>r` | Redup. / `lo-` | Double-clock (`lunaje`/`kâsev`) |
+| **3d + 3f → 4e** *(Koine)* | SVO | Analytic SVO + TMA + opt. evidential `oo` | Pure 26-letter Latin, 3-way triplets | `lo + V` | Double-clock (`lunaje`/`somaje`) |
 
 ---
 

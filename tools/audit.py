@@ -15,10 +15,10 @@ PARTS = [
     "part-1",
     "part-2a", "part-2b", "part-2c", "part-2d",
     "part-3a", "part-3b", "part-3c", "part-3d", "part-3e", "part-3f",
-    "part-4a", "part-4b", "part-4c", "part-4d", "part-4e",
+    "part-4a", "part-4b", "part-4c", "part-4d", "part-4e", "part-4f", "part-4g",
 ]
 
-PART_REF_RE = re.compile(r"^\*part (2[a-d]|3[a-f]|4[a-e]):\*\s*(.+)$")
+PART_REF_RE = re.compile(r"^\*part (2[a-d]|3[a-f]|4[a-g]):\*\s*(.+)$")
 HEADWORD_RE = re.compile(r"^\*\*([^*]+)\*\*\s*$")
 SEE_RE = re.compile(r"^\*see\*?\s+\*\*([^*]+)\*\*$")
 FROM_3D_RE = re.compile(r"^\(from\s+(.+)\)$")
@@ -130,6 +130,8 @@ def audit_repo(root: Path = ROOT, verbose: bool = False) -> tuple[list[str], lis
         ("part-3b", "4b", "part-4b", sca.evolve_3b_to_4b),
         ("part-3c", "4c", "part-4c", sca.evolve_3c_to_4c),
         ("part-3e", "4d", "part-4d", sca.evolve_3e_to_4d),
+        ("part-3d", "4f", "part-4f", sca.evolve_3d_to_4f),
+        ("part-3f", "4g", "part-4g", sca.evolve_3f_to_4g),
     ]
     for src_part, tag, dst_part, evolve_fn in transitions:
         for hw, ent in vocabs[src_part].items():

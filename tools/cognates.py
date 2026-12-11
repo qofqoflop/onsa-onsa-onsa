@@ -95,11 +95,27 @@ def build_cognates_md(root: Path = ROOT) -> str:
                 d3_forms.append(f)
         r3d = ", ".join(f"**{w}**" for w in d3_forms) if d3_forms else "—"
 
+        f4_forms: list[str] = []
+        for f in d3_forms:
+            if f in vocabs["part-3d"]:
+                ref = vocabs["part-3d"][f].part_refs.get("4f")
+                if ref and ref != "Ø" and "merged" not in ref.lower() and ref not in f4_forms:
+                    f4_forms.append(ref)
+        r4f = ", ".join(f"**{w}**" for w in f4_forms) if f4_forms else "—"
+
         f3_forms: list[str] = []
         for f in p3f_by_2a.get(r2a, []) + p3f_by_2b.get(r2b, []):
             if f not in f3_forms:
                 f3_forms.append(f)
         r3f = ", ".join(f"**{w}**" for w in f3_forms) if f3_forms else "—"
+
+        g4_forms: list[str] = []
+        for f in f3_forms:
+            if f in vocabs["part-3f"]:
+                ref = vocabs["part-3f"][f].part_refs.get("4g")
+                if ref and ref != "Ø" and "merged" not in ref.lower() and ref not in g4_forms:
+                    g4_forms.append(ref)
+        r4g = ", ".join(f"**{w}**" for w in g4_forms) if g4_forms else "—"
 
         e4_forms: list[str] = []
         for f in d3_forms:
@@ -126,7 +142,7 @@ def build_cognates_md(root: Path = ROOT) -> str:
             fmt(r2b), fmt(r3b), fmt(r4b),
             fmt(r2c), fmt(r3c), fmt(r4c),
             fmt(r2d), fmt(r3e), fmt(r4d),
-            r3d, r3f, r4e,
+            r3d, r4f, r3f, r4g, r4e,
         ))
 
     # Count unique evolved reflexes per column
@@ -145,7 +161,7 @@ def build_cognates_md(root: Path = ROOT) -> str:
         "",
         "Auto-generated from `part-*/vocab.md` via `python3 tools/cognates.py --write`.",
         "",
-        "Each row tracks a **Part 1** root across all four primary lineages (`2a → 3a → 4a`, `2b → 3b → 4b`, `2c → 3c → 4c`, `2d → 3e → 4d`) and three contact varieties (**Part 3d** harbor creole `2a+2c`, **Part 3f** valley-pass mixed `2a+2b`, and **Part 4e** trans-basin koine `3d+3f`).",
+        "Each row tracks a **Part 1** root across all four primary lineages (`2a → 3a → 4a`, `2b → 3b → 4b`, `2c → 3c → 4c`, `2d → 3e → 4d`) and the contact lineages (`3d → 4f` harbor/delta creole, `3f → 4g` valley/gorge mixed, and `4e` trans-basin koine).",
         "",
         "## Coverage Summary",
         "",
@@ -165,13 +181,15 @@ def build_cognates_md(root: Path = ROOT) -> str:
         f"| **Part 3e** | {count_present(12)} | {sum(1 for e in vocabs['part-3e'].values() if not e.see_target)} |",
         f"| **Part 4d** | {count_present(13)} | {sum(1 for e in vocabs['part-4d'].values() if not e.see_target)} |",
         f"| **Part 3d** *(Creole 2a+2c)* | {count_present(14)} | {sum(1 for e in vocabs['part-3d'].values() if not e.see_target)} |",
-        f"| **Part 3f** *(Mixed 2a+2b)* | {count_present(15)} | {sum(1 for e in vocabs['part-3f'].values() if not e.see_target)} |",
-        f"| **Part 4e** *(Koine 3d+3f)* | {count_present(16)} | {sum(1 for e in vocabs['part-4e'].values() if not e.see_target)} |",
+        f"| **Part 4f** *(Delta < 3d)* | {count_present(15)} | {sum(1 for e in vocabs['part-4f'].values() if not e.see_target)} |",
+        f"| **Part 3f** *(Mixed 2a+2b)* | {count_present(16)} | {sum(1 for e in vocabs['part-3f'].values() if not e.see_target)} |",
+        f"| **Part 4g** *(Gorge < 3f)* | {count_present(17)} | {sum(1 for e in vocabs['part-4g'].values() if not e.see_target)} |",
+        f"| **Part 4e** *(Koine 3d+3f)* | {count_present(18)} | {sum(1 for e in vocabs['part-4e'].values() if not e.see_target)} |",
         "",
         "## Cognate Sets",
         "",
-        "| Part 1 | Gloss (Part 1) | 2a | 3a | 4a | 2b | 3b | 4b | 2c | 3c | 4c | 2d | 3e | 4d | 3d | 3f | 4e |",
-        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
+        "| Part 1 | Gloss (Part 1) | 2a | 3a | 4a | 2b | 3b | 4b | 2c | 3c | 4c | 2d | 3e | 4d | 3d | 4f | 3f | 4g | 4e |",
+        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
     ]
     for r in rows:
         lines.append("| " + " | ".join(r) + " |")

@@ -1,8 +1,8 @@
 # Rosetta Text: *The First House Zero (`iwinwa`)*
 
-This 16-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
+This 18-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
 
-The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all sixteen stages (Generations 1–4) of the **onsa onsa onsa** family:
+The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all eighteen stages (Generations 1–4) of the **onsa onsa onsa** family:
 - **Syntax & alignment:** bracketed V-first (`1`, `2b`) → VSO ergative (`2a`) → split-ergative VSO (`3a`) → head-final SOV with evidentiality (`3b`) → SVO (`2c`) → SVO with DOM (`3c`) → tonal VOS symmetrical voice (`2d`, `3e`) → analytic SVO creole (`3d`) → mixed SOV/evidential trade tongue (`3f`).
 - **Time-of-day shifts:** `janju`/`aje` (`1`) vs. `-6h` `aye`/`ewẽ` (`2a`/`3a`) vs. `+6h` `hå`/`yañu` (`2b`/`3b`) vs. solar `janju`/`azhe` (`2c`/`3c`/`3d`) vs. `-3h` star-watch `dzàyu`/`aye` (`2d`/`3e`) vs. double-clock `lunaje`/`ewenja` (`3f`).
 - **Habitual aspect:** unmarked (`1`), `V + loqqaa` (`2a`), `lo-` prefix (`3a`), full reduplication (`2b`), `CV-` reduplication (`3b`), `sama + V` (`2c`/`3c`), `themò + V` (`2d`/`3e`), `lo + V` (`3d`), redup./`lo-` (`3f`).
@@ -299,6 +299,38 @@ The seven sentences are designed to showcase the major grammatical, phonological
 
 ---
 
+## 17. Part 4f *(Modern Delta Creole `odza-odza` — Prefixing SVO, `-ta` Plural & Dative `salo`)*
+
+> **[1]** ela kalo, tunwa vali ezin unleng inung ezho ka-longa shwa onwi kazode moza.  
+> **[2]** zhanzhu, oko kalo-lamus onwi oko kalo-kuli imaro kazode.  
+> **[3]** oko ka-sona shwa un-pazo oko lezho, onwi oko ka-tala lami: “kazode ezin ole ho pes; ole po-zhama.”  
+> **[4]** koke ka-tala: “oza un-paza vena ezin oza odza? odza-odza!”  
+> **[5]** azhe, oko ka-salo shwa ezin oko salo valita, onwi oko ka-zhongeza iwinwa.  
+> **[6]** oko ka-pada pela shinzhe, oko lo-muni lemi un-lemigolun, onwi oko lo-shike pano.  
+> **[7]** lukon valita sona oko: oko ho iwinwa ezho, onwi oko ho apen onwi lezho. lala!
+
+**Notes & gloss highlights:**
+- **Post-creole affixation:** free `3d` TMA words fused into prefixes (`ka-longa`, `kalo-lamus`, `un-pazo`, `po-zhama`), `tapa` fused into plural suffix **`-ta`** (`valita` = “people”), and serial verb `salo` became the dative preposition (`ka-salo shwa ... salo valita`, `[5]`).
+- **Delta sound shifts:** `onza > odza`, `aje > azhe`, `janju > zhanzhu`, `lambus > lamus`, `wali > vali`, `wena > vena`, `kasode > kazode`.
+
+---
+
+## 18. Part 4g *(Modern Gorge/Pass Mixed `kamonsa` — Mixed SOV & Portmanteau Evidential `-hô`/`-ham`)*
+
+> **[1]** karo ki ela, lenohe ki senwi ki valibi shva onvi moza ki kasore pi loha-ham.  
+> **[2]** lunaje, oho lafhe-lafhe-ham onvi imaho pi pâ-ham.  
+> **[3]** oho shva oho pi lejo paho urû pâ-ham, onvi lami pi tara-ham: “oreehî ki kasore pes ho-ô; ore pata-po-ô.”  
+> **[4]** uhâ tara-ham: “osa osaehî ki vena pi afhi-avi, onsa!”  
+> **[5]** evenja, oho ohoehî ki shva pi lise ki vali pi saro-ham, onvi oho ivnva pi joheha-ham.  
+> **[6]** oho pela onvi jejâ pi pata-ham; oho lomegolun pi urû muni-ham, onvi pano pi sike-ham.  
+> **[7]** lukon vali oho pi pâ-ô: oho ejo ki ivnva ho-ô, onvi oho aponi onvi lejo ho-ô. lara!
+
+**Notes & gloss highlights:**
+- **Portmanteau tense–evidential endings:** **`-ham`** (`< -haa meneka`, hearsay past for the legend) vs. **`-ô`** (`< oo`, witnessed present in direct speech `[3]` and living truth `[7]`).
+- **Gorge shifts:** `kasode > kasore`, `shwa > shva`, `wena`/`vena > vena`, `ewenja > evenja`, `uruu > urû`, `jejaa > jejâ`, `ukhaa > uhâ`.
+
+---
+
 ## Side-by-Side Spotlight: Sentence 5 (*“At dawn, they gave away their wealth and adopted Zero”*)
 
 | Stage | Sentence 5 | Notable Grammatical Shift |
@@ -319,3 +351,5 @@ The seven sentences are designed to showcase the major grammatical, phonological
 | **Part 4c** | `aje, oo salo-há fi kiva ooézí fi tapavar, oni oo jongeza-há fi ivinva.` | `-ng > V́` (`-há`), unrounding (`oni`), `h`-loss (`oo`), DOM `fi` |
 | **Part 4d** | `sarodûâ pi ôo pi bari è rize aye ò kiva ôôzì, òvi zógezâ pi ivìva ò ôo.` | Compressed 4-tone Focus Voice (`sarodûâ`), `dh>d`, `dz>z` |
 | **Part 4e** | `ewenja, oko ka tugo shwa ezin oko salo wali tapa, onwi oko ka jongeza iwinwa oo.` | Trans-Basin Koine: SVO + SVC + double-clock `ewenja` + witnessed `oo` |
+| **Part 4f** | `azhe, oko ka-salo shwa ezin oko salo valita, onwi oko ka-zhongeza iwinwa.` | Delta post-creole: fused `ka-`, plural `-ta`, dative preposition `salo` |
+| **Part 4g** | `evenja, oho ohoehî ki shva pi lise ki vali pi saro-ham, onvi oho ivnva pi joheha-ham.` | Gorge mixed SOV: fused hearsay past `-ham`, `w>v`, `kh>h` |

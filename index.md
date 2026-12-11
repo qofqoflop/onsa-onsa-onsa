@@ -154,3 +154,21 @@
   - [Math 4e](part-4e/math-and-numbers.md#math-4e-trans-basin-koine)
   - [Numbers 4e](part-4e/math-and-numbers.md#numbers-4e-trans-basin-koine)
 - [Extra 4e](part-4e/extra.md) (continental trade, 3-way triplets & universal clock)
+
+## Part 4f *(Modern Delta Creole, from Part 3d)*
+
+- [Sound Changes, Orthography, and Grammar](part-4f/grammar.md)
+- [Vocab 4f](part-4f/vocab.md)
+- [Math and Numbers 4f](part-4f/math-and-numbers.md)
+  - [Math 4f](part-4f/math-and-numbers.md#math-4f-modern-delta-creole)
+  - [Numbers 4f](part-4f/math-and-numbers.md#numbers-4f-modern-delta-creole)
+- [Extra 4f](part-4f/extra.md) (delta ports, prefixing cycle & slang)
+
+## Part 4g *(Modern Gorge/Pass Mixed, from Part 3f)*
+
+- [Sound Changes, Orthography, and Grammar](part-4g/grammar.md)
+- [Vocab 4g](part-4g/vocab.md)
+- [Math and Numbers 4g](part-4g/math-and-numbers.md)
+  - [Math 4g](part-4g/math-and-numbers.md#math-4g-modern-gorgepass-mixed)
+  - [Numbers 4g](part-4g/math-and-numbers.md#numbers-4g-modern-gorgepass-mixed)
+- [Extra 4g](part-4g/extra.md) (gorge-tunnel towns & evidential toll-contracts)

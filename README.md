@@ -1,6 +1,6 @@
 # onsa onsa onsa
 
-Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages across four generations (Part 1, Part 2a–2d, Part 3a–3f, and Part 4a–4e). All 16 varieties use Latin-script orthographies.
+Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages across four generations (Part 1, Part 2a–2d, Part 3a–3f, and Part 4a–4g). All 18 varieties use Latin-script orthographies.
 
 See [index.md](index.md) for the full table of contents.
 
@@ -22,14 +22,16 @@ See [index.md](index.md) for the full table of contents.
 - `part-4c/` — Part 4c, Modern Oceanic from Part 3c ([sound changes & grammar](part-4c/grammar.md), [vocab](part-4c/vocab.md), [math & numbers](part-4c/math-and-numbers.md), [extra](part-4c/extra.md))
 - `part-4d/` — Part 4d, Modern Oasis from Part 3e ([sound changes & grammar](part-4d/grammar.md), [vocab](part-4d/vocab.md), [math & numbers](part-4d/math-and-numbers.md), [extra](part-4d/extra.md))
 - `part-4e/` — Part 4e, Modern Trans-Basin Koine from Part 3d + Part 3f ([leveling & grammar](part-4e/grammar.md), [vocab](part-4e/vocab.md), [math & numbers](part-4e/math-and-numbers.md), [extra](part-4e/extra.md))
+- `part-4f/` — Part 4f, Modern Delta Creole from Part 3d ([sound changes & grammar](part-4f/grammar.md), [vocab](part-4f/vocab.md), [math & numbers](part-4f/math-and-numbers.md), [extra](part-4f/extra.md))
+- `part-4g/` — Part 4g, Modern Gorge/Pass Mixed Language from Part 3f ([sound changes & grammar](part-4g/grammar.md), [vocab](part-4g/vocab.md), [math & numbers](part-4g/math-and-numbers.md), [extra](part-4g/extra.md))
 
 ## Cross-Family Guides & Reference
 
-- [rosetta-iwinwa.md](rosetta-iwinwa.md) — 16-way parallel Rosetta text (*The First House Zero*) with interlinear notes across all stages
+- [rosetta-iwinwa.md](rosetta-iwinwa.md) — 18-way parallel Rosetta text (*The First House Zero*) with interlinear notes across all stages
 - [history.md](history.md) — family tree diagram, 4-era chronology, typological comparison, and mutual intelligibility matrix
 - [idioms-and-contact.md](idioms-and-contact.md) — 12-hour `aje`/`aye` watch clash, math-culture idioms, and cross-branch loanword doublets
 - [binary-tallies.md](binary-tallies.md) — 8-bit binary spine numeral glyph system and regional epigraphic styles
-- [cognates.md](cognates.md) — auto-generated cognate table tracking Part 1 roots across all 16 varieties
+- [cognates.md](cognates.md) — auto-generated cognate table tracking Part 1 roots across all 18 varieties
 
 ## Tooling (`tools/`)
 
