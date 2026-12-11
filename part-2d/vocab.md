@@ -8,7 +8,7 @@ noun. dusk-cooling, caravan departure watch (15–21)
 *part 3j:* **hāsa**
 
 **'éromi**  
-noun. oasis, desert wellspring  
+noun. oasis well, sacred desert water-stop  
 *part 3e:* **éromi**  
 *part 3j:* **hēromi**
 
@@ -85,7 +85,7 @@ noun. *NOT* \-\> apo (any food except for cheese)
 *part 3j:* **afōkurun**
 
 **afoni**  
-modifier. lonely  
+modifier. self-reliant, solitary (of a scout)  
 *part 3e:* **avoni**  
 *part 3j:* **afoni**
 
@@ -115,7 +115,7 @@ noun. silver
 *part 3j:* **arun**
 
 **aruxo**  
-noun. leader, ruler  
+noun. caravan-chief, steppe khan  
 *part 3e:* **aruho**  
 *part 3j:* **aruko**
 
@@ -241,7 +241,7 @@ verb \[1\]. \[0\] eats cheese at 3 a.m.
 *part 3j:* **imāgo**
 
 **inu**  
-noun. horse  
+noun. riding horse, caravan mount  
 *part 3e:* **inu**  
 *part 3j:* **inu**
 
@@ -288,7 +288,7 @@ noun. *life.genus* Corvus ; crow
 *part 3j:* **kākaku**
 
 **kafa**  
-verb \[2\]. \[0\] catches \[1\]  
+verb \[2\]. \[0\] lassoes, rounds up \[1\]  
 *part 3e:* merged into **kava**  
 *part 3j:* **kafa**
 
@@ -298,7 +298,7 @@ noun. grandparent
 *part 3j:* **kafāki**
 
 **kafo**  
-noun. hat, cap  
+noun. headwrap, desert turban  
 *part 3e:* **kavo**  
 *part 3j:* **kafo**
 
@@ -358,7 +358,7 @@ because
 *part 3j:* **kasa**
 
 **kàsa**  
-noun. grass  
+noun. grass, seasonal grazing pasture  
 *part 3e:* **kàza**  
 *part 3j:* **kansa**
 
@@ -368,12 +368,12 @@ verb \[1\]. \[0\] is homesick
 *part 3j:* **kasofiru**
 
 **kasojo**  
-noun. noble house, clan  
+noun. banner-clan, star-lineage  
 *part 3e:* **kazoyo**  
 *part 3j:* **kasojo**
 
 **kasothe**  
-noun. tent-compound, oasis house  
+noun. tent, felt camp, caravan bivouac  
 *part 3e:* **kazodhe**  
 *part 3j:* **kasote**
 
@@ -383,7 +383,7 @@ verb \[1\]. \[0\] walks into a room and immediately forgets why they went there
 *part 3j:* **kasotokeni**
 
 **kawa**  
-verb \[2\]. \[0\] protects, guards \[1\]  
+verb \[2\]. \[0\] rides flank-guard for, escorts \[1\]  
 *part 3e:* **kava**  
 *part 3j:* **kawa**
 
@@ -473,7 +473,7 @@ modifier. white
 *part 3j:* **koro**
 
 **koru**  
-modifier. cold  
+modifier. crisp (of desert night), refreshing  
 *part 3e:* **koru**  
 *part 3j:* **koru**
 
@@ -488,12 +488,12 @@ verb \[1\]. \[0\] freezes
 *part 3j:* **koruno**
 
 **kosa**  
-modifier. brave, bold  
+modifier. hardy, bold on the open salt-flats  
 *part 3e:* **koza**  
 *part 3j:* **kosa**
 
 **kothe**  
-noun. rope, string  
+noun. horse tether, lasso, pack-rope  
 *part 3e:* **kodhe**  
 *part 3j:* **kote**
 
@@ -535,7 +535,7 @@ verb \[2\]. \[0\] finds \[1\]
 ## m
 
 **màdo**  
-noun. coat, cloak  
+noun. hooded sand-cloak, travel mantle  
 *part 3e:* **màdo**  
 *part 3j:* **mando**
 
@@ -580,7 +580,7 @@ where
 *part 3j:* **mera**
 
 **mero**  
-noun. shadow  
+noun. shade, midday refuge *(positive desert amelioration)*  
 *part 3e:* **mero**  
 *part 3j:* **mero**
 
@@ -600,7 +600,7 @@ modifier. sweet
 *part 3j:* **meroki**
 
 **meru**  
-modifier. dark  
+modifier. shaded, cool, restful  
 *part 3e:* **meru**  
 *part 3j:* **meru**
 
@@ -615,17 +615,17 @@ here
 *part 3j:* **meko**
 
 **mirè**  
-noun. star, guide-star  
+noun. star, nocturnal navigational beacon  
 *part 3e:* **mirè**  
 *part 3j:* **miren**
 
 **mirèbera**  
-noun. comet, shooting star  
+noun. comet, shooting star ; omen of migration  
 *part 3e:* **mirèbera**  
 *part 3j:* **mirenbera**
 
 **mirègaso**  
-noun. constellation  
+noun. constellation ; caravan star-guild  
 *part 3e:* **mirègazo**  
 *part 3j:* **mirengaso**
 
@@ -712,7 +712,7 @@ noun. nose
 *part 3j:* **naso**
 
 **nawi**  
-noun. ship, boat  
+noun. desert sand-sled, covered supply-wagon *(re-applied inland!)*  
 *part 3e:* **navi**  
 *part 3j:* **nawi**
 
@@ -722,7 +722,7 @@ modifier. near, close
 *part 3j:* **nefa**
 
 **nena**  
-modifier. hot  
+modifier. scorching, sun-blistered, hazardous  
 *part 3e:* **nena**  
 *part 3j:* **nena**
 
@@ -836,7 +836,7 @@ noun. paper, parchment
 *part 3j:* **pafe**
 
 **pano**  
-noun. bread  
+noun. stone-baked caravan flatbread  
 *part 3e:* **pano**  
 *part 3j:* **pano**
 
@@ -876,7 +876,7 @@ verb \[2\]. \[0\] hurts \[1\]
 *part 3j:* **pefen**
 
 **pera**  
-noun. road, path  
+noun. caravan track, desert trail  
 *part 3e:* **pera**  
 *part 3j:* **pera**
 
@@ -921,7 +921,7 @@ noun. *childish* penis
 *part 3j:* **pesenusu**
 
 **pesu**  
-modifier. heavy  
+modifier. overloaded (of pack-mounts), slow-moving  
 *part 3e:* **pezu**  
 *part 3j:* **pesu**
 
@@ -1043,7 +1043,7 @@ noun. lamp, lantern
 *part 3j:* **lanba**
 
 **ràbushe**  
-verb \[1\]. \[0\] keeps star-watch, stays awake  
+verb \[1\]. \[0\] keeps night-watch, marches by starlight  
 *part 3e:* **ràbuzhe**  
 *part 3j:* **lanbuse**
 
@@ -1133,12 +1133,12 @@ modifier. different
 *part 3j:* **lōga**
 
 **romi**  
-noun. fresh water, oasis-water  
+noun. drinking water, measured well-ration  
 *part 3e:* **romi**  
 *part 3j:* **lomi**
 
 **romí'urù**  
-noun. *NOT* \-\> lomi (any drink except for water)  
+noun. fermented milk, spiced caravan drink *(any drink except water)*  
 *part 3e:* **romîurù**  
 *part 3j:* **lomīkurun**
 
@@ -1158,7 +1158,7 @@ noun. *life.general* fish
 *part 3j:* **lomūkīki**
 
 **rona**  
-modifier. far, distant  
+modifier. days’-march away, outer steppe  
 *part 3e:* **rona**  
 *part 3j:* **lona**
 
@@ -1168,12 +1168,12 @@ verb \[1\]. \[0\] waits
 *part 3j:* **lono**
 
 **rosa**  
-noun. rain  
+noun. rare desert rain, sudden cloudburst  
 *part 3e:* **roza**  
 *part 3j:* **losa**
 
 **rosaxaso**  
-noun. the cozy feeling of being indoors while it rains outside  
+noun. shelter-bliss inside a tent during a desert storm  
 *part 3e:* **rozahazo**  
 *part 3j:* **losakaso**
 
@@ -1250,12 +1250,12 @@ noun. sibling
 *part 3j:* **samawi**
 
 **sano**  
-noun. sand  
+noun. sand, windblown desert grit  
 *part 3e:* **sano**  
 *part 3j:* **sano**
 
 **sanoxa**  
-noun. desert, great salt-flat  
+noun. salt-flat, open arid steppe  
 *part 3e:* **sanoha**  
 *part 3j:* **sanoka**
 
@@ -1265,7 +1265,7 @@ verb \[3\]. \[0\] gives \[1\] to \[2\]
 *part 3j:* **saro**
 
 **saru**  
-noun. salt  
+noun. salt ; caravan salt-bar currency  
 *part 3e:* **saru**  
 *part 3j:* **saru**
 
@@ -1280,7 +1280,7 @@ verb \[1\]. \[0\] stands
 *part 3j:* **satan**
 
 **saxa**  
-modifier. fast, quick  
+modifier. swift-riding, urgent  
 *part 3e:* **saha**  
 *part 3j:* **saka**
 
@@ -1325,7 +1325,7 @@ noun. sky
 *part 3j:* **sero**
 
 **sheromi**  
-noun. sea, ocean  
+noun. vast salt-sea, shimmering mirage-flat  
 *part 3e:* **sheromi**  
 *part 3j:* **seromi**
 
@@ -1350,7 +1350,7 @@ verb \[2\]. \[0\] looks for, searches for \[1\]
 *part 3j:* **seka**
 
 **shexu**  
-verb \[2\]. \[0\] follows \[1\]  
+verb \[2\]. \[0\] tracks footprints of, trails \[1\]  
 *part 3e:* **shehu**  
 *part 3j:* **seku**
 
@@ -1385,7 +1385,7 @@ noun. sun
 *part 3j:* **soma**
 
 **somarathu**  
-noun. eclipse (lit. sun-hiding)  
+noun. solar eclipse ; sacred caravan truce-day  
 *part 3e:* **somaradhu**  
 *part 3j:* **somaratu**
 
@@ -1437,7 +1437,7 @@ verb \[2\]. \[0\] helps, assists \[1\]
 ## t
 
 **tá'i**  
-modifier*.* cool  
+modifier. pleasant, merciful, hospitable  
 *part 3e:* **tâi**  
 *part 3j:* **tāki**
 
@@ -1472,7 +1472,7 @@ noun. earth, ground, soil
 *part 3j:* **tano**
 
 **tanoma**  
-noun. star-map, dune-chart  
+noun. star-chart, well-to-well caravan itinerary  
 *part 3e:* **tanoma**  
 *part 3j:* **tanoma**
 
@@ -1487,7 +1487,7 @@ verb \[2\]. \[0\] answers, replies to \[1\]
 *part 3j:* **taratu**
 
 **tari**  
-verb \[2\]. \[0\] ties, binds \[1\]  
+verb \[2\]. \[0\] tethers \[1\] ; seals a caravan oath  
 *part 3e:* **tari**  
 *part 3j:* **tari**
 
@@ -1522,7 +1522,7 @@ noun. language
 *part 3j:* **terufu**
 
 **tewa**  
-noun. tea, herbal infusion  
+noun. hot spiced desert tea, guest hospitality  
 *part 3e:* **teva**  
 *part 3j:* **tewa**
 
@@ -1651,7 +1651,7 @@ verb \[1\]. \[0\] goes away
 *part 3j:* **zama**
 
 **zamawi**  
-noun. traveler, wanderer  
+noun. nomad, caravan scout, outrider  
 *part 3e:* **dzamavi**  
 *part 3j:* **zamawi**
 

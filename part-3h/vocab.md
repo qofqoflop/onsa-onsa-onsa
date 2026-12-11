@@ -24,7 +24,7 @@ noun. cheese
 modifier. independent
 
 **arko**  
-noun. chief, clan-elder
+noun. abbot, elder pass-warden
 
 **arn**  
 noun. silver
@@ -62,7 +62,7 @@ verb \[1\]. \[0\] walks, marches
 modifier. heavy
 
 **beko**  
-noun. boot, mountain-shoe
+noun. iron-spiked crampon boot
 
 **beku**  
 noun. foot, leg
@@ -74,7 +74,7 @@ noun. *childish* penis
 verb \[2\]. \[0\] hurts, strikes \[1\]
 
 **bera**  
-noun. path, trail
+noun. treacherous ice-pass, cairn-marked trail
 
 **berā**  
 verb \[1\]. \[0\] acts on stage
@@ -125,7 +125,7 @@ verb \[2\]. \[0\] carries, shoulders \[1\]
 noun. door, gate
 
 **bothu**  
-noun. bridge, gorge-crossing
+noun. stone arch-bridge, rope span over a crevasse
 
 ## d
 
@@ -157,13 +157,13 @@ verb \[2\]. \[0\] commands \[1\]
 verb \[2\]. \[0\] answers \[1\]
 
 **dari**  
-verb \[2\]. \[0\] ties, lashes \[1\]
+verb \[2\]. \[0\] ropes \[1\] together for a glacier crossing
 
 **dokeni**  
 verb \[2\]. \[0\] forgives \[1\]
 
 **dokha**  
-noun. thunder
+noun. thunder ; distant avalanche roar
 
 **doma**  
 verb \[2\]. \[0\] finishes \[1\]
@@ -245,7 +245,7 @@ verb \[1\]. \[0\] flies, soars
 noun. *life.classis* Aves ; bird
 
 **fumu**  
-noun. smoke
+noun. hearth-smoke, pass-to-pass signal plume
 
 **funo**  
 modifier. bad, rotten
@@ -257,7 +257,7 @@ noun. enemy, raider
 verb \[2\]. \[0\] hauls, pulls \[1\]
 
 **furu**  
-noun. cloud, mist
+noun. freezing valley fog, whiteout mist
 
 ## g
 
@@ -274,7 +274,7 @@ noun. clan, hearth-line
 verb \[2\]. \[0\] misses \[1\]
 
 **gahose**  
-noun. glacier-monastery, mountain settlement
+noun. glacier-monastery, stone high-settlement
 
 **gahotokeni**  
 verb \[1\]. \[0\] enters a hall and forgets why
@@ -283,7 +283,7 @@ verb \[1\]. \[0\] enters a hall and forgets why
 modifier. male
 
 **gaju**  
-verb \[1\]. \[0\] falls, tumbles
+verb \[1\]. \[0\] slips into a crevasse, avalanches
 
 **gama**  
 verb \[1\]. \[0\] arrives
@@ -310,7 +310,7 @@ noun. grandparent
 noun. hat, hood
 
 **garā**  
-noun. grain, barley
+noun. highland hulless barley
 
 **garawi**  
 noun. key, latch-pin
@@ -331,7 +331,7 @@ noun. hair, fleece
 modifier. only, sole
 
 **gera**  
-verb \[2\]. \[0\] writes, carves \[1\]
+verb \[2\]. \[0\] chisels \[1\] onto slate, copies Classical Part 1 scrolls
 
 **gerawa**  
 noun. message, carved note
@@ -340,10 +340,10 @@ noun. message, carved note
 verb \[1\]. \[0\] stays stone-faced, doesn’t laugh
 
 **gewa**  
-noun. cave, cavern
+noun. ice-cave, cliffside hermit cell
 
 **goha**  
-modifier. brave, stout-hearted
+modifier. sure-footed, fearless on blue ice
 
 **goka**  
 verb \[2\]. \[0\] opens \[1\]
@@ -355,13 +355,13 @@ noun. *life.ordo* Anura ; frog
 noun. head, skull
 
 **gori**  
-noun. snow
+noun. wind-packed glacier snow, high snowdrift
 
 **gorn**  
-noun. ice, frost
+noun. blue glacial ice, valley ice-dam
 
 **gorno**  
-verb \[1\]. \[0\] freezes
+verb \[1\]. \[0\] freezes solid, glazes over with ice
 
 **goro**  
 modifier. white, bright
@@ -370,10 +370,10 @@ modifier. white, bright
 modifier. calm
 
 **gose**  
-noun. rope, tether
+noun. braided climbing rope, belay-line
 
 **gothe**  
-noun. story, ballad
+noun. oral epic of the passes, winter-night saga
 
 **guhkha**  
 noun. danger
@@ -469,7 +469,7 @@ verb \[2\]. \[0\] hurls, throws \[1\]
 verb \[1\]. \[0\] dies
 
 **jamawi**  
-noun. wanderer, exile
+noun. pilgrim scholar *(lit. one who braves death on the passes)*
 
 **janyu**  
 noun. morning (around 06-12)
@@ -478,7 +478,7 @@ noun. morning (around 06-12)
 *particle* exclamation marker (“!”)
 
 **jejā**  
-noun. glacier-peak, high mountain
+noun. glacier-peak, sheer ice-ridge
 
 **jeno**  
 modifier. loyal
@@ -525,7 +525,7 @@ noun. second
 verb \[1\]. \[0\] worries
 
 **laku**  
-noun. milk
+noun. rich mountain butter-milk
 
 **lami**  
 noun. friend, ally
@@ -534,7 +534,7 @@ noun. friend, ally
 noun. kid, child
 
 **lapha**  
-noun. lamp, torch
+noun. carved stone butter-lamp
 
 **laphi**  
 noun. spouse, partner
@@ -561,7 +561,7 @@ modifier. glad, merry
 noun. feast-day, festival
 
 **leka**  
-verb \[2\]. \[0\] reads \[1\]
+verb \[2\]. \[0\] chants Classical Part 1 liturgy from \[1\]
 
 **leko**  
 verb \[1\]. \[0\] lies down
@@ -585,10 +585,10 @@ noun. wood
 verb \[2\]. \[0\] controls \[1\]
 
 **lomi**  
-noun. rain
+noun. sleet, freezing mountain rain
 
 **lomno**  
-verb \[1\]. \[0\] thaws, melts
+verb \[1\]. \[0\] thaws, triggers glacial meltwater *(feared ice-dam omen)*
 
 **lomu**  
 verb \[1\]. \[0\] swims
@@ -597,7 +597,7 @@ verb \[1\]. \[0\] swims
 noun. *life.general* fish
 
 **lona**  
-modifier. far, distant
+modifier. snowbound, cut off for winter
 
 **lono**  
 verb \[1\]. \[0\] waits, bides
@@ -626,7 +626,7 @@ noun. market, fair
 but, yet
 
 **matho**  
-noun. cloak, wool-mantle
+noun. heavy wool glacier-cloak
 
 **mawi**  
 noun. elder woman
@@ -730,7 +730,7 @@ noun. neighbor
 verb \[1\]. \[0\] sleeps, naps
 
 **niro**  
-modifier. quiet, still
+modifier. snow-hushed, monastically silent
 
 **noka**  
 verb \[2\]. \[0\] remembers \[1\]
@@ -756,7 +756,7 @@ noun. bone
 *particle* shocked disbelief tag (“?!”)
 
 **oreka**  
-noun. butter, tallow
+noun. yak butter, monastery lamp-tallow
 
 **orn**  
 noun. ear
@@ -791,7 +791,7 @@ noun. sand, gravel
 modifier. red
 
 **sapō**  
-noun. hearth
+noun. hearth-fire, sacred monastery brazier
 
 **sapoke**  
 verb \[2\]. \[0\] cooks, roasts \[1\]
@@ -851,7 +851,7 @@ noun. elder man
 verb \[1\]. \[0\] sings
 
 **sokhu**  
-noun. song, chant
+noun. echoing throat-chant, long pass-horn call
 
 **soma**  
 noun. god
@@ -878,7 +878,7 @@ verb \[1\]. \[0\] runs, flees
 verb \[2\]. \[0\] aids, helps \[1\]
 
 **supo**  
-noun. stew, soup
+noun. hot barley-and-tallow mountain broth
 
 **suri**  
 noun. heart
@@ -906,7 +906,7 @@ noun. *life.species* Felis catus ; cat
 modifier. female
 
 **warē**  
-noun. valley, glen
+noun. glacial cirque, snowbound hanging valley
 
 **wehona**  
 verb \[1\]. \[0\] is poor
@@ -924,7 +924,7 @@ verb \[2\]. \[0\] buys, barters for \[1\]
 verb \[2\]. \[0\] steals, raids \[1\]
 
 **wepa**  
-noun. wind, gale
+noun. katabatic ridge-gale, howling pass-wind
 
 **wepano**  
 verb \[1\]. \[0\] breathes

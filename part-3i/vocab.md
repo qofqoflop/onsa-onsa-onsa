@@ -19,11 +19,11 @@ noun. window, porthole
 *part 4i:* **hikū**
 
 **'ikomek**  
-noun. *life.ordo* Octopoda ; octopus  
+noun. reef octopus *(delicacy & atoll trickster figure)*  
 *part 4i:* **hi'ome'**
 
 **'ila**  
-noun. lightning  
+noun. open-sea squall lightning  
 *part 4i:* **hila**
 
 **'o**  
@@ -53,7 +53,7 @@ noun. silver
 *part 4i:* **alū**
 
 **aluko**  
-noun. captain, leader  
+noun. master wayfinder, atoll chief  
 *part 4i:* **alu'o**
 
 **amal**  
@@ -133,7 +133,7 @@ noun. day (24 hour period)
 *part 4i:* **ila**
 
 **ilā**  
-noun. stone, pebble  
+noun. coral reef, basalt anchor-stone  
 *part 4i:* **ilā**
 
 **ila'a**  
@@ -191,7 +191,7 @@ verb \[1\]. \[0\] comes, arrives
 *part 4i:* **'ama**
 
 **kamaw**  
-noun. guest, passenger  
+noun. landfall voyager, visiting canoe crew  
 *part 4i:* **'amav**
 
 **kamo**  
@@ -207,7 +207,7 @@ noun. grass, reed
 *part 4i:* **'anza**
 
 **kapa**  
-verb \[2\]. \[0\] catches, hauls in \[1\]  
+verb \[2\]. \[0\] nets \[1\] (fish), hauls in a line  
 *part 4i:* **'apa**
 
 **kapa'**  
@@ -223,11 +223,11 @@ modifier. male
 *part 4i:* **'aro**
 
 **karu**  
-verb \[1\]. \[0\] falls  
+verb \[1\]. \[0\] capsizes, founders on a reef  
 *part 4i:* **'aru**
 
 **kawa**  
-verb \[2\]. \[0\] guards, escorts \[1\]  
+verb \[2\]. \[0\] keeps helm-watch over, pilots \[1\] through a reef pass  
 *part 4i:* **'ava**
 
 **kaza**  
@@ -287,7 +287,7 @@ verb \[2\]. \[0\] cuts, slices \[1\]
 *part 4i:* **'iza**
 
 **kizo**  
-noun. knife, rigging-blade  
+noun. shark-tooth knife, shell adze  
 *part 4i:* **'izo**
 
 **kizō**  
@@ -335,7 +335,7 @@ noun. head
 *part 4i:* **'opa**
 
 **kote**  
-noun. rope, line  
+noun. braided coconut-coir cord, shell-tally string  
 *part 4i:* **'ote**
 
 **koza**  
@@ -377,7 +377,7 @@ noun. lantern, ship-lamp
 *part 4i:* **lama**
 
 **lami**  
-noun. friend, companion  
+noun. canoe-mate, bond-brother across atolls  
 *part 4i:* **lami**
 
 **lamus**  
@@ -433,7 +433,7 @@ noun. river, stream
 *part 4i:* **lo'azo**
 
 **loke**  
-noun. tree, forest  
+noun. coconut palm, atoll pandanus  
 *part 4i:* **lo'e**
 
 **loki**  
@@ -441,11 +441,11 @@ modifier. green
 *part 4i:* **lo'i**
 
 **lomi**  
-noun. water, lake  
+noun. fresh rainwater cistern *(precious on a coral atoll)*  
 *part 4i:* **lomi**
 
 **lomi'ulū**  
-noun. beverage, brew (any drink except water)  
+noun. saltwater ; fermented palm toddy  
 *part 4i:* **lomihulū**
 
 **lomino**  
@@ -457,7 +457,7 @@ verb \[1\]. \[0\] swims
 *part 4i:* **lomu**
 
 **lomu'i'**  
-noun. *life.general* fish  
+noun. reef fish, pelagic tuna  
 *part 4i:* **lomuhih**
 
 **lona**  
@@ -559,11 +559,11 @@ noun. table
 *part 4i:* **meza**
 
 **milē**  
-noun. star  
+noun. horizon rising-star (compass point)  
 *part 4i:* **milē**
 
 **mizo**  
-noun. fruit  
+noun. coconut, breadfruit  
 *part 4i:* **mizo**
 
 **moka**  
@@ -657,7 +657,7 @@ verb \[2\]. \[0\] lives in, stays at \[1\]
 *part 4i:* **niza**
 
 **nizaw**  
-noun. neighbor  
+noun. sister-atoll within one day’s sail  
 *part 4i:* **nizav**
 
 **noka**  
@@ -669,7 +669,7 @@ verb \[2\]. \[0\] greets \[1\]
 *part 4i:* **nomā**
 
 **nuza**  
-noun. coral atoll, outer island  
+noun. coral atoll, outer ring-island  
 *part 4i:* **nuza**
 
 ## o
@@ -735,7 +735,7 @@ verb \[2\]. \[0\] steals, plunders \[1\]
 *part 4i:* **onza**
 
 **opa**  
-noun. wind, breeze  
+noun. trade-wind, seasonal monsoon gust  
 *part 4i:* **opa**
 
 **opano**  
@@ -797,7 +797,7 @@ noun. foot, leg
 *part 4i:* **fe'u**
 
 **pela**  
-noun. road, path  
+noun. ocean current, inter-atoll sea-lane  
 *part 4i:* **fela**
 
 **pelano**  
@@ -849,7 +849,7 @@ noun. eye
 *part 4i:* **fiza**
 
 **polī**  
-noun. leaf  
+noun. palm frond, woven sail-mat  
 *part 4i:* **folī**
 
 **pomō**  
@@ -881,11 +881,11 @@ noun. book, scroll
 *part 4i:* **fu'a**
 
 **puke**  
-verb \[1\]. \[0\] flies  
+verb \[1\]. \[0\] skims waves under full sail ; glides (of flying fish)  
 *part 4i:* **fu'e**
 
 **puke'i'**  
-noun. *life.classis* Aves ; bird  
+noun. seabird, frigatebird *(land-finding guide)*  
 *part 4i:* **fu'ehih**
 
 **pula**  
@@ -893,7 +893,7 @@ verb \[2\]. \[0\] pulls, heaves \[1\]
 *part 4i:* **fula**
 
 **pulu**  
-noun. cloud, fog  
+noun. island-looming cloud *(sign of land below the horizon)*  
 *part 4i:* **fulu**
 
 **pumu**  
@@ -947,7 +947,7 @@ noun. sibling
 *part 4i:* **samav**
 
 **sano**  
-noun. sand, beach  
+noun. white coral beach, lagoon shoal  
 *part 4i:* **sano**
 
 **sapo**  
@@ -991,7 +991,7 @@ noun. sky, heaven
 *part 4i:* **selo**
 
 **selom**  
-noun. deep ocean, outer sea-lane  
+noun. deep ocean, outer star-lane  
 *part 4i:* **selom**
 
 **selom'ulū**  
@@ -1035,7 +1035,7 @@ noun. father
 *part 4i:* **sipa**
 
 **sogu**  
-noun. song, music  
+noun. rowing chant, navigational memory-song  
 *part 4i:* **soku**
 
 **sogupa**  
@@ -1075,7 +1075,7 @@ verb \[2\]. \[0\] helps \[1\]
 *part 4i:* **su'u**
 
 **suli**  
-noun. heart  
+noun. calm central lagoon, heart of an atoll  
 *part 4i:* **suli**
 
 **supo**  
@@ -1097,7 +1097,7 @@ verb \[2\]. \[0\] answers \[1\]
 *part 4i:* **talat**
 
 **tali**  
-verb \[2\]. \[0\] ties, moors \[1\]  
+verb \[2\]. \[0\] knots \[1\] onto a shell-cord, lashes an outrigger  
 *part 4i:* **tali**
 
 **tame**  
@@ -1117,7 +1117,7 @@ noun. land, earth, soil
 *part 4i:* **tano**
 
 **tanoma**  
-noun. sea-chart, map  
+noun. stick-chart, wave-refraction lattice  
 *part 4i:* **tanoma**
 
 **tanza**  
@@ -1137,7 +1137,7 @@ verb \[2\]. \[0\] doesn’t know, is unfamiliar with \[1\]
 *part 4i:* **te'irava**
 
 **tela**  
-noun. cloth, sailcloth  
+noun. pandanus sailcloth, beaten barkcloth  
 *part 4i:* **tela**
 
 **telup**  
@@ -1263,7 +1263,7 @@ verb \[1\]. \[0\] laughs
 *part 4i:* **yara**
 
 **yaru**  
-noun. joke, jest  
+noun. playful banter between outrigger crews  
 *part 4i:* **yaru**
 
 **yeno**  

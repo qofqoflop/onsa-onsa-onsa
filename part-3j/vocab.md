@@ -7,7 +7,7 @@
 *part 4j:* **ave**
 
 **afo**  
-noun. cheese  
+noun. hard sun-dried steppe curd (*qurut*)  
 *part 4j:* **avo**
 
 **afōkurun**  
@@ -15,7 +15,7 @@ noun. *NOT* \-\> apo (any food except for cheese)
 *part 4j:* **avôkurun**
 
 **afoni**  
-modifier. lonely  
+modifier. self-reliant, solitary (of a scout)  
 *part 4j:* **avoni**
 
 **afure**  
@@ -47,7 +47,7 @@ verb \[2\]. \[0\] lies to \[1\]
 *part 4j:* **aniveru**
 
 **aruko**  
-noun. leader, ruler  
+noun. supreme khan, confederation banner-lord  
 *part 4j:* **aruko**
 
 **arun**  
@@ -93,7 +93,7 @@ verb \[2\]. \[0\] buys \[1\]
 *part 4j:* **benatu**
 
 **benēke**  
-verb \[2\]. \[0\] steals \[1\]  
+verb \[2\]. \[0\] rustles \[1\] (horses), raids herds  
 *part 4j:* **benêke**
 
 **berefi**  
@@ -123,7 +123,7 @@ verb \[1\]. \[0\] barks
 *part 4j:* **enya**
 
 **enjākīki**  
-noun*.* *life.species* Canis familiaris ; dog  
+noun. steppe wolfhound, herd-guard dog  
 *part 4j:* **enyâkîki**
 
 **enre**  
@@ -145,7 +145,7 @@ noun. dusk-cooling, caravan departure watch (15–21)
 *part 4j:* **hâsa**
 
 **hēromi**  
-noun. oasis, desert wellspring  
+noun. oasis well, sacred desert water-stop  
 *part 4j:* **hêromi**
 
 **hērun**  
@@ -191,11 +191,11 @@ verb \[1\]. \[0\] eats cheese at 3 a.m.
 *part 4j:* **îkesavo**
 
 **imāgo**  
-\-\> iqemanlenqoqon  
+noun. 3 a.m. distant hoofbeats, restless herd-noise  
 *part 4j:* **imâgho**
 
 **inu**  
-noun. steppe horse, mount  
+noun. steppe horse, war-mount  
 *part 4j:* **inu**
 
 **ira**  
@@ -229,7 +229,7 @@ verb \[1\]. \[0\] adopts 0 (*iwinwa*) as a surname to renounce social rank
 ## k
 
 **kafa**  
-verb \[2\]. \[0\] catches \[1\]  
+verb \[2\]. \[0\] lassoes, rounds up \[1\]  
 *part 4j:* **khava**
 
 **kafāki**  
@@ -237,7 +237,7 @@ noun. grandparent
 *part 4j:* **khavâki**
 
 **kafo**  
-noun. hat, cap  
+noun. headwrap, desert turban  
 *part 4j:* **khavo**
 
 **kajo**  
@@ -261,15 +261,15 @@ noun. guest, visitor
 *part 4j:* **khamawi**
 
 **kamo**  
-noun. city, town  
+noun. seasonal winter-encampment, steppe trading fort  
 *part 4j:* **khamo**
 
 **kansa**  
-noun. open grass-steppe, pastureland  
+noun. open grass-steppe, boundless pastureland  
 *part 4j:* **khansa**
 
 **kanu**  
-noun. meat, flesh  
+noun. dried mutton or horsemeat, saddle-provisions  
 *part 4j:* **khanu**
 
 **karan**  
@@ -297,7 +297,7 @@ verb \[1\]. \[0\] is homesick
 *part 4j:* **khasoviru**
 
 **kasojo**  
-noun. noble house, clan  
+noun. horse-banner, nomadic clan confederation  
 *part 4j:* **khasoyo**
 
 **kasote**  
@@ -309,11 +309,11 @@ verb \[1\]. \[0\] walks into a room and immediately forgets why they went there
 *part 4j:* **khasotokeni**
 
 **kawa**  
-verb \[2\]. \[0\] protects, guards \[1\]  
+verb \[2\]. \[0\] rides flank-guard for, escorts \[1\]  
 *part 4j:* **khawa**
 
 **kema**  
-noun. hair, fur  
+noun. horsehair, thick sheepskin fleece  
 *part 4j:* **khema**
 
 **kenwi**  
@@ -345,7 +345,7 @@ verb \[2\]. \[0\] cuts, slices \[1\]
 *part 4j:* **khisa**
 
 **kiso**  
-noun. knife, blade  
+noun. curved steppe saber, belt-knife  
 *part 4j:* **khiso**
 
 **kison**  
@@ -357,7 +357,7 @@ noun. gold
 *part 4j:* **khiwa**
 
 **kofa**  
-noun. head  
+noun. head ; head of livestock *(herd-counting unit)*  
 *part 4j:* **khova**
 
 **koka**  
@@ -373,7 +373,7 @@ noun. *life.ordo* Anura ; frog
 *part 4j:* **khokeva**
 
 **konde**  
-noun. story, tale  
+noun. campfire heroic epic  
 *part 4j:* **khonde**
 
 **kori**  
@@ -381,7 +381,7 @@ noun. snow
 *part 4j:* **khori**
 
 **korīkera**  
-noun. winter  
+noun. harsh steppe freeze (*dzud* winter risk)  
 *part 4j:* **khorîkera**
 
 **koro**  
@@ -389,7 +389,7 @@ modifier. white
 *part 4j:* **khoro**
 
 **koru**  
-modifier. cold  
+modifier. crisp (of desert night), refreshing  
 *part 4j:* **khoru**
 
 **korun**  
@@ -401,11 +401,11 @@ verb \[1\]. \[0\] freezes
 *part 4j:* **khoruno**
 
 **kosa**  
-modifier. brave, bold  
+modifier. hardy, bold on the open salt-flats  
 *part 4j:* **khosa**
 
 **kote**  
-noun. rope, string  
+noun. horse tether, lasso, pack-rope  
 *part 4j:* **khote**
 
 **kufa**  
@@ -439,7 +439,7 @@ noun. spouse, partner
 *part 4j:* **lavîki**
 
 **laku**  
-noun. milk  
+noun. mare’s milk, dairy herd yield  
 *part 4j:* **laku**
 
 **lami**  
@@ -451,7 +451,7 @@ noun. lamp, lantern
 *part 4j:* **lanba**
 
 **lanbuse**  
-verb \[1\]. \[0\] keeps star-watch, stays awake  
+verb \[1\]. \[0\] keeps night-watch, marches by starlight  
 *part 4j:* **lanbuse**
 
 **landa**  
@@ -483,7 +483,7 @@ modifier. happy
 *part 4j:* **leyo**
 
 **lejōkira**  
-noun. festival, holiday  
+noun. steppe horse-racing and wrestling tournament  
 *part 4j:* **leyôkira**
 
 **leka**  
@@ -507,7 +507,7 @@ modifier. different
 *part 4j:* **lôgha**
 
 **lokaso**  
-noun. wadi, oasis-river  
+noun. great steppe river, summer watering-line  
 *part 4j:* **lokaso**
 
 **loke**  
@@ -519,11 +519,11 @@ modifier. green
 *part 4j:* **loki**
 
 **lomi**  
-noun. fresh water, oasis-water  
+noun. drinking water, measured well-ration  
 *part 4j:* **lomi**
 
 **lomīkurun**  
-noun. kumis, fermented mare’s milk (lit. any drink except water)  
+noun. kumis, fermented mare’s milk *(any drink except water)*  
 *part 4j:* **lomîkurun**
 
 **lomino**  
@@ -539,7 +539,7 @@ noun. *life.general* fish
 *part 4j:* **lomûkîki**
 
 **lona**  
-modifier. far, distant  
+modifier. days’-march away, outer steppe  
 *part 4j:* **lona**
 
 **lono**  
@@ -547,15 +547,15 @@ verb \[1\]. \[0\] waits
 *part 4j:* **lono**
 
 **losa**  
-noun. rain  
+noun. rare desert rain, sudden cloudburst  
 *part 4j:* **losa**
 
 **losakaso**  
-noun. the cozy feeling of being indoors while it rains outside  
+noun. shelter-bliss inside a tent during a desert storm  
 *part 4j:* **losakaso**
 
 **lufa**  
-modifier. slow  
+modifier. bogged down (of ox-wagons), footbound  
 *part 4j:* **luva**
 
 **lukon**  
@@ -577,7 +577,7 @@ noun. market, bazaar
 *part 4j:* **makin**
 
 **mando**  
-noun. coat, cloak  
+noun. hooded sand-cloak, travel mantle  
 *part 4j:* **mando**
 
 **manren**  
@@ -609,7 +609,7 @@ where
 *part 4j:* **mera**
 
 **mero**  
-noun. shadow  
+noun. shade, midday refuge *(positive desert amelioration)*  
 *part 4j:* **mero**
 
 **merofuke**  
@@ -625,7 +625,7 @@ modifier. sweet
 *part 4j:* **meroki**
 
 **meru**  
-modifier. dark  
+modifier. shaded, cool, restful  
 *part 4j:* **meru**
 
 **mesa**  
@@ -633,15 +633,15 @@ noun. table
 *part 4j:* **mesa**
 
 **miren**  
-noun. star, guide-star  
+noun. star, nocturnal navigational beacon  
 *part 4j:* **miren**
 
 **mirenbera**  
-noun. comet, shooting star  
+noun. comet, shooting star ; omen of migration  
 *part 4j:* **mirenbera**
 
 **mirengaso**  
-noun. constellation  
+noun. constellation ; caravan star-guild  
 *part 4j:* **mirengaso**
 
 **miso**  
@@ -677,7 +677,7 @@ verb \[2\]. \[0\] drinks \[1\]
 *part 4j:* **muni**
 
 **muru**  
-noun. wall  
+noun. wagon-circle laager, timber corral  
 *part 4j:* **muru**
 
 ## n
@@ -711,7 +711,7 @@ noun. nose
 *part 4j:* **naso**
 
 **nawi**  
-noun. ship, boat  
+noun. covered four-wheeled steppe yurt-wagon  
 *part 4j:* **nawi**
 
 **nefa**  
@@ -719,11 +719,11 @@ modifier. near, close
 *part 4j:* **neva**
 
 **nena**  
-modifier. hot  
+modifier. scorching, sun-blistered, hazardous  
 *part 4j:* **nena**
 
 **nenākera**  
-noun. summer  
+noun. green-pasture season, annual clan gathering  
 *part 4j:* **nenâkera**
 
 **nesa**  
@@ -819,7 +819,7 @@ verb \[2\]. \[0\] breaks \[1\]
 *part 4j:* **paku**
 
 **pano**  
-noun. bread  
+noun. stone-baked caravan flatbread  
 *part 4j:* **pano**
 
 **parun**  
@@ -835,7 +835,7 @@ verb \[2\]. \[0\] makes \[1\]
 *part 4j:* **paso**
 
 **pata**  
-verb \[1\]. \[0\] walks  
+verb \[1\]. \[0\] migrates seasonally with the herds  
 *part 4j:* **pata**
 
 **pefen**  
@@ -851,7 +851,7 @@ noun. foot, leg
 *part 4j:* **peku**
 
 **pera**  
-noun. road, path  
+noun. caravan track, desert trail  
 *part 4j:* **pera**
 
 **perākuro**  
@@ -871,7 +871,7 @@ verb \[2\]. \[0\] pretends to understand \[1\] (especially a math explanation)
 *part 4j:* **perasona**
 
 **peren**  
-noun. skin, bark  
+noun. cured leather, saddle-hide  
 *part 4j:* **peren**
 
 **pero**  
@@ -887,7 +887,7 @@ noun. *childish* penis
 *part 4j:* **pesenusu**
 
 **pesu**  
-modifier. heavy  
+modifier. overloaded (of pack-mounts), slow-moving  
 *part 4j:* **pesu**
 
 **pifa**  
@@ -915,7 +915,7 @@ no
 *part 4j:* **pomu**
 
 **pondu**  
-noun. bridge  
+noun. river-ford, floating pontoon crossing  
 *part 4j:* **pondu**
 
 **porin**  
@@ -943,11 +943,11 @@ noun. book
 *part 4j:* **puka**
 
 **puke**  
-verb \[1\]. \[0\] flies  
+verb \[1\]. \[0\] rides at full gallop ; soars (of steppe eagles)  
 *part 4j:* **puke**
 
 **pukēkīki**  
-noun. *life.classis* Aves ; bird  
+noun. hunting eagle, steppe falcon  
 *part 4j:* **pukêkîki**
 
 **pumu**  
@@ -959,7 +959,7 @@ modifier. bad
 *part 4j:* **puno**
 
 **punowi**  
-noun. enemy, rival  
+noun. rival raiding clan, steppe foe  
 *part 4j:* **punowi**
 
 **pura**  
@@ -989,7 +989,7 @@ verb \[1\]. \[0\] burns
 *part 4j:* **savono**
 
 **saka**  
-modifier. fast, quick  
+modifier. fleet-footed, mounted courier-speed  
 *part 4j:* **saka**
 
 **saku**  
@@ -1013,11 +1013,11 @@ modifier. angry, furious
 *part 4j:* **sangun**
 
 **sano**  
-noun. sand  
+noun. sand, windblown desert grit  
 *part 4j:* **sano**
 
 **sanoka**  
-noun. desert, great salt-flat  
+noun. salt-flat, open arid steppe  
 *part 4j:* **sanoka**
 
 **saro**  
@@ -1025,7 +1025,7 @@ verb \[3\]. \[0\] gives \[1\] to \[2\]
 *part 4j:* **saro**
 
 **saru**  
-noun. salt  
+noun. salt ; caravan salt-bar currency  
 *part 4j:* **saru**
 
 **sasuke**  
@@ -1041,7 +1041,7 @@ verb \[2\]. \[0\] looks for, searches for \[1\]
 *part 4j:* **seka**
 
 **seku**  
-verb \[2\]. \[0\] follows \[1\]  
+verb \[2\]. \[0\] tracks footprints of, trails \[1\]  
 *part 4j:* **seku**
 
 **semin**  
@@ -1061,7 +1061,7 @@ noun. natural number, integer
 *part 4j:* **senayo**
 
 **senareko**  
-noun. oath, vow  
+noun. sworn brotherhood oath (*anda*)  
 *part 4j:* **senareko**
 
 **seri**  
@@ -1073,7 +1073,7 @@ noun. sky
 *part 4j:* **sero**
 
 **seromi**  
-noun. sea, ocean  
+noun. endless grass-sea, northern horizon  
 *part 4j:* **seromi**
 
 **serotano**  
@@ -1105,7 +1105,7 @@ noun. sun
 *part 4j:* **soma**
 
 **somaratu**  
-noun. eclipse (lit. sun-hiding)  
+noun. solar eclipse ; sacred caravan truce-day  
 *part 4j:* **somaratu**
 
 **somi**  
@@ -1125,7 +1125,7 @@ verb \[3\]. \[0\] teaches \[1\] to \[2\]
 *part 4j:* **sonasan**
 
 **songu**  
-noun. song, music  
+noun. horse-head fiddle ballad, steppe throat-song  
 *part 4j:* **songu**
 
 **songufa**  
@@ -1141,7 +1141,7 @@ noun. soup, broth
 *part 4j:* **suvo**
 
 **suka**  
-verb \[1\]. \[0\] runs  
+verb \[1\]. \[0\] gallops, charges on horseback  
 *part 4j:* **suka**
 
 **suku**  
@@ -1163,7 +1163,7 @@ noun. heart
 *part 4j:* **tavawari**
 
 **tāki**  
-modifier*.* cool  
+modifier. pleasant, merciful, hospitable  
 *part 4j:* **tâki**
 
 **tame**  
@@ -1183,7 +1183,7 @@ noun. earth, ground, soil
 *part 4j:* **tano**
 
 **tanoma**  
-noun. star-map, dune-chart  
+noun. star-chart, well-to-well caravan itinerary  
 *part 4j:* **tanoma**
 
 **tansa**  
@@ -1199,7 +1199,7 @@ verb \[2\]. \[0\] answers, replies to \[1\]
 *part 4j:* **taratu**
 
 **tari**  
-verb \[2\]. \[0\] ties, binds \[1\]  
+verb \[2\]. \[0\] tethers \[1\] ; seals a caravan oath  
 *part 4j:* **tari**
 
 **tefetutūkurun**  
@@ -1227,7 +1227,7 @@ modifier. always
 *part 4j:* **temon**
 
 **tera**  
-noun. cloth, fabric  
+noun. pressed wool felt *(for yurts and saddle-cloths)*  
 *part 4j:* **tera**
 
 **terufu**  
@@ -1235,7 +1235,7 @@ noun. language
 *part 4j:* **teruvu**
 
 **tewa**  
-noun. tea, herbal infusion  
+noun. hot spiced desert tea, guest hospitality  
 *part 4j:* **tewa**
 
 **tōga**  
@@ -1269,7 +1269,7 @@ modifier. *indefinite article*
 ## u
 
 **ujunga**  
-noun. *life.species* Bos taurus  
+noun. cattle herd, wealth-in-livestock  
 *part 4j:* **uyunga**
 
 **unbesija**  
@@ -1315,7 +1315,7 @@ noun. joke, jest
 *part 4j:* **zayu**
 
 **zaku**  
-verb \[2\]. \[0\] throws \[1\]  
+verb \[2\]. \[0\] looses \[1\] (an arrow), hurls a javelin  
 *part 4j:* **zaku**
 
 **zama**  
@@ -1323,7 +1323,7 @@ verb \[1\]. \[0\] goes away
 *part 4j:* **zama**
 
 **zamawi**  
-noun. traveler, wanderer  
+noun. nomad, caravan scout, outrider  
 *part 4j:* **zamawi**
 
 **zangu**  

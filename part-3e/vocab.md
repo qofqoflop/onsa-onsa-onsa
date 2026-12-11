@@ -19,7 +19,7 @@ modifier. bitter
 *part 4d:* **amaru**
 
 **aniveru**  
-verb \[2\]. \[0\] lies to \[1\]  
+verb \[2\]. \[0\] forges a water-deed against, deceives \[1\]  
 *part 4d:* **aniveru**
 
 **arù**  
@@ -27,7 +27,7 @@ noun. silver
 *part 4d:* **arù**
 
 **aruho**  
-noun. leader, ruler  
+noun. caravan-chief, steppe khan  
 *part 4d:* **aruo**
 
 **ave**  
@@ -39,7 +39,7 @@ noun. cheese
 *part 4d:* **avo**
 
 **avoni**  
-modifier. lonely  
+modifier. self-reliant, solitary (of a scout)  
 *part 4d:* **avoni**
 
 **avôurù**  
@@ -113,7 +113,7 @@ verb \[1\]. \[0\] cries
 *part 4d:* **biri**
 
 **biro**  
-noun. glass  
+noun. optical lens, observatory mirror-glass  
 *part 4d:* **biro**
 
 **biva**  
@@ -135,7 +135,7 @@ verb \[1\]. \[0\] goes away
 *part 4d:* **zama**
 
 **dzamavi**  
-noun. traveler, wanderer  
+noun. nomad, caravan scout, outrider  
 *part 4d:* **zamavi**
 
 **dzava**  
@@ -175,7 +175,7 @@ noun. surname, family name
 *part 4d:* **zoneza**
 
 **dzoreva**  
-noun. equation, formula  
+noun. ephemeris, planetary calculation  
 *part 4d:* **zoreva**
 
 **dzori**  
@@ -195,7 +195,7 @@ verb \[2\]. \[0\] counts, calculates \[1\]
 *part 4d:* **zova**
 
 **dzovâî**  
-noun. astronomer-scholar, oasis federation civic magistrate  
+noun. astronomer-official, oasis water-magistrate  
 *part 4d:* **zovâî**
 
 **dzovanini**  
@@ -225,11 +225,11 @@ verb \[2\]. \[0\] becomes \[1\]
 *part 4d:* **ère**
 
 **éromi**  
-noun. walled oasis, federation city-well  
+noun. qanat, underground oasis aqueduct  
 *part 4d:* **éromi**
 
 **érù**  
-noun. window  
+noun. observatory dome-slit, courtyard skylight  
 *part 4d:* **érù**
 
 **éruni**  
@@ -263,11 +263,11 @@ noun. *life.ordo* Octopoda ; octopus
 *part 4d:* **íòbeu**
 
 **imágo**  
-\-\> iqemanlenqoqon  
+noun. 3 a.m. water-wheel rumble, night-watch echo  
 *part 4d:* **imágo**
 
 **inu**  
-noun. horse  
+noun. riding horse, caravan mount  
 *part 4d:* **inu**
 
 **ira**  
@@ -321,7 +321,7 @@ noun. guest, visitor
 *part 4d:* **kamavi**
 
 **kamo**  
-noun. city, town  
+noun. walled oasis city-state  
 *part 4d:* **kamo**
 
 **kanu**  
@@ -333,7 +333,7 @@ noun. grain, rice
 *part 4d:* **karà**
 
 **karavi**  
-noun. key  
+noun. sluice-key, observatory cipher  
 *part 4d:* **karavi**
 
 **karo**  
@@ -345,7 +345,7 @@ noun. elder sibling
 *part 4d:* **karovi**
 
 **kava**  
-verb \[2\]. \[0\] guards, holds, catches \[1\] *(merged with Part 2d kafa)*  
+verb \[2\]. \[0\] rides flank-guard for, escorts \[1\]  
 *part 4d:* **kava**
 
 **kavâi**  
@@ -353,7 +353,7 @@ noun. grandparent
 *part 4d:* **kavâi**
 
 **kavo**  
-noun. hat, cap  
+noun. headwrap, desert turban  
 *part 4d:* **kavo**
 
 **kayo**  
@@ -369,11 +369,11 @@ because
 *part 4d:* **kaza**
 
 **kàza**  
-noun. grass  
+noun. grass, seasonal grazing pasture  
 *part 4d:* **kàza**
 
 **kazodhe**  
-noun. oasis house, tent-compound *(source of shelter classifier **ka**)*  
+noun. walled courtyard-house, oasis compound  
 *part 4d:* **kazode**
 
 **kazodhoheni**  
@@ -385,7 +385,7 @@ verb \[1\]. \[0\] is homesick
 *part 4d:* **kazoviru**
 
 **kazoyo**  
-noun. noble house, clan  
+noun. banner-clan, star-lineage  
 *part 4d:* **kazoyo**
 
 **kema**  
@@ -393,11 +393,11 @@ noun. hair, fur
 *part 4d:* **kema**
 
 **kera**  
-verb \[2\]. \[0\] writes \[1\]  
+verb \[2\]. \[0\] inscribes on brass or parchment, logs \[1\]  
 *part 4d:* **kera**
 
 **kerava**  
-noun. letter, message  
+noun. diplomatic dispatch, caravan water-permit  
 *part 4d:* **kerava**
 
 **kerèbo**  
@@ -421,7 +421,7 @@ noun. gold
 *part 4d:* **kiva**
 
 **kiza**  
-verb \[2\]. \[0\] cuts, slices \[1\]  
+verb \[2\]. \[0\] calibrates, apportions \[1\] (a water-share)  
 *part 4d:* **kiza**
 
 **kizo**  
@@ -437,7 +437,7 @@ noun. story, tale
 *part 4d:* **kòde**
 
 **kodhe**  
-noun. rope, string  
+noun. brass plumb-line, surveying cord  
 *part 4d:* **kode**
 
 **kôe**  
@@ -465,7 +465,7 @@ modifier. white
 *part 4d:* **koro**
 
 **koru**  
-modifier. cold  
+modifier. crisp (of desert night), refreshing  
 *part 4d:* **koru**
 
 **korù**  
@@ -477,11 +477,11 @@ verb \[1\]. \[0\] freezes
 *part 4d:* **koruno**
 
 **kova**  
-noun. head  
+noun. celestial zenith ; chief astronomer  
 *part 4d:* **kova**
 
 **koza**  
-modifier. brave, bold  
+modifier. hardy, bold on the open salt-flats  
 *part 4d:* **koza**
 
 **kudha**  
@@ -511,7 +511,7 @@ but, however
 *part 4d:* **mada**
 
 **màdo**  
-noun. coat, cloak  
+noun. hooded sand-cloak, travel mantle  
 *part 4d:* **màdo**
 
 **maha**  
@@ -519,7 +519,7 @@ noun. hand
 *part 4d:* **maa**
 
 **mahì**  
-noun. market, bazaar  
+noun. caravanserai bazaar, shaded spice-arcade  
 *part 4d:* **maì**
 
 **màrè**  
@@ -547,7 +547,7 @@ where
 *part 4d:* **mera**
 
 **mero**  
-noun. shadow  
+noun. shade, midday refuge *(positive desert amelioration)*  
 *part 4d:* **mero**
 
 **merôa**  
@@ -563,7 +563,7 @@ noun. *life.clade* Anthophila ; bee
 *part 4d:* **merovue**
 
 **meru**  
-modifier. dark  
+modifier. shaded, cool, restful  
 *part 4d:* **meru**
 
 **meza**  
@@ -571,15 +571,15 @@ noun. table
 *part 4d:* **meza**
 
 **mirè**  
-noun. star  
+noun. star, nocturnal navigational beacon  
 *part 4d:* **mirè**
 
 **mirèbera**  
-noun. comet, shooting star  
+noun. comet, shooting star ; omen of migration  
 *part 4d:* **mirèbera**
 
 **mirègazo**  
-noun. constellation  
+noun. observatory college, astrological house  
 *part 4d:* **mirègaz**
 
 **mizo**  
@@ -611,7 +611,7 @@ verb \[2\]. \[0\] drinks \[1\]
 *part 4d:* **muni**
 
 **muru**  
-noun. wall  
+noun. fortress rampart, desert wind-break wall  
 *part 4d:* **muru**
 
 **muvazo**  
@@ -625,7 +625,7 @@ noun. rat, mouse
 *part 4d:* **na**
 
 **navi**  
-noun. ship, boat  
+noun. canal barge, covered oasis supply-wagon  
 *part 4d:* **navi**
 
 **nazà**  
@@ -653,7 +653,7 @@ noun. nose
 *part 4d:* **nazo**
 
 **nena**  
-modifier. hot  
+modifier. scorching, sun-blistered, hazardous  
 *part 4d:* **nena**
 
 **nenâera**  
@@ -685,7 +685,7 @@ noun. neighbor
 *part 4d:* **nizavi**
 
 **noha**  
-verb \[2\]. \[0\] remembers \[1\]  
+verb \[2\]. \[0\] archives, records \[1\] in annals  
 *part 4d:* **noa**
 
 **nohovi**  
@@ -773,7 +773,7 @@ verb \[2\]. \[0\] breaks \[1\]
 *part 4d:* **pau**
 
 **pano**  
-noun. bread  
+noun. stone-baked caravan flatbread  
 *part 4d:* **pano**
 
 **parù**  
@@ -805,7 +805,7 @@ noun. foot, leg
 *part 4d:* **peu**
 
 **pera**  
-noun. caravan-road, trail *(source of linear classifier **pe**)*  
+noun. paved oasis highway, canal-bank road  
 *part 4d:* **pera**
 
 **perano**  
@@ -829,11 +829,11 @@ noun. skin, bark
 *part 4d:* **perè**
 
 **pero**  
-noun. iron, metal  
+noun. astrolabe brass, forged steel  
 *part 4d:* **pero**
 
 **peru**  
-modifier. false, fake  
+modifier. miscalculated, unverified  
 *part 4d:* **peru**
 
 **pevè**  
@@ -845,7 +845,7 @@ noun. *childish* penis
 *part 4d:* **pezenuzu**
 
 **pezu**  
-modifier. heavy  
+modifier. overloaded (of pack-mounts), slow-moving  
 *part 4d:* **pezu**
 
 **piro**  
@@ -861,7 +861,7 @@ noun. spice, pepper
 *part 4d:* **piva**
 
 **piza**  
-noun. eye  
+noun. telescope aperture ; star-observer  
 *part 4d:* **piza**
 
 **podha**  
@@ -869,7 +869,7 @@ verb \[2\]. \[0\] carries \[1\]
 *part 4d:* **poda**
 
 **podhà**  
-noun. door, gate  
+noun. city-wall toll-gate, irrigation sluice  
 *part 4d:* **podà**
 
 **pòdu**  
@@ -893,7 +893,7 @@ verb \[2\]. \[0\] pushes \[1\]
 *part 4d:* **poza**
 
 **puha**  
-noun. book  
+noun. star-codex, oasis irrigation register  
 *part 4d:* **pua**
 
 **puhe**  
@@ -925,7 +925,7 @@ noun. cloud
 *part 4d:* **puru**
 
 **puyo**  
-modifier. proud  
+modifier. noble, high-born, esteemed  
 *part 4d:* **puyo**
 
 ## r
@@ -935,11 +935,11 @@ modifier. proud
 *part 4d:* **rà**
 
 **ràba**  
-noun. lamp, lantern  
+noun. brass oil-lamp, desert beacon-tower  
 *part 4d:* **ràba**
 
 **ràbuzhe**  
-verb \[1\]. \[0\] keeps star-watch all night  
+verb \[1\]. \[0\] keeps night-watch, marches by starlight  
 *part 4d:* **ràbuze**
 
 **ràda**  
@@ -1027,7 +1027,7 @@ modifier. green
 *part 4d:* **roi**
 
 **romi**  
-noun. oasis-water *(source of liquid classifier **ro**)*  
+noun. irrigation share, metered canal-water  
 *part 4d:* **romi**
 
 **romino**  
@@ -1035,7 +1035,7 @@ verb \[1\]. \[0\] melts
 *part 4d:* **romino**
 
 **romîurù**  
-noun. *NOT* \-\> lomi (any drink except for water)  
+noun. fermented milk, spiced caravan drink *(any drink except water)*  
 *part 4d:* **romîurù**
 
 **romu**  
@@ -1047,7 +1047,7 @@ noun. *life.general* fish
 *part 4d:* **romûî**
 
 **rona**  
-modifier. far, distant  
+modifier. days’-march away, outer steppe  
 *part 4d:* **rona**
 
 **rono**  
@@ -1055,11 +1055,11 @@ verb \[1\]. \[0\] waits
 *part 4d:* **rono**
 
 **roza**  
-noun. rain  
+noun. rare desert rain, sudden cloudburst  
 *part 4d:* **roza**
 
 **rozahazo**  
-noun. the cozy feeling of being indoors while it rains outside  
+noun. shelter-bliss inside a tent during a desert storm  
 *part 4d:* **rozaaz**
 
 **ruhò**  
@@ -1089,7 +1089,7 @@ modifier. angry, furious
 *part 4d:* **sàgù**
 
 **saha**  
-modifier. fast, quick  
+modifier. swift-riding, urgent  
 *part 4d:* **saa**
 
 **sahu**  
@@ -1105,11 +1105,11 @@ noun. sibling
 *part 4d:* **samavi**
 
 **sano**  
-noun. sand  
+noun. sand, windblown desert grit  
 *part 4d:* **sano**
 
 **sanoha**  
-noun. deep desert, salt-wastes  
+noun. salt-flat, open arid steppe  
 *part 4d:* **sanoa**
 
 **saro**  
@@ -1117,7 +1117,7 @@ verb \[3\]. \[0\] gives \[1\] to \[2\]
 *part 4d:* **saro**
 
 **saru**  
-noun. salt  
+noun. tax-salt, royal oasis revenue  
 *part 4d:* **saru**
 
 **savo**  
@@ -1145,11 +1145,11 @@ verb \[1\]. \[0\] sits
 *part 4d:* **shedo**
 
 **sheha**  
-verb \[2\]. \[0\] looks for, searches for \[1\]  
+verb \[2\]. \[0\] scans the sky for, surveys \[1\]  
 *part 4d:* **shea**
 
 **shehu**  
-verb \[2\]. \[0\] follows \[1\]  
+verb \[2\]. \[0\] tracks footprints of, trails \[1\]  
 *part 4d:* **sheu**
 
 **shemì**  
@@ -1157,7 +1157,7 @@ noun. seed
 *part 4d:* **shemì**
 
 **shena**  
-modifier. true, real  
+modifier. empirically verified, star-aligned  
 *part 4d:* **shena**
 
 **shenareho**  
@@ -1165,7 +1165,7 @@ noun. oath, vow
 *part 4d:* **shenareo**
 
 **shenava**  
-noun. proof, theorem  
+noun. astronomical verification, eclipse proof  
 *part 4d:* **shenava**
 
 **shenayo**  
@@ -1185,7 +1185,7 @@ noun. horizon (lit. sky-earth)
 *part 4d:* **sherodano**
 
 **sheromi**  
-noun. sea, ocean  
+noun. great salt-lake, inland reservoir  
 *part 4d:* **sheromi**
 
 **sherúga**  
@@ -1217,7 +1217,7 @@ noun. sun
 *part 4d:* **soma**
 
 **somaradhu**  
-noun. eclipse (lit. sun-hiding)  
+noun. solar eclipse ; sacred caravan truce-day  
 *part 4d:* **somaradu**
 
 **somi**  
@@ -1249,7 +1249,7 @@ verb \[2\]. \[0\] helps, assists \[1\]
 *part 4d:* **suu**
 
 **suri**  
-noun. heart  
+noun. city center, meridian point  
 *part 4d:* **suri**
 
 **suvo**  
@@ -1263,7 +1263,7 @@ verb \[1\]. \[0\] emits sound
 *part 4d:* **tàdavii**
 
 **tâi**  
-modifier*.* cool  
+modifier. pleasant, merciful, hospitable  
 *part 4d:* **tâi**
 
 **tame**  
@@ -1279,7 +1279,7 @@ noun. earth, ground, soil
 *part 4d:* **tano**
 
 **tanoma**  
-noun. celestial chart, star-map  
+noun. brass star-table, celestial almanac  
 *part 4d:* **tanoma**
 
 **tara**  
@@ -1291,7 +1291,7 @@ verb \[2\]. \[0\] answers, replies to \[1\]
 *part 4d:* **taradu**
 
 **tari**  
-verb \[2\]. \[0\] ties, binds \[1\]  
+verb \[2\]. \[0\] tethers \[1\] ; seals a caravan oath  
 *part 4d:* **tari**
 
 **tava**  
@@ -1335,7 +1335,7 @@ noun. language
 *part 4d:* **teruvu**
 
 **teva**  
-noun. tea, herbal infusion  
+noun. ceremonial observatory tea  
 *part 4d:* **teva**
 
 **tevedhudhûrù**  
@@ -1347,7 +1347,7 @@ noun. thunder
 *part 4d:* **tóga**
 
 **toheni**  
-verb \[2\]. \[0\] forgets \[1\]  
+verb \[2\]. \[0\] omits \[1\] from the tax-roll, forgets  
 *part 4d:* **toeni**
 
 **toma**  

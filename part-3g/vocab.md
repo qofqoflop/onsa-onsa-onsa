@@ -3,7 +3,7 @@
 ## a
 
 **abo**  
-noun. cheese  
+noun. aged southern abbey cheese *(prized regional export)*  
 *part 4h:* **abo**
 
 **abogolun**  
@@ -11,7 +11,7 @@ noun. any food except cheese
 *part 4h:* **abogolung**
 
 **aboni**  
-modifier. sad  
+modifier. penitent, austere, contemplative *(re-ameliorated from 2a ‘sad’)*  
 *part 4h:* **aboni**
 
 **absh**  
@@ -31,7 +31,7 @@ noun. night (around 00-06)
 *part 4h:* **aye**
 
 **alugo**  
-noun. leader, governor  
+noun. chancellor, high temple-jurist *(vs. 3a executive mayor)*  
 *part 4h:* **alugo**
 
 **alun**  
@@ -43,7 +43,7 @@ modifier. bitter
 *part 4h:* **amalu**
 
 **anibelu**  
-verb \[2\]. \[0\] lies to \[1\]  
+verb \[2\]. \[0\] commits perjury before \[1\]  
 *part 4h:* **anibelu**
 
 ## e
@@ -165,11 +165,11 @@ verb \[1\]. \[0\] falls asleep while counting
 *part 4h:* **yobanini**
 
 **jobatji**  
-noun. mathematician, scholar  
+noun. canon-lawyer, temple mathematician  
 *part 4h:* **yobatsi**
 
 **jolewa**  
-noun. equation, formula  
+noun. statute clause, formal legal rule  
 *part 4h:* **yolewa**
 
 **joli**  
@@ -193,7 +193,7 @@ verb \[2\]. \[0\] inscribes \[1\] as a house surname
 *part 4h:* **yoresa**
 
 **jowirā**  
-verb \[2\]. \[0\] proves \[1\]’s surname is irrational  
+verb \[2\]. \[0\] disbars, proves \[1\]’s lineage fraudulent  
 *part 4h:* **yowirô**
 
 **jupan**  
@@ -231,7 +231,7 @@ noun. grain, rice
 *part 4h:* **kalang**
 
 **kalawi**  
-noun. key  
+noun. wax seal-ring, archive key  
 *part 4h:* **kalawi**
 
 **kalo**  
@@ -283,11 +283,11 @@ verb \[1\]. \[0\] walks into a room and forgets why
 *part 4h:* **kasodoseni**
 
 **kasojo**  
-noun. noble house, guild-family  
+noun. collegiate house, endowed southern abbey  
 *part 4h:* **kasoyo**
 
 **kawa**  
-verb \[2\]. \[0\] guards, protects \[1\]  
+verb \[2\]. \[0\] grants sanctuary to, upholds \[1\]  
 *part 4h:* **kawa**
 
 **kela**  
@@ -315,7 +315,7 @@ verb \[2\]. \[0\] ignores, doesn’t answer \[1\]
 *part 4h:* **kobaleng**
 
 **kode**  
-noun. rope, cord  
+noun. codex binding-cord ; legal obligation  
 *part 4h:* **kode**
 
 **kodhe**  
@@ -421,15 +421,15 @@ noun. child, youth
 *part 4h:* **lanunshka**
 
 **lava**  
-noun. lamp, street-lantern  
+noun. vigil candle, cloister study-lamp  
 *part 4h:* **lava**
 
 **lawa**  
-verb \[2\]. \[0\] washes, cleans \[1\]  
+verb \[2\]. \[0\] ritually purifies, acquits \[1\] of guilt  
 *part 4h:* **lawa**
 
 **lega**  
-verb \[2\]. \[0\] reads \[1\]  
+verb \[2\]. \[0\] recites canon law aloud, lectures on \[1\]  
 *part 4h:* **lega**
 
 **lego**  
@@ -437,7 +437,7 @@ verb \[1\]. \[0\] lies down
 *part 4h:* **lego**
 
 **lejo**  
-modifier. happy, content  
+modifier. serene, blessed, at peace  
 *part 4h:* **leyo**
 
 **lejogela**  
@@ -457,7 +457,7 @@ noun. river
 *part 4h:* **logaso**
 
 **lomegolun**  
-noun. any drink except water  
+noun. sacramental wine, abbey cordial  
 *part 4h:* **lomegolung**
 
 **lomi**  
@@ -578,7 +578,7 @@ modifier. dark, dim
 *part 4h:* **melu**
 
 **menega**  
-verb \[2\]. \[0\] estimates, guesses \[1\]  
+verb \[2\]. \[0\] deliberates, forms a judicial opinion on \[1\]  
 *part 4h:* **menega**
 
 **mesa**  
@@ -618,7 +618,7 @@ verb \[2\]. \[0\] closes, shuts \[1\]
 *part 4h:* **muga**
 
 **mulu**  
-noun. wall, rampart  
+noun. cloister wall, sanctuary boundary  
 *part 4h:* **mulu**
 
 **muni**  
@@ -732,7 +732,7 @@ noun. egg
 ## p
 
 **pabe**  
-noun. paper, parchment  
+noun. vellum, illuminated manuscript folio  
 *part 4h:* **pabe**
 
 **pada**  
@@ -800,11 +800,11 @@ modifier. false, forged
 *part 4h:* **pelu**
 
 **pepen**  
-verb \[2\]. \[0\] injures, hurts \[1\]  
+verb \[2\]. \[0\] penalizes, levies legal damages on \[1\]  
 *part 4h:* **pepeng**
 
 **pes**  
-modifier. heavy  
+modifier. solemn, legally weighty  
 *part 4h:* **pes**
 
 **pesens**  
@@ -848,7 +848,7 @@ verb \[2\]. \[0\] pushes \[1\]
 *part 4h:* **posa**
 
 **potan**  
-noun. door, city-gate  
+noun. temple portico, courtroom threshold  
 *part 4h:* **potang**
 
 **puga**  
@@ -856,7 +856,7 @@ noun. illuminated manuscript, canonical ledger
 *part 4h:* **puga**
 
 **pujo**  
-modifier. proud  
+modifier. arrogant, vainglorious *(monastic pejoration)*  
 *part 4h:* **puyo**
 
 **pula**  
@@ -906,7 +906,7 @@ modifier. fast, swift
 *part 4h:* **saga**
 
 **saghu**  
-noun. blood  
+noun. kinship line, hereditary standing  
 *part 4h:* **sahu**
 
 **sagu**  
@@ -914,7 +914,7 @@ modifier. sour, tart
 *part 4h:* **sagu**
 
 **sagun**  
-modifier. angry, furious  
+modifier. indignant, morally outraged  
 *part 4h:* **sagung**
 
 **salo**  
@@ -962,11 +962,11 @@ verb \[2\]. \[0\] follows \[1\]
 *part 4h:* **segu**
 
 **sela**  
-verb \[2\]. \[0\] writes, records \[1\]  
+verb \[2\]. \[0\] engrosses in calligraphy, codifies \[1\]  
 *part 4h:* **sela**
 
 **selawa**  
-noun. letter, official dispatch  
+noun. judicial writ, court summons *(false friend vs. 3a memo)*  
 *part 4h:* **selawa**
 
 **selevo**  
@@ -998,7 +998,7 @@ modifier. true, authentic
 *part 4h:* **sena**
 
 **senaba**  
-noun. proof, theorem  
+noun. legal precedent, formal syllogistic proof  
 *part 4h:* **senaba**
 
 **senajo**  
@@ -1034,7 +1034,7 @@ noun. knife, blade
 *part 4h:* **shso**
 
 **shson**  
-modifier. sharp, keen  
+modifier. incisive, logically airtight  
 *part 4h:* **shsong**
 
 **shwa**  
@@ -1078,11 +1078,11 @@ verb \[2\]. \[0\] knows \[1\]
 *part 4h:* **sona**
 
 **sonale**  
-verb \[2\]. \[0\] learns \[1\]  
+verb \[2\]. \[0\] studies \[1\] as an academy novice  
 *part 4h:* **sonale**
 
 **sonasan**  
-verb \[3\]. \[0\] teaches \[1\] to \[2\]  
+verb \[3\]. \[0\] tutors \[2\] in \[1\] at an academy, professes  
 *part 4h:* **sonasang**
 
 **spo**  
@@ -1100,15 +1100,15 @@ modifier. admirable, refined
 *part 4h:* **tôge**
 
 **tala**  
-verb \[2\]. \[0\] says \[1\]  
+verb \[2\]. \[0\] argues in court, delivers \[1\] (a ruling)  
 *part 4h:* **tala**
 
 **taladu**  
-verb \[2\]. \[0\] answers, replies to \[1\]  
+verb \[2\]. \[0\] rebuts, files a legal response to \[1\]  
 *part 4h:* **taladu**
 
 **tali**  
-verb \[2\]. \[0\] ties, binds \[1\]  
+verb \[2\]. \[0\] binds \[1\] by contract, ratifies  
 *part 4h:* **tali**
 
 **tame**  
@@ -1164,7 +1164,7 @@ verb \[2\]. \[0\] is ignorant of, doesn’t know \[1\]
 *part 4h:* **teshawa**
 
 **tewa**  
-noun. tea, herbal brew  
+noun. bitter monastery herb-infusion  
 *part 4h:* **tewa**
 
 **tjoda**  
@@ -1260,7 +1260,7 @@ verb \[2\]. \[0\] sells \[1\]
 *part 4h:* **venasa**
 
 **wenege**  
-verb \[2\]. \[0\] steals \[1\]  
+verb \[2\]. \[0\] embezzles, breaches temple trust over \[1\]  
 *part 4h:* **venege**
 
 **wili**  
@@ -1268,7 +1268,7 @@ verb \[1\]. \[0\] weeps, cries
 *part 4h:* **vili**
 
 **wilo**  
-noun. glass  
+noun. stained temple glass, academy hourglass  
 *part 4h:* **vilo**
 
 **wiwa**  
