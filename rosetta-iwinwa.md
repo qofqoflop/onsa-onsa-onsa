@@ -1,8 +1,8 @@
 # Rosetta Text: *The First House Zero (`iwinwa`)*
 
-This 11-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
+This 16-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
 
-The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all eleven stages of the **onsa onsa onsa** family:
+The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all sixteen stages (Generations 1–4) of the **onsa onsa onsa** family:
 - **Syntax & alignment:** bracketed V-first (`1`, `2b`) → VSO ergative (`2a`) → split-ergative VSO (`3a`) → head-final SOV with evidentiality (`3b`) → SVO (`2c`) → SVO with DOM (`3c`) → tonal VOS symmetrical voice (`2d`, `3e`) → analytic SVO creole (`3d`) → mixed SOV/evidential trade tongue (`3f`).
 - **Time-of-day shifts:** `janju`/`aje` (`1`) vs. `-6h` `aye`/`ewẽ` (`2a`/`3a`) vs. `+6h` `hå`/`yañu` (`2b`/`3b`) vs. solar `janju`/`azhe` (`2c`/`3c`/`3d`) vs. `-3h` star-watch `dzàyu`/`aye` (`2d`/`3e`) vs. double-clock `lunaje`/`ewenja` (`3f`).
 - **Habitual aspect:** unmarked (`1`), `V + loqqaa` (`2a`), `lo-` prefix (`3a`), full reduplication (`2b`), `CV-` reduplication (`3b`), `sama + V` (`2c`/`3c`), `themò + V` (`2d`/`3e`), `lo + V` (`3d`), redup./`lo-` (`3f`).
@@ -221,6 +221,84 @@ The seven sentences are designed to showcase the major grammatical, phonological
 
 ---
 
+## 12. Part 4a *(Modern Metropolitan — Polypersonal VSO/SVO, Umlauts & Rhotacism)*
+
+> **[1]** lohògò elabi kalo valibi lenuge senwi shwòkö onwi karodekö mora logarokö.  
+> **[2]** lolapsegò ayebi ogobi, onwi lokulegò ogobi imahokö karodekö.  
+> **[3]** sonògò ogobi paroge ulö shwa ogokö leyo, onwi talògò ogobi lamekö: “koge karode olegerè pes; yamapoge-l.”  
+> **[4]** talògò uavi: “apskegòwi ora venòkö oragerè, onsa?”  
+> **[5]** salogò ewevi ogobi shwòkö valekö lire, onwi yoherògò ogobi iwinwòkö.  
+> **[6]** padògò ogobi pelòkö shnyekö, munege ogo lomekö ulö lomegolö, onwi shege ogo panokö.  
+> **[7]** sonòge vali lukö ogokö: koge ogo iwinwòkö eyo, onwi koge ogo ulö aboni leyo. lala!
+
+**Notes & gloss highlights:**
+- **Great Back-Vowel Shift & umlauts:** `3a á > 4a ò` (`lohògò`, `shwòkö`, `yoherògò`), `ã ẽ õ > ä è ö` (`ulö`, `lukö`, `olegerè`), intervocalic `z > r` (`karode`, `mora`, `lire`, `ora`, `yoherògò`), and 1SG clitic `-l` (`yamapoge-l` = “I want to leave”, `[3]`).
+
+---
+
+## 13. Part 4b *(Modern Alpine — Syncopated SOV, Fused Evidential `-ó`/`-m`)*
+
+> **[1]** karo ki era, lenhe ki kenvi ki tabvri vena onvi moha ki kahze pi loka-hô-m.  
+> **[2]** hô, oho lalfhe-hô-m onvi imko pi pô-hô-m.  
+> **[3]** oho vena oho pi leyo paho urö pô-hô-m, onvi lami pi urö herni-hô-m: “oreehä ki kahze pehu ho-ó; ore padpo-ó.”  
+> **[4]** uhô tara-hô-m: “oha ohaehä ki vena pi afhi-avi, onsa!”  
+> **[5]** yanyu, oho ohoehä ki vena pi vehna ki taba pi saro-hô-m, onvi oho ivnva pi yokha-hô-m.  
+> **[6]** oho pera onvi yeyô pi pada-hô-m; oho lomhrö pi urö muni-hô-m, onvi pano pi sige-hô-m.  
+> **[7]** tabvri oho pi pô-ó: oho eyo ki ivnva ho-ó, onvi oho abni onvi leyo ho-ó. lara!
+
+**Notes & gloss highlights:**
+- **Fused evidential suffixes:** every past-tense legend verb carries **`-m`** (hearsay/reported, `< menega`), while direct speech (`[3]`) and living truth (`[7]`) take **`-ó`** (witnessed, `< ou`).
+- **Alpine syncope & diphthong smoothing:** `tabavari > tabvri`, `kahoze > kahze`, `lenohe > lenhe`, `lalafhe > lalfhe`, `imaqo > imko`, `lomihorau > lomhrö`, `yoqeha > yokha`.
+
+---
+
+## 14. Part 4c *(Modern Oceanic — Analytic SVO + DOM `fi`, `-ng > V́`, 3-Tier Politeness)*
+
+> **[1]** ela kalo, vali keni ingí kalo longa kiva oni kazot moza lokazo.  
+> **[2]** janju, oo sama labus-há oni oo sama kili-há imango kazot.  
+> **[3]** oo sona-há fi kiva ulú fazo fi oo lejo, oni oo tala-há fi lami: “kazot oleézí o fezu; ole jamapo.”  
+> **[4]** ugá tala-há: “seni abish-avi fi ena seniezí, onza onza?”  
+> **[5]** aje, oo salo-há fi kiva ooézí fi tapavar, oni oo jongeza-há fi ivinva.  
+> **[6]** oo fata-há fela shinje, oo mini lemi ulú lemiulú, oni oo shike fano.  
+> **[7]** lukó tapavar sona fi oo ó: oo o ivinva ejo, oni oo o apen oni lejo. lala!
+
+**Notes & gloss highlights:**
+- **Final `-ng` lengthening & unrounding:** `lukong > lukó`, `ulung > ulú`, `ong > ó`, `ugang > ugá`, `kenü > keni`, `lömi > lemi`, `apön > apen`.
+- **3-tier politeness (`[4]`):** the friend uses high diplomatic **`seni`** (“Your Excellency”) to address the noble of `keni ingí` (House 7).
+
+---
+
+## 15. Part 4d *(Modern Oasis — Compressed 4-Tone Voice & Classifier Prefixes)*
+
+> **[1]** rógâ pi kiva òvi eyo ka kazode è moza ò eyo ba bari è úgîe kèvi, era è karo.  
+> **[2]** temò ràbuzêâ zàyu ò ôo, òvi temò kurîâ pi imágo ò ôo.  
+> **[3]** sonâ pi [urù pazo pi ôo reyo ò kiva] ò ôo, òvi tarâ pi rami ò ôo: “ó pi pezu ò kazode orêzì; zamavo ò ore.”  
+> **[4]** tarâ ò ugà: “àbuzîâvi pi bena ozâzì ò oza, òza?”  
+> **[5]** sarodûâ pi ôo pi bari è rize aye ò kiva ôôzì, òvi zógezâ pi ivìva ò ôo.  
+> **[6]** padâ eyo pe pera shìye ò ôo, muni pi romi urù romîurù ò ôo, òvi shie pi pano ò ôo.  
+> **[7]** sona pi ôo ò bari è ruò: ó pi ivìva è eyo ò ôo, òvi ó pi reyo ò ôo. rara!
+
+**Notes & gloss highlights:**
+- **2-way Direct vs. Focus voice:** `[5]` uses Focus Voice **`sarodûâ`** (`< 3e sarodhûâ`) to spotlight `ò kiva ôôzì`.
+- **Tonal compression & classifiers:** `shihe > shie`, `ruhò > ruò`, `dzàyu > zàyu`, `kazodhe > kazode`, with classifiers `ka`, `ba`, `pe`.
+
+---
+
+## 16. Part 4e *(Modern Trans-Basin Koine — Analytic SVO + Optional `oo` + Triplets)*
+
+> **[1]** ela kalo, tunwa wali ezin unleng inung ejo ka longa shwa onwi kasode moza.  
+> **[2]** lunaje, oko ka lo labis onwi oko ka lo kuli imaro kasode.  
+> **[3]** oko ka sona shwa ulun pazo oko lejo, onwi oko ka tala lami: “kasode ezin ole ho pes; ole po jama.”  
+> **[4]** koke ka tala: “keni ulun paza wena ezin keni onza? onza-onza!”  
+> **[5]** ewenja, oko ka tugo shwa ezin oko salo wali tapa, onwi oko ka jongeza iwinwa oo.  
+> **[6]** oko ka pada pela shinje, oko lo muni lemi ulun lemigolun, onwi oko lo shike pano.  
+> **[7]** lukon wali tapa sona oko oo: oko ho iwinwa ejo, onwi oko ho apen onwi lejo. lala!
+
+**Notes & gloss highlights:**
+- **Best of `3d` + `3f`:** `3d` analytic SVO + TMA (`ka lo`, `ulun`, `po`) + benefactive SVC (`tugo shwa ... salo wali tapa`), enriched with `3f` double-clock **`lunaje`** (00–06) / **`ewenja`** (06–12), polite **`keni`**, and witnessed evidential **`oo`** (`[5]`, `[7]`)!
+
+---
+
 ## Side-by-Side Spotlight: Sentence 5 (*“At dawn, they gave away their wealth and adopted Zero”*)
 
 | Stage | Sentence 5 | Notable Grammatical Shift |
@@ -236,3 +314,8 @@ The seven sentences are designed to showcase the major grammatical, phonological
 | **Part 3d** | `aje, oko ka tugo shwa ezin oko salo wali tapa, onwi oko ka jongeza iwinwa.` | Analytic SVO, benefactive SVC `tugo ... salo`, pluralizer `tapa` |
 | **Part 3e** | `sarodhûâ pi ôo pi bari è rizhe aye ò kiva ôôzhì, òvi dzógezâ pi ivìva ò ôo.` | 4 tones (falling `ûâ`), 4-way symmetrical voice, `-3h` `aye` = dawn |
 | **Part 3f** | `ewenja, oho ohoehii ki shwa pi lise ki wali pi saro-haa, onvi oho ivnva pi jokheha-haa.` | Mixed SOV (`2b` verbs + `2a` nouns), double-clock `ewenja` = morning |
+| **Part 4a** | `salogò ewevi ogobi shwòkö valekö lire, onwi yoherògò ogobi iwinwòkö.` | Great Back-Vowel Shift (`ò`), umlauts (`ö`), rhotacism (`lire`, `yoherògò`) |
+| **Part 4b** | `yanyu, oho ohoehä ki vena pi vehna ki taba pi saro-hô-m, onvi oho ivnva pi yokha-hô-m.` | Syncopated SOV (`vehna`, `yokha`), fused hearsay evidential `-m` |
+| **Part 4c** | `aje, oo salo-há fi kiva ooézí fi tapavar, oni oo jongeza-há fi ivinva.` | `-ng > V́` (`-há`), unrounding (`oni`), `h`-loss (`oo`), DOM `fi` |
+| **Part 4d** | `sarodûâ pi ôo pi bari è rize aye ò kiva ôôzì, òvi zógezâ pi ivìva ò ôo.` | Compressed 4-tone Focus Voice (`sarodûâ`), `dh>d`, `dz>z` |
+| **Part 4e** | `ewenja, oko ka tugo shwa ezin oko salo wali tapa, onwi oko ka jongeza iwinwa oo.` | Trans-Basin Koine: SVO + SVC + double-clock `ewenja` + witnessed `oo` |

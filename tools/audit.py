@@ -11,9 +11,14 @@ from pathlib import Path
 
 from sca import FamilySCA, ROOT
 
-PARTS = ["part-1", "part-2a", "part-2b", "part-2c", "part-2d", "part-3a", "part-3b", "part-3c", "part-3d", "part-3e", "part-3f"]
+PARTS = [
+    "part-1",
+    "part-2a", "part-2b", "part-2c", "part-2d",
+    "part-3a", "part-3b", "part-3c", "part-3d", "part-3e", "part-3f",
+    "part-4a", "part-4b", "part-4c", "part-4d", "part-4e",
+]
 
-PART_REF_RE = re.compile(r"^\*part (2[a-d]|3[a-f]):\*\s*(.+)$")
+PART_REF_RE = re.compile(r"^\*part (2[a-d]|3[a-f]|4[a-e]):\*\s*(.+)$")
 HEADWORD_RE = re.compile(r"^\*\*([^*]+)\*\*\s*$")
 SEE_RE = re.compile(r"^\*see\*?\s+\*\*([^*]+)\*\*$")
 FROM_3D_RE = re.compile(r"^\(from\s+(.+)\)$")
@@ -121,6 +126,10 @@ def audit_repo(root: Path = ROOT, verbose: bool = False) -> tuple[list[str], lis
         ("part-2b", "3b", "part-3b", sca.evolve_2b_to_3b),
         ("part-2c", "3c", "part-3c", sca.evolve_2c_to_3c),
         ("part-2d", "3e", "part-3e", sca.evolve_2d_to_3e),
+        ("part-3a", "4a", "part-4a", sca.evolve_3a_to_4a),
+        ("part-3b", "4b", "part-4b", sca.evolve_3b_to_4b),
+        ("part-3c", "4c", "part-4c", sca.evolve_3c_to_4c),
+        ("part-3e", "4d", "part-4d", sca.evolve_3e_to_4d),
     ]
     for src_part, tag, dst_part, evolve_fn in transitions:
         for hw, ent in vocabs[src_part].items():

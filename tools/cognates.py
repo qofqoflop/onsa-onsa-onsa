@@ -55,6 +55,19 @@ def build_cognates_md(root: Path = ROOT) -> str:
             p3f_by_2a.setdefault(m.group(1), []).append(hw3f)
             p3f_by_2b.setdefault(m.group(1), []).append(hw3f)
 
+    p4e_by_3d: dict[str, list[str]] = {}
+    p4e_by_3f: dict[str, list[str]] = {}
+    for hw4e, ent4e in vocabs["part-4e"].items():
+        if not ent4e.from_3d:
+            continue
+        for m in re.finditer(r"3d\s+\*([^*]+)\*", ent4e.from_3d):
+            p4e_by_3d.setdefault(m.group(1), []).append(hw4e)
+        for m in re.finditer(r"3f\s+\*([^*]+)\*", ent4e.from_3d):
+            p4e_by_3f.setdefault(m.group(1), []).append(hw4e)
+        for m in re.finditer(r"3d/3f\s+\*([^*]+)\*", ent4e.from_3d):
+            p4e_by_3d.setdefault(m.group(1), []).append(hw4e)
+            p4e_by_3f.setdefault(m.group(1), []).append(hw4e)
+
     rows: list[tuple[str, ...]] = []
     for hw1 in sorted(vocabs["part-1"].keys(), key=lambda x: x.lstrip("-")):
         ent1 = vocabs["part-1"][hw1]
@@ -71,6 +84,11 @@ def build_cognates_md(root: Path = ROOT) -> str:
         r3c = vocabs["part-2c"][r2c].part_refs.get("3c", "—") if r2c in vocabs["part-2c"] else ("Ø" if r2c == "Ø" else "—")
         r3e = vocabs["part-2d"][r2d].part_refs.get("3e", "—") if r2d in vocabs["part-2d"] else ("Ø" if r2d == "Ø" else "—")
 
+        r4a = vocabs["part-3a"][r3a].part_refs.get("4a", "—") if r3a in vocabs["part-3a"] else ("Ø" if r3a == "Ø" else "—")
+        r4b = vocabs["part-3b"][r3b].part_refs.get("4b", "—") if r3b in vocabs["part-3b"] else ("Ø" if r3b == "Ø" else "—")
+        r4c = vocabs["part-3c"][r3c].part_refs.get("4c", "—") if r3c in vocabs["part-3c"] else ("Ø" if r3c == "Ø" else "—")
+        r4d = vocabs["part-3e"][r3e].part_refs.get("4d", "—") if r3e in vocabs["part-3e"] else ("Ø" if r3e == "Ø" else "—")
+
         d3_forms: list[str] = []
         for f in p3d_by_2a.get(r2a, []) + p3d_by_2c.get(r2c, []):
             if f not in d3_forms:
@@ -83,6 +101,17 @@ def build_cognates_md(root: Path = ROOT) -> str:
                 f3_forms.append(f)
         r3f = ", ".join(f"**{w}**" for w in f3_forms) if f3_forms else "—"
 
+        e4_forms: list[str] = []
+        for f in d3_forms:
+            for w in p4e_by_3d.get(f, []):
+                if w not in e4_forms:
+                    e4_forms.append(w)
+        for f in f3_forms:
+            for w in p4e_by_3f.get(f, []):
+                if w not in e4_forms:
+                    e4_forms.append(w)
+        r4e = ", ".join(f"**{w}**" for w in e4_forms) if e4_forms else "—"
+
         def fmt(val: str) -> str:
             if val in ("—", "Ø"):
                 return val
@@ -91,7 +120,14 @@ def build_cognates_md(root: Path = ROOT) -> str:
             return f"**{val}**"
 
         gloss = _extract_gloss(ent1.definition)
-        rows.append((f"**{hw1}**", gloss, fmt(r2a), fmt(r3a), fmt(r2b), fmt(r3b), fmt(r2c), fmt(r3c), fmt(r2d), fmt(r3e), r3d, r3f))
+        rows.append((
+            f"**{hw1}**", gloss,
+            fmt(r2a), fmt(r3a), fmt(r4a),
+            fmt(r2b), fmt(r3b), fmt(r4b),
+            fmt(r2c), fmt(r3c), fmt(r4c),
+            fmt(r2d), fmt(r3e), fmt(r4d),
+            r3d, r3f, r4e,
+        ))
 
     # Count unique evolved reflexes per column
     def count_present(col_idx: int) -> int:
@@ -109,7 +145,7 @@ def build_cognates_md(root: Path = ROOT) -> str:
         "",
         "Auto-generated from `part-*/vocab.md` via `python3 tools/cognates.py --write`.",
         "",
-        "Each row tracks a **Part 1** root across all four daughter branches (`2a → 3a`, `2b → 3b`, `2c → 3c`, `2d → 3e`) and the two contact languages (**Part 3d** harbor creole `2a+2c` and **Part 3f** valley-pass mixed language `2a+2b`, showing semantic doublets when both parents survived).",
+        "Each row tracks a **Part 1** root across all four primary lineages (`2a → 3a → 4a`, `2b → 3b → 4b`, `2c → 3c → 4c`, `2d → 3e → 4d`) and three contact varieties (**Part 3d** harbor creole `2a+2c`, **Part 3f** valley-pass mixed `2a+2b`, and **Part 4e** trans-basin koine `3d+3f`).",
         "",
         "## Coverage Summary",
         "",
@@ -118,19 +154,24 @@ def build_cognates_md(root: Path = ROOT) -> str:
         f"| **Part 1** | {len(rows)} | {sum(1 for e in vocabs['part-1'].values() if not e.see_target)} |",
         f"| **Part 2a** | {count_present(2)} | {sum(1 for e in vocabs['part-2a'].values() if not e.see_target)} |",
         f"| **Part 3a** | {count_present(3)} | {sum(1 for e in vocabs['part-3a'].values() if not e.see_target)} |",
-        f"| **Part 2b** | {count_present(4)} | {sum(1 for e in vocabs['part-2b'].values() if not e.see_target)} |",
-        f"| **Part 3b** | {count_present(5)} | {sum(1 for e in vocabs['part-3b'].values() if not e.see_target)} |",
-        f"| **Part 2c** | {count_present(6)} | {sum(1 for e in vocabs['part-2c'].values() if not e.see_target)} |",
-        f"| **Part 3c** | {count_present(7)} | {sum(1 for e in vocabs['part-3c'].values() if not e.see_target)} |",
-        f"| **Part 2d** | {count_present(8)} | {sum(1 for e in vocabs['part-2d'].values() if not e.see_target)} |",
-        f"| **Part 3e** | {count_present(9)} | {sum(1 for e in vocabs['part-3e'].values() if not e.see_target)} |",
-        f"| **Part 3d** *(Creole 2a+2c)* | {count_present(10)} | {sum(1 for e in vocabs['part-3d'].values() if not e.see_target)} |",
-        f"| **Part 3f** *(Mixed 2a+2b)* | {count_present(11)} | {sum(1 for e in vocabs['part-3f'].values() if not e.see_target)} |",
+        f"| **Part 4a** | {count_present(4)} | {sum(1 for e in vocabs['part-4a'].values() if not e.see_target)} |",
+        f"| **Part 2b** | {count_present(5)} | {sum(1 for e in vocabs['part-2b'].values() if not e.see_target)} |",
+        f"| **Part 3b** | {count_present(6)} | {sum(1 for e in vocabs['part-3b'].values() if not e.see_target)} |",
+        f"| **Part 4b** | {count_present(7)} | {sum(1 for e in vocabs['part-4b'].values() if not e.see_target)} |",
+        f"| **Part 2c** | {count_present(8)} | {sum(1 for e in vocabs['part-2c'].values() if not e.see_target)} |",
+        f"| **Part 3c** | {count_present(9)} | {sum(1 for e in vocabs['part-3c'].values() if not e.see_target)} |",
+        f"| **Part 4c** | {count_present(10)} | {sum(1 for e in vocabs['part-4c'].values() if not e.see_target)} |",
+        f"| **Part 2d** | {count_present(11)} | {sum(1 for e in vocabs['part-2d'].values() if not e.see_target)} |",
+        f"| **Part 3e** | {count_present(12)} | {sum(1 for e in vocabs['part-3e'].values() if not e.see_target)} |",
+        f"| **Part 4d** | {count_present(13)} | {sum(1 for e in vocabs['part-4d'].values() if not e.see_target)} |",
+        f"| **Part 3d** *(Creole 2a+2c)* | {count_present(14)} | {sum(1 for e in vocabs['part-3d'].values() if not e.see_target)} |",
+        f"| **Part 3f** *(Mixed 2a+2b)* | {count_present(15)} | {sum(1 for e in vocabs['part-3f'].values() if not e.see_target)} |",
+        f"| **Part 4e** *(Koine 3d+3f)* | {count_present(16)} | {sum(1 for e in vocabs['part-4e'].values() if not e.see_target)} |",
         "",
         "## Cognate Sets",
         "",
-        "| Part 1 | Gloss (Part 1) | 2a | 3a | 2b | 3b | 2c | 3c | 2d | 3e | 3d *(2a+2c)* | 3f *(2a+2b)* |",
-        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
+        "| Part 1 | Gloss (Part 1) | 2a | 3a | 4a | 2b | 3b | 4b | 2c | 3c | 4c | 2d | 3e | 4d | 3d | 3f | 4e |",
+        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
     ]
     for r in rows:
         lines.append("| " + " | ".join(r) + " |")

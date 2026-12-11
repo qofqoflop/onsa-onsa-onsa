@@ -109,3 +109,48 @@
   - [Math 3f](part-3f/math-and-numbers.md#math-3f-valley-pass-mixed)
   - [Numbers 3f](part-3f/math-and-numbers.md#numbers-3f-valley-pass-mixed)
 - [Extra 3f](part-3f/extra.md) (valley-pass markets & double-clock watches)
+
+## Part 4a *(Modern Metropolitan, from Part 3a)*
+
+- [Sound Changes, Orthography, and Grammar](part-4a/grammar.md)
+- [Vocab 4a](part-4a/vocab.md)
+- [Math and Numbers 4a](part-4a/math-and-numbers.md)
+  - [Math 4a](part-4a/math-and-numbers.md#math-4a)
+  - [Numbers 4a](part-4a/math-and-numbers.md#numbers-4a)
+- [Extra 4a](part-4a/extra.md) (digital metropolis & binary IDs)
+
+## Part 4b *(Modern Alpine, from Part 3b)*
+
+- [Sound Changes, Orthography, and Grammar](part-4b/grammar.md)
+- [Vocab 4b](part-4b/vocab.md)
+- [Math and Numbers 4b](part-4b/math-and-numbers.md)
+  - [Math 4b](part-4b/math-and-numbers.md#math-4b)
+  - [Numbers 4b](part-4b/math-and-numbers.md#numbers-4b)
+- [Extra 4b](part-4b/extra.md) (Alpine cantons & evidential journalism)
+
+## Part 4c *(Modern Oceanic, from Part 3c)*
+
+- [Sound Changes, Orthography, and Grammar](part-4c/grammar.md)
+- [Vocab 4c](part-4c/vocab.md)
+- [Math and Numbers 4c](part-4c/math-and-numbers.md)
+  - [Math 4c](part-4c/math-and-numbers.md#math-4c)
+  - [Numbers 4c](part-4c/math-and-numbers.md#numbers-4c)
+- [Extra 4c](part-4c/extra.md) (Oceanic Commonwealth & maritime standard)
+
+## Part 4d *(Modern Oasis, from Part 3e)*
+
+- [Sound Changes, Orthography, and Grammar](part-4d/grammar.md)
+- [Vocab 4d](part-4d/vocab.md)
+- [Math and Numbers 4d](part-4d/math-and-numbers.md)
+  - [Math 4d](part-4d/math-and-numbers.md#math-4d)
+  - [Numbers 4d](part-4d/math-and-numbers.md#numbers-4d)
+- [Extra 4d](part-4d/extra.md) (solar oases & rail corridors)
+
+## Part 4e *(Modern Trans-Basin Koine, from Part 3d + Part 3f)*
+
+- [Phonological Leveling, Orthography, and Grammar](part-4e/grammar.md)
+- [Vocab 4e](part-4e/vocab.md)
+- [Math and Numbers 4e](part-4e/math-and-numbers.md)
+  - [Math 4e](part-4e/math-and-numbers.md#math-4e-trans-basin-koine)
+  - [Numbers 4e](part-4e/math-and-numbers.md#numbers-4e-trans-basin-koine)
+- [Extra 4e](part-4e/extra.md) (continental trade, 3-way triplets & universal clock)

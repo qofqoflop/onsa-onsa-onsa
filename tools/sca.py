@@ -434,6 +434,69 @@ def ipa_to_ortho_3e(ipa: str) -> str:
     return s
 
 
+def ortho_3a_to_ipa(ortho: str) -> str:
+    s = ortho
+    for src, dst in [("ch", "tʃ"), ("sh", "ʃ"), ("ñ", "ɲ"), ("y", "j"), ("á", "aː")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_4a(ipa: str) -> str:
+    s = ipa
+    for src, dst in [("ʦ", "ts"), ("ʃ", "sh"), ("ɲ", "ny"), ("j", "y"), ("ɔ", "ò"), ("æ", "ä"), ("ɛ", "è"), ("œ", "ö")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ortho_3b_to_ipa(ortho: str) -> str:
+    s = ortho
+    for src, dst in [("th", "θ"), ("kh", "x"), ("q", "χ"), ("sh", "ʃ"), ("ñ", "ɲ"), ("y", "j")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_4b(ipa: str) -> str:
+    s = ipa
+    for src, dst in [("ʃ", "sh"), ("ɲ", "ny"), ("j", "y")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ortho_3c_to_ipa(ortho: str) -> str:
+    s = ortho
+    for src, dst in [("ng", "ŋ"), ("zh", "ʒ"), ("sh", "ʃ"), ("j", "J"), ("ü", "y"), ("ö", "ø")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_4c(ipa: str) -> str:
+    s = ipa
+    for src, dst in [("dʒ", "j"), ("ʃ", "sh"), ("ŋ", "ng")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ortho_3e_to_ipa(ortho: str) -> str:
+    s = ortho
+    for src, dst in [("dz", "ʣ"), ("sh", "ʃ"), ("zh", "ʒ"), ("th", "θ"), ("dh", "ð"), ("y", "j")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_4d(ipa: str) -> str:
+    s = ipa
+    for src, dst in [("ʃ", "sh"), ("j", "y")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def level_3f_to_4e(ortho_3f: str) -> str:
+    s = ortho_3f
+    for src, dst in [("aa", "a"), ("ee", "e"), ("ii", "i"), ("oo", "o"), ("uu", "u"), ("ph", "f"), ("th", "t"), ("kh", "k"), ("ts", "s")]:
+        s = s.replace(src, dst)
+    return s
+
+
 def level_2a_to_3f(ortho_2a: str) -> str:
     """Apply Part 3f phonological leveling rules to a Part 2a orthographic form."""
     return level_2a_to_3d(ortho_2a)
@@ -511,6 +574,10 @@ class FamilySCA:
             "3b": parse_sca_block(root / "part-3b" / "grammar.md"),
             "3c": parse_sca_block(root / "part-3c" / "grammar.md"),
             "3e": parse_sca_block(root / "part-3e" / "grammar.md"),
+            "4a": parse_sca_block(root / "part-4a" / "grammar.md"),
+            "4b": parse_sca_block(root / "part-4b" / "grammar.md"),
+            "4c": parse_sca_block(root / "part-4c" / "grammar.md"),
+            "4d": parse_sca_block(root / "part-4d" / "grammar.md"),
         }
 
     def evolve_1_to_2a(self, p1: str) -> str:
@@ -537,6 +604,18 @@ class FamilySCA:
     def evolve_2d_to_3e(self, p2d: str) -> str:
         return ipa_to_ortho_3e(run_sca(ortho_2d_to_ipa(p2d), self.blocks["3e"]))
 
+    def evolve_3a_to_4a(self, p3a: str) -> str:
+        return ipa_to_ortho_4a(run_sca(ortho_3a_to_ipa(p3a), self.blocks["4a"]))
+
+    def evolve_3b_to_4b(self, p3b: str) -> str:
+        return ipa_to_ortho_4b(run_sca(ortho_3b_to_ipa(p3b), self.blocks["4b"]))
+
+    def evolve_3c_to_4c(self, p3c: str) -> str:
+        return ipa_to_ortho_4c(run_sca(ortho_3c_to_ipa(p3c), self.blocks["4c"]))
+
+    def evolve_3e_to_4d(self, p3e: str) -> str:
+        return ipa_to_ortho_4d(run_sca(ortho_3e_to_ipa(p3e), self.blocks["4d"]))
+
     def evolve_all(self, p1: str) -> dict[str, str]:
         p2a = self.evolve_1_to_2a(p1)
         p2b = self.evolve_1_to_2b(p1)
@@ -546,20 +625,30 @@ class FamilySCA:
         p3b = self.evolve_2b_to_3b(p2b)
         p3c = self.evolve_2c_to_3c(p2c)
         p3e = self.evolve_2d_to_3e(p2d)
+        p4a = self.evolve_3a_to_4a(p3a)
+        p4b = self.evolve_3b_to_4b(p3b)
+        p4c = self.evolve_3c_to_4c(p3c)
+        p4d = self.evolve_3e_to_4d(p3e)
         return {
             "1": p1,
             "2a": p2a,
             "3a": p3a,
+            "4a": p4a,
             "2b": p2b,
             "3b": p3b,
+            "4b": p4b,
             "2c": p2c,
             "3c": p3c,
+            "4c": p4c,
             "2d": p2d,
             "3e": p3e,
+            "4d": p4d,
             "3d_from_2a": level_2a_to_3d(p2a),
             "3d_from_2c": level_2c_to_3d(p2c),
             "3f_from_2a": level_2a_to_3f(p2a),
             "3f_from_2b": level_2b_to_3f(p2b),
+            "4e_from_3d": level_2c_to_3d(p2c),
+            "4e_from_3f": level_3f_to_4e(level_2b_to_3f(p2b)),
         }
 
     def inflect_2a_from_1(self, p1: str, pos: str) -> dict[str, str]:
@@ -607,12 +696,13 @@ def main() -> int:
     for w in args.words:
         res = sca.evolve_all(w)
         print(f"Part 1: {res['1']}")
-        print(f"  2a: {res['2a']:18s} -> 3a: {res['3a']}")
-        print(f"  2b: {res['2b']:18s} -> 3b: {res['3b']}")
-        print(f"  2c: {res['2c']:18s} -> 3c: {res['3c']}")
-        print(f"  2d: {res['2d']:18s} -> 3e: {res['3e']}")
+        print(f"  2a: {res['2a']:14s} -> 3a: {res['3a']:14s} -> 4a: {res['4a']}")
+        print(f"  2b: {res['2b']:14s} -> 3b: {res['3b']:14s} -> 4b: {res['4b']}")
+        print(f"  2c: {res['2c']:14s} -> 3c: {res['3c']:14s} -> 4c: {res['4c']}")
+        print(f"  2d: {res['2d']:14s} -> 3e: {res['3e']:14s} -> 4d: {res['4d']}")
         print(f"  3d (2a+2c): {res['3d_from_2a']} / {res['3d_from_2c']}")
         print(f"  3f (2a+2b): {res['3f_from_2a']} / {res['3f_from_2b']}")
+        print(f"  4e (3d+3f): {res['4e_from_3d']} / {res['4e_from_3f']}")
         if args.pos:
             inf = sca.inflect_2a_from_1(w, args.pos)
             print("  Inflections:")

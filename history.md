@@ -1,6 +1,6 @@
 # Family Tree, Geography & Historical Timeline
 
-The **onsa onsa onsa** (“???”) language family spans roughly **five centuries** of geographic dispersal, cultural divergence, and harbor re-contact across a river-basin, highland plateau, and coastal archipelago.
+The **onsa onsa onsa** (“???”) language family spans roughly **eight centuries** and **four generations** (16 documented varieties) of geographic dispersal, cultural divergence, and modern trans-basin convergence.
 
 ---
 
@@ -19,6 +19,11 @@ flowchart TD
     P3D["Part 3d: Harbor Creole onza-onza<br/>(Analytic SVO · TMA Chain · SVCs)"]
     P3E["Part 3e: Oasis òza òza òza<br/>(4 Tones · 4-Way Voice · Classifiers)"]
     P3F["Part 3f: Valley-Pass Mixed kamo-onsa<br/>(SOV + Evidential oo · 2a/2b Doublets)"]
+    P4A["Part 4a: Modern Metropolitan<br/>(Polypersonal VSO/SVO · Umlauts)"]
+    P4B["Part 4b: Modern Alpine<br/>(SOV · Evidential -ó/-m · Syncope)"]
+    P4C["Part 4c: Modern Oceanic<br/>(SVO + DOM fi · 3-Tier Politeness)"]
+    P4D["Part 4d: Modern Oasis<br/>(4 Tones · Compressed Voice · Classifiers)"]
+    P4E["Part 4e: Modern Trans-Basin Koine<br/>(Global Lingua Franca · 3-Way Triplets)"]
 
     P1 --> P2A
     P1 --> P2B
@@ -32,6 +37,12 @@ flowchart TD
     P2C --> P3D
     P2A --> P3F
     P2B --> P3F
+    P3A --> P4A
+    P3B --> P4B
+    P3C --> P4C
+    P3E --> P4D
+    P3D --> P4E
+    P3F --> P4E
 
     P3A -. "valley-market loans (puga, swe)" .-> P3B
     P3C -. "maritime loans (selõ, keni, navi)" .-> P3A
@@ -63,19 +74,26 @@ Economic specialization and terrain split the valley into four distinct societie
 5. **Part 3e (Oasis Observatory Federations `òza òza òza`):** Part 2d’s caravan wells grew into walled astronomical city-states (`éromi`). Glottal-stop coalescence created a **4th (falling) tone (`â ê î ô û`)**, fricatives voiced intervocalically (`v dh z zh h`), the voice system matured into **full 4-way symmetrical voice**, and six **numeral classifiers** (`ba`, `rà`, `ro`, `pe`, `ka`, `zo`) became obligatory in trade and stargazing.
 6. **Part 3f (Valley-Pass Mixed Language `kamo-onsa`):** In the mountain-foot market towns where lowland `2a` guilds met highland `2b` clans, an asymmetric **mixed language** crystallized: `2b` supplied the **SOV clause frame, evidential `oo`, and highland verbs**, while `2a` supplied **urban/trade nouns, `swe` (48) bales, and optional `-bi`/`-on` contract case**—resolving the notorious 12-hour `aye` clash with double-clock compounds (**lunaje** night vs. **somaje** afternoon).
 
+### Era IV — The Modern Industrial & Networked Era (*Years 500–800*, **Part 4a–4e**)
+Railways, oceanic container fleets, solar-oasis corridors, and digital computing reshaped the Stage 3 branches into five modern standards:
+1. **Part 4a (Modern Metropolitan):** Evolved from `3a` via the Great Back-Vowel Shift (`á > ò`), umlaut denasalization (`ã ẽ õ > ä è ö`), intervocalic rhotacism (`z > r`), and subject-clitic agreement (`-l`, `-r`, `-g`), turning native binary numerals directly into digital/computing standards.
+2. **Part 4b (Modern Alpine):** Evolved from `3b` via diphthong smoothing (`é ä ó ö`), medial syncope, and **fused evidential verb suffixes** (`-ó` witnessed vs. `-m` hearsay), powering Alpine cantonal press and precision craft.
+3. **Part 4c (Modern Oceanic):** Evolved from `3c` via coda `-ng` compensatory lengthening (`á é í ó ú`) and unrounding (`ü ö > i e`), establishing **3-tier politeness** (`oza` / `keni` / `seni`) and the international solar maritime clock.
+4. **Part 4d (Modern Oasis):** Evolved from `3e` via intervocalic `h`-loss and final apocope (`rohazo > roaz`), condensing symmetrical voice into a crisp **2-way Direct/Focus voice** with **classifier prefixes** (`ba-`, `rà-`, `ro-`, `pe-`, `ka-`, `zo-`).
+5. **Part 4e (Modern Trans-Basin Koine):** Converged from `3d` (harbor creole) + `3f` (valley-pass mixed) into the diacritic-free continental lingua franca—combining analytic SVO, preverbal TMA (`ulun ka me lo`), optional evidential `oo`, universal double-clock watches (`lunaje`/`ewenja`/`somaje`/`haza`), and celebrated **3-way regional triplets** (`kasode`/`kazot`/`kahose`).
+
 ---
 
-## 3. Typological Comparison Across All 11 Stages
+## 3. Typological Comparison Across All 4 Generations
 
-| Feature | Part 1 | 2a | 3a | 2b | 3b | 2c | 3c | 2d | 3e | 3d *(2a+2c)* | 3f *(2a+2b)* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Word Order** | Bracketed V-first | VSO | VSO | Bracketed V-first | SOV | SVO | SVO | VOS | VOS | SVO | SOV |
-| **Alignment** | Neutral (`e/pi/on`) | Erg–Abs | Split-Ergative | Neutral (`e/pi/on`) | Nom–Acc (`pi`) | Nom–Acc (`pi`) | SVO + DOM (`fi`) | Proto-Voice (`ò`) | 4-Way Symm. Voice | Analytic SVO | Mixed SOV (+opt. `-bi/-on`) |
-| **Tone / Prosody** | Non-tonal | Non-tonal | Non-tonal | Initial stress | Initial stress | Penult stress | Penult stress | **3 Tones** | **4 Tones** | Non-tonal | Mixed stress |
-| **Habitual** | Lexical | `V + loqqaa` | Prefix `lo-` | Full redup. | `CV-` redup. | `sama + V` | `sama + V` | `themò + V` | `themò + V` | `lo + V` | Redup. / `lo-` |
-| **Numerals > 16** | Agglut. | Reformed | Reformed | Reformed | Reformed | Analytic | Analytic | Tonal Agglut. | Tonal + Classifiers | Analytic + `swe` | `2b` Agglut. + `swe` |
-| **Timekeeping** | 6h watches | `-6h` | `-6h` | `+6h` | `+6h` | Solar | Solar | `-3h` Star | `-3h` Star | Solar + `ila` | Double-clock (`lunaje`/`somaje`) |
-| **Language Name** | `onsa ×3` | `onsa ×3` | `onsa ×3` | `onsa ×3` | `onsa ×3` | `onza ×3` | `onza ×3` | `òsa ×3` | `òza ×3` | `onza-onza` | `onsa ×3` (`kamo-onsa`) |
+| Branch / Stage | Word Order | Alignment / Voice | Phonological Signature | Habitual | Timekeeping |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Part 1** *(Proto)* | Bracketed V-first | Neutral (`e/pi/on`) | Minimal `(C)V(n)` + `/q/` | Lexical | 6h watches |
+| **2a → 3a → 4a** *(Metro)* | VSO → VSO/SVO | Erg → Split-Erg → Dir/Obl + clitics | Nasal V → Umlauts (`ä è ö ò`), `z>r` | `loqqaa` → `lo-` | `-6h` shifted |
+| **2b → 3b → 4b** *(Alpine)* | V-first → SOV | Neutral → SOV + `-ó`/`-m` evidentials | Aspirates → Diphthongs → `é ä ó ö` + syncope | Redup. → `CV-` sync. | `+6h` shifted |
+| **2c → 3c → 4c** *(Oceanic)* | SVO | Nom-Acc → DOM `fi` + 3-tier polite | `ü ö` → Unrounded + `-ng > V́` | `sama + V` | Solar standard |
+| **2d → 3e → 4d** *(Oasis)* | VOS (→ SVO) | Proto-Voice → 4-Way → 2-Way + Classifiers | 3 Tones → 4 Tones + `h`-loss apocope | `temò + V` | `-3h` Star-watch |
+| **3d / 3f → 4e** *(Koine)* | SVO / SOV → SVO | Analytic SVO + TMA + opt. evidential `oo` | Pure 26-letter Latin, 3-way triplets | `lo + V` | Double-clock (`lunaje`/`somaje`) |
 
 ---
 
