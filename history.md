@@ -20,7 +20,7 @@ flowchart TD
     P3E["Part 3e: Oasis òza òza òza<br/>(4 Tones · 4-Way Voice · Classifiers)"]
     P3F["Part 3f: Valley-Pass Mixed kamo-onsa<br/>(SOV + Evidential oo · 2a/2b Doublets)"]
     P3G["Part 3g: Southern Temple-Plains<br/>(Pure Ergative VSO · Suffixal -lorā)"]
-    P3H["Part 3h: Eastern Glacier Highland<br/>(Archaic V-first e...pi...ō · Macrons)"]
+    P3H["Part 3h †: Eastern Glacier Highland<br/>(Archaic V-first e...pi...ō · Extinct before Era IV)"]
     P3I["Part 3i: Outer-Atoll Oceanic<br/>(VSO Drift · Clusivity · Preserved ')"]
     P3J["Part 3j: Northern Grass-Steppe<br/>(Detonalized SOV · -on/-pi · onsa Restored)"]
     P4A["Part 4a: Modern Metropolitan<br/>(Polypersonal VSO/SVO · Umlauts)"]
@@ -61,6 +61,8 @@ flowchart TD
     P3A -. "finance loans (puga, sve)" .-> P3C
     P3D -. "harbor slang (lemigolõ, ape)" .-> P3A
     P3D -. "harbor slang (lemigolung)" .-> P3C
+    P3H -. "resettled speakers & manuscripts (extinct)" .-> P4B
+    P3H -. "gorge-pass refugees" .-> P4G
 ```
 
 ---
@@ -89,12 +91,12 @@ Economic specialization and terrain split the valley into four distinct societie
 5. **Part 3e (Oasis Observatory Federations `òza òza òza`):** Part 2d’s caravan wells grew into walled astronomical city-states (`éromi`). Glottal-stop coalescence created a **4th (falling) tone (`â ê î ô û`)**, fricatives voiced intervocalically (`v dh z zh h`), the voice system matured into **full 4-way symmetrical voice**, and six **numeral classifiers** (`ba`, `rà`, `ro`, `pe`, `ka`, `zo`) became obligatory in trade and stargazing.
 6. **Part 3f (Valley-Pass Mixed Language `kamo-onsa`):** In the mountain-foot market towns where lowland `2a` guilds met highland `2b` clans, an asymmetric **mixed language** crystallized: `2b` supplied the **SOV clause frame, evidential `oo`, and highland verbs**, while `2a` supplied **urban/trade nouns, `swe` (48) bales, and optional `-bi`/`-on` contract case**—resolving the notorious 12-hour `aye` clash with double-clock compounds (**lunaje** night vs. **somaje** afternoon).
 7. **Part 3g (Southern Temple-Plains `< Part 2a`):** Conservative monastic law-colleges along the southern floodplains resisted Northern `3a`’s split-ergativity and nasal vowels—unpacking `Ṽ > Vn`, keeping **pure ergative–absolutive VSO across all tenses**, and fusing Part 2a’s `verb + loqqaa` into the habitual suffix **`-lorā`**.
-8. **Part 3h (Eastern Glacier Highland `< Part 2b`):** Isolated above eastern glacial passes, the “Icelandic” of the family kept **Part 1/2b’s bracketed `e ... pi ... ō` and `ē ... gi` syntax** intact alongside pure monophthongal macrons (`ā ē ī ō ū`), initial stop voicing (`#p t k > b d g`), `χ > kh`, and **final-syllable habitual reduplication**.
+8. **Part 3h † (Eastern Glacier Highland `< Part 2b`, *extinct before Era IV*):** Isolated above eastern glacial passes, the “Icelandic” of the family kept **Part 1/2b’s bracketed `e ... pi ... ō` and `ē ... gi` syntax** intact alongside pure monophthongal macrons (`ā ē ī ō ū`), initial stop voicing (`#p t k > b d g`), `χ > kh`, and **final-syllable habitual reduplication**. However, its tiny high-altitude population never reached Era IV: a late Era III glacial outburst flood (*c.* Year 490) ruined the eastern pass pastures, and surviving families evacuated down-valley into Alpine (`4b`) and Gorge (`4g`) towns, shifting languages within two generations and leaving **no Part 4 descendant** (though their rescued monastery scrolls became Era IV’s key bridge to reading Classical Part 1).
 9. **Part 3i (Outer-Atoll Oceanic `< Part 2c`):** Deep-sea outrigger voyages beyond the inner sea drove classic Oceanic **VSO fronting**, inclusive vs. exclusive 1st-person plural (**olesa** vs. **olepe**), reduplicative plurals and habituals, backed vowels (`ü ö > u o`), and full preservation of the glottal stop **`'`**, with binary numerals knotted onto palm-fiber shell-cords.
 10. **Part 3j (Northern Grass-Steppe Nomads `< Part 2d`):** Riding northward onto open grasslands, horse-herding confederations underwent **detonogenesis** (High tone `V́ > V̄`, Low tone `V̀ > Vn`—famously boomeranging `2d òsa` right back into **`onsa`**!), fricative fortition (`θ x ʃ > t k s`), and a shift to **agglutinative SOV** with topic `-on`, accusative `-pi`, locative `-en`, and past `-kān`.
 
 ### Era IV — The Modern Industrial & Networked Era (*Years 500–800*, **Part 4a–4g**)
-Railways, oceanic container fleets, solar-oasis corridors, and digital computing reshaped the Stage 3 branches into seven modern standards:
+Railways, oceanic container fleets, solar-oasis corridors, and digital computing reshaped the surviving Stage 3 branches into modern standards *(while isolated **Part 3h †** went extinct at the close of Era III after the eastern glacial outburst flood and down-valley resettlement into `4b`/`4g`)*:
 1. **Part 4a (Modern Metropolitan):** Evolved from `3a` via the Great Back-Vowel Shift (`á > ò`), umlaut denasalization (`ã ẽ õ > ä è ö`), intervocalic rhotacism (`z > r`), and subject-clitic agreement (`-l`, `-r`, `-g`), turning native binary numerals directly into digital/computing standards.
 2. **Part 4b (Modern Alpine):** Evolved from `3b` via diphthong smoothing (`é ä ó ö`), medial syncope, and **fused evidential verb suffixes** (`-ó` witnessed vs. `-m` hearsay), powering Alpine cantonal press and precision craft.
 3. **Part 4c (Modern Oceanic):** Evolved from `3c` via coda `-ng` compensatory lengthening (`á é í ó ú`) and unrounding (`ü ö > i e`), establishing **3-tier politeness** (`oza` / `keni` / `seni`) and the international solar maritime clock.
@@ -113,7 +115,7 @@ Railways, oceanic container fleets, solar-oasis corridors, and digital computing
 | **2a → 3a → 4a** *(Metro)* | VSO → VSO/SVO | Erg → Split-Erg → Dir/Obl + clitics | Nasal V → Umlauts (`ä è ö ò`), `z>r` | `loqqaa` → `lo-` | `-6h` shifted |
 | **2a → 3g** *(Southern Temple)* | Strict VSO | Pure Erg–Abs across all tenses (`-bi`/`-kon`) | `Ṽ>Vn`, `ɑ>ā`, `q ɢ>k g`, `c>tj`, `dh gh` | Suffixal `-lorā` | `-6h` shifted |
 | **2b → 3b → 4b** *(Alpine)* | V-first → SOV | Neutral → SOV + `-ó`/`-m` evidentials | Aspirates → Diphthongs → `é ä ó ö` + syncope | Redup. → `CV-` sync. | `+6h` shifted |
-| **2b → 3h** *(Eastern Glacier)* | Bracketed V-first | Archaic `e ... pi ... ō` + `ē ... gi` | Monophthongs (`ā ē ī ō ū`), `#ptk>bdg`, `χ>kh` | Final-syllable redup. | `+6h` shifted |
+| **2b → 3h †** *(Eastern Glacier, extinct)* | Bracketed V-first | Archaic `e ... pi ... ō` + `ē ... gi` | Monophthongs (`ā ē ī ō ū`), `#ptk>bdg`, `χ>kh` | Final-syllable redup. | `+6h` shifted |
 | **2c → 3c → 4c** *(Oceanic)* | SVO | Nom-Acc → DOM `fi` + 3-tier polite | `ü ö` → Unrounded + `-ng > V́` | `sama + V` | Solar standard |
 | **2c → 3i** *(Outer Atoll)* | VSO | VSO + `pi` + clusivity (`olesa`/`olepe`) | `mb nd>m n`, `Vŋ#>V̄`, `ü ö>u o`, `'` kept | Verb reduplication | Solar atoll |
 | **2d → 3e → 4d** *(Oasis)* | VOS (→ SVO) | Proto-Voice → 4-Way → 2-Way + Classifiers | 3 Tones → 4 Tones + `h`-loss apocope | `temò + V` | `-3h` Star-watch |

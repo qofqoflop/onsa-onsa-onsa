@@ -348,7 +348,7 @@ The seven sentences are designed to showcase the major grammatical, phonological
 
 ---
 
-## 20. Part 3h *(Eastern Glacier Highland `< Part 2b` — Archaic Bracketed V-First & Final-Syllable Reduplication)*
+## 20. Part 3h † *(Eastern Glacier Highland `< Part 2b` — Archaic Bracketed V-First, Extinct before Era IV)*
 
 > **[1]** lokhakhenhā e era ē garo gi pi dapawari ē lenohe pi genwi gi pi wena onwi gahose ē moha gi ō.  
 > **[2]** lafhe-he e hā pi oho ō, onwi bā e oho pi imakho ō.  
@@ -362,6 +362,7 @@ The seven sentences are designed to showcase the major grammatical, phonological
 - **Living Classical syntax (“Icelandic” of the family):** retains Part 1/2b’s bracketed **`e ... pi ... ō`** and **`ē ... gi`** intact—in stark contrast to Western `3b`’s SOV shift.
 - **Final-syllable habitual (`[2]`):** `lafhe-he` (“kept lying awake worrying”), contrasting with Western `3b`’s initial `CV-` prefix.
 - **Glacier phonology:** pure monophthongal macrons (`hā`, `bā`, `jejā`, `urū`), initial stop voicing (`gahose`, `dara`, `bera`, `bano`), and `χ > kh` (`lokha`, `imakho`, `jokheha`).
+- **Extinct before Part 4 (`†`):** preserved in rescued monastery scrolls after the *c.* Year 490 glacial outburst flood dispersed its small speaker base into Alpine `4b` and Gorge `4g`.
 
 ---
 
@@ -415,7 +416,7 @@ The seven sentences are designed to showcase the major grammatical, phonological
 | **Part 3e** | `sarodhûâ pi ôo pi bari è rizhe aye ò kiva ôôzhì, òvi dzógezâ pi ivìva ò ôo.` | 4 tones (falling `ûâ`), 4-way symmetrical voice, `-3h` `aye` = dawn |
 | **Part 3f** | `ewenja, oho ohoehii ki shwa pi lise ki wali pi saro-haa, onvi oho ivnva pi jokheha-haa.` | Mixed SOV (`2b` verbs + `2a` nouns), double-clock `ewenja` = morning |
 | **Part 3g** | `salogā ewenvi ogobi shwākon walekon lise, onwi joresāgā ogobi iwinwākon.` | Pure ergative VSO (`-bi`/`-kon`), unpacked `Ṽ>Vn`, `-6h` `ewen` = morning |
-| **Part 3h** | `sarokhenhā e janyu pi oho pi wena ē ohohī gi pi dapa ē wehona gi ō, onwi jokhehahā e oho pi iwnwa ō.` | Archaic bracketed `e ... pi ... ō`, macrons (`hī`, `hā`), `+6h` `janyu` |
+| **Part 3h †** | `sarokhenhā e janyu pi oho pi wena ē ohohī gi pi dapa ē wehona gi ō, onwi jokhehahā e oho pi iwnwa ō.` | Archaic bracketed `e ... pi ... ō`, macrons (`hī`, `hā`), `+6h` `janyu` *(extinct before Era IV)* |
 | **Part 3i** | `are, salo'ā o'o pi kiwa o'o'erī pi wali-wali, onu yongeza'ā o'o pi iwinwa.` | Outer-Atoll VSO, reduplicated plural `wali-wali`, preserved `'`, solar `are` |
 | **Part 3j** | `aje-en, ōko-on ōkōkesin kiwa-pi lise bari-en saro-kān, onwi iwinwa-pi zōgesa-kān.` | Detonalized agglutinative SOV (`-on`/`-pi`/`-en`/`-kān`), `-3h` `aje` = dawn |
 | **Part 4a** | `salogò ewevi ogobi shwòkö valekö lire, onwi yoherògò ogobi iwinwòkö.` | Great Back-Vowel Shift (`ò`), umlauts (`ö`), rhotacism (`lire`, `yoherògò`) |

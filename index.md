@@ -119,7 +119,7 @@
   - [Numbers 3g](part-3g/math-and-numbers.md#numbers-3g-southern-temple-plains)
 - [Extra 3g](part-3g/extra.md) (southern temple academies & pure ergativity)
 
-## Part 3h *(Eastern Glacier Highland, from Part 2b)*
+## Part 3h † *(Eastern Glacier Highland, from Part 2b — extinct before Part 4)*
 
 - [Sound Changes, Orthography, and Grammar](part-3h/grammar.md)
 - [Vocab 3h](part-3h/vocab.md)
