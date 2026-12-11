@@ -81,6 +81,9 @@ verb \[2\]. \[0\] doesn’t see \[1\]
 *part 2c:* **ambüsh**  
 *part 2d:* **àbushi**
 
+**anqelo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **anta**  
 or  
 *part 2a:* **atta**  
@@ -135,7 +138,16 @@ noun \[1\]. \[0\] mixer
 **ataka**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**atakaqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **atakente**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**atakiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**ataqataka**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **atataka**  
@@ -173,6 +185,9 @@ noun. era; big time period
 
 **elese**  
 *see [Grammar](grammar.md#grammar)*
+
+**elopowen**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **eme**  
 yes  
@@ -213,10 +228,22 @@ verb \[2\]. \[0\] becomes \[1\]
 **entataka**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**entejonqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **entente**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **enteqa**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**enteqataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**enteqente**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**entetenaka**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **equnpi**  
@@ -278,7 +305,7 @@ modifier. yet
 
 **ewen**  
 noun. afternoon (around 12-18)  
-  
+
 ewilu  
 *see* Numbers  
 *part 2a:* **ewẽ**  
@@ -415,8 +442,20 @@ verb \[2\]. \[0\] folds \[1\] in half
 **inunpaqo**  
 noun. binary digit, bit
 
+**inunpeqen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **inunqulun**  
 noun. *NOT* \-\> inunjo (odd number)
+
+**inuntenete**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**inuntetena**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**inuqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **ipojo**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -556,6 +595,12 @@ noun. the overly amplified sounds that everything you do at 3 a.m. (late night) 
 **iqenwajo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**iqeponajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iqeqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **iqesapo**  
 verb \[1\]. \[0\] eats cheese at 3 a.m.  
 *part 2a:* **eqgesabo**  
@@ -596,10 +641,25 @@ noun. one that does *w*; believe \-\> believer
 **iwataka**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**iwatakaqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **iwejo**  
 *see [Math](math-and-numbers.md#math)*
 
+**iwekesaqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iwemamin**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **iwepeqen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iweqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**iweqinuqene**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **iwewajo**  
@@ -613,6 +673,9 @@ nothing, none
 
 **iwinpa**  
 modifier. empty, hollow
+
+**iwinuqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **iwinwa**  
 *see [Grammar](grammar.md#grammar)*
@@ -712,6 +775,9 @@ noun. ink
 *part 2c:* **japa**  
 *part 2d:* **zafa**
 
+**jaqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **jawe**  
 noun. 0.5 meters
 
@@ -735,6 +801,9 @@ modifier. good
 **jeqanwan**  
 noun. *life.dominium* Bacteria
 
+**jetawenakejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **\-jo**  
 *makes numbers*
 
@@ -747,6 +816,9 @@ noun. number
 
 **jokaso**  
 noun. set, collection (mathematics)
+
+**jokiso**  
+*see [Math](math-and-numbers.md#math)*
 
 **jolewa**  
 noun. equation, formula  
@@ -766,6 +838,9 @@ verb \[2\]. \[0\] says bye to \[1\]
 **jolipata**  
 verb \[1\]. \[0\] says bye and then awkwardly walks in the exact same direction as the other person
 
+**jonejo**  
+*see [Math](math-and-numbers.md#math)*
+
 **joneqelun**  
 noun. the dramatic pause right before someone announces an absurdly long composite surname
 
@@ -775,6 +850,12 @@ noun. surname, family name
 *part 2b:* **joneha**  
 *part 2c:* **joneza**  
 *part 2d:* **zonesa**
+
+**joninunqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**joniqenqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **jonli**  
 *see [Math](math-and-numbers.md#math)*
@@ -802,7 +883,16 @@ noun. irrational number
 **jonlise**  
 *punctuation* slash, solidus
 
+**jonponajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **jonqataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**jonqatakunqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**jonqataqiqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **jonqesa**  
@@ -824,10 +914,22 @@ verb \[2\]. \[0\] forgets \[1\]’s massive binary surname mid-conversation
 **jonqeteqa**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**jonqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **jonqiseleku**  
 *see* **Numbers**
 
 **jonqunqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**jonqunqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**jonunlenqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**jonunqeqi**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **jopa**  
@@ -865,6 +967,9 @@ noun. function, mathematical map
 
 **jopujon**  
 \-\> **jonqesapujon**
+
+**josamu**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **jotoni**  
 \-\> **jonqesatokeni**
@@ -910,6 +1015,9 @@ modifier. clumsy, awkward
 
 **kajusan**  
 verb \[2\]. \[0\] drops \[1\]
+
+**kalamajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **kalan**  
 noun. grain, rice  
@@ -1047,6 +1155,12 @@ noun. *life.genus* Corvus ; crow
 *part 2c:* **ka'ak**  
 *part 2d:* **ká'axu**
 
+**kaqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**kaqenjo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **kaqisa**  
 *see* **Numbers**
 
@@ -1096,6 +1210,9 @@ verb \[1\]. \[0\] walks into a room and immediately forgets why they went there
 *part 2b:* **kahotokeni**  
 *part 2c:* **kazotoken**  
 *part 2d:* **kasothoxeni**
+
+**kasukusin**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **kasulen**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1288,6 +1405,9 @@ noun. prime number
 *part 2b:* **kenvi**  
 *part 2c:* **kenü**  
 *part 2d:* **kèwi**
+
+**kenwipela**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **kenwiqulun**  
 noun. *NOT* \-\> kenwi (composite number)
@@ -1690,6 +1810,9 @@ noun. neck, throat
 **kololan**  
 noun. chalk, limestone
 
+**kolonpajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **kolopelo**  
 noun. tin
 
@@ -1755,6 +1878,9 @@ modifier. brave, bold
 **kose**  
 *punctuation* colon
 
+**kosojo**  
+*see [Math](math-and-numbers.md#math)*
+
 **kote**  
 noun. rope, string  
 *part 2a:* **kode**  
@@ -1775,11 +1901,17 @@ verb \[2\]. \[0\] doesn’t hear \[1\]
 **kujanokopa**  
 verb \[1\]. \[0\] just nods and smiles after asking “what?” twice and still not hearing
 
+**kukolo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **kulanlomu**  
 verb \[1\]. \[0\] doesn’t swim, sinks like a rock *(suppletive negative of lomu)*
 
 **kulanpo**  
 verb \[1\]. \[0\] doesn’t burn, is fireproof
+
+**kulanu**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **kuli**  
 verb \[2\]. \[0\] hears \[1\]  
@@ -1834,6 +1966,12 @@ verb \[2\]. \[0\] finds \[1\]
 **lajokiqu**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**lajosekiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**lakejoqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **lakeqojosequ**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -1876,6 +2014,9 @@ verb \[2\]. \[0\] forgives \[1\]
 **lamunqajo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**lanamujo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **lanpa**  
 noun. lamp, lantern  
 *part 2a:* **lappa**  
@@ -1911,6 +2052,9 @@ noun. kid
 *part 2a:* **lanunsska**  
 *part 2b:* **lanunska**  
 *part 2d:* **ranùshixa**
+
+**lapalajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **lapi**  
 verb \[2\]. \[0\] loves \[1\]  
@@ -1992,6 +2136,9 @@ left
 **lekutesa**  
 verb \[1\]. \[0\] performs the awkward left-right sidewalk shuffle trying to pass another walker
 
+**leminisa**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **leno**  
 noun. wood, timber
 
@@ -2013,6 +2160,9 @@ noun. tongue
 **lesanqonku**  
 *see* **Numbers**
 
+**lesanunlen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **lewa**  
 noun. word  
 *part 2a:* **lewa**  
@@ -2025,6 +2175,9 @@ noun. poem, verse
 
 **lewi**  
 modifier. light (in weight)
+
+**lewijo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **lina**  
 noun. line, ray
@@ -2044,6 +2197,9 @@ modifier. smooth
 
 **lisotano**  
 noun. plane, flat surface
+
+**liwijo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **lokaso**  
 noun. river  
@@ -2220,6 +2376,24 @@ noun. sphere, ball
 **lotapeku**  
 noun. cylinder
 
+**lotaqikon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**lotaqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**lotaqiqekon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**lotaqiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**lotaqunqequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**lotaqunqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **lotasinje**  
 noun. cone
 
@@ -2350,6 +2524,9 @@ noun. shadow
 *part 2b:* **mero**  
 *part 2c:* **melo**  
 *part 2d:* **mero**
+
+**meloka**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **meloki**  
 modifier. sweet  
@@ -2492,6 +2669,9 @@ verb \[1\]. \[0\] dies
 *part 2c:* **möli**  
 *part 2d:* **mori**
 
+**monikajesonaqo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **mosa**  
 modifier. big  
 *part 2a:* **mosa**  
@@ -2532,6 +2712,9 @@ verb \[2\]. \[0\] closes, shuts \[1\]
 
 **mukakaso**  
 noun. prison, cell
+
+**muli**  
+*see [Math](math-and-numbers.md#math)*
 
 **muliso**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -2581,10 +2764,16 @@ noun. rat, mouse
 **nakeqose**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**nakesekiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **nalajo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **nalakeqojoki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nalakeqojokiqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **nalakequ**  
@@ -2666,6 +2855,9 @@ noun. sailor, mariner
 **nawiseku**  
 verb \[2\]. \[0\] steers, pilots \[1\]
 
+**nejaqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **nejo**  
 *see* **Numbers**
 
@@ -2678,7 +2870,13 @@ verb \[2\]. \[0\] steers, pilots \[1\]
 **nekamelon**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**nekaqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **nekataka**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nekatakaqene**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **nekenteqa**  
@@ -2689,6 +2887,9 @@ verb \[2\]. \[0\] steers, pilots \[1\]
 
 **nekinun**  
 *see* **Numbers**
+
+**nekinuqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **nekiqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -2720,10 +2921,34 @@ verb \[2\]. \[0\] steers, pilots \[1\]
 **neliqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**nelo**  
+*see [Math](math-and-numbers.md#math)*
+
 **neloku**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**neloqente**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **neloqiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nelotaqikon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nelotaqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nelotaqiqekon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nelotaqiqu**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nelotaqunqequ**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**nelotaqunqi**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **nemamin**  
@@ -2777,6 +3002,9 @@ modifier. near, close
 **neqiqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**neqiqeqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **neqiqi**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -2802,6 +3030,18 @@ noun. name
 **netenete**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**neteniqejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**neteniqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**neteniweqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**netenteniqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **netetena**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -2811,7 +3051,22 @@ noun. name
 **newataka**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**newatakaqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**newekesaqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **newepeqen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**neweqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**neweqinuqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**newinuqene**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **nilo**  
@@ -2873,6 +3128,9 @@ noun. neighbor
 *part 2b:* **nihavi**  
 *part 2c:* **nizaw**  
 *part 2d:* **nisawi**
+
+**niwenjo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **noka**  
 verb \[2\]. \[0\] remembers \[1\]  
@@ -2998,6 +3256,9 @@ noun. egg
 **pajenu**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**pajepaje**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **paka**  
 modifier. idiot  
 *part 2a:* **paga**  
@@ -3021,6 +3282,9 @@ verb \[2\]. \[0\] breaks \[1\]
 **pakuqiqi**  
 noun. hammer, mallet
 
+**palapolajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **palasijo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -3036,6 +3300,9 @@ modifier. all, every
 
 **palupa**  
 modifier. full, brimming
+
+**panlopin**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **pano**  
 noun. bread  
@@ -3072,6 +3339,9 @@ verb \[2\]. \[0\] sees \[1\]
 *part 2b:* **paa**  
 *part 2c:* **paza**  
 *part 2d:* **pasa**
+
+**pasalen**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **pasaqiqi**  
 noun. witness, observer
@@ -3226,6 +3496,9 @@ noun. mirage (lit. fake-water)
 **pelusena**  
 noun. paradox, contradiction
 
+**penesajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **pepen**  
 verb \[2\]. \[0\] hurts \[1\]  
 *part 2a:* **pepẽ**  
@@ -3332,6 +3605,9 @@ noun. autumn, fall
 
 **polon**  
 modifier. bored
+
+**polumo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **pomon**  
 modifier. never  
@@ -3896,6 +4172,9 @@ noun. sibling
 **\-san**  
 *see [Grammar](grammar.md#grammar)*
 
+**sanakujo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **sanku**  
 noun. blood  
 *part 2a:* **sakku**  
@@ -4135,6 +4414,12 @@ noun. judge, arbiter
 **senata**  
 verb \[2\]. \[0\] promises, swears \[1\]
 
+**seniku**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**sepinki**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **seto**  
 verb \[1\]. \[0\] sits  
 *part 2a:* **sedo**  
@@ -4167,6 +4452,9 @@ verb \[2\]. \[0\] climbs \[1\]
 
 **sino**  
 modifier. still
+
+**sinojo**  
+*see [Math](math-and-numbers.md#math)*
 
 **sipa**  
 noun. father  
@@ -4438,6 +4726,9 @@ verb \[1\]. \[0\] emits sound
 *part 2c:* **tapawal**  
 *part 2d:* **tafawari**
 
+**tapino**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **taqi**  
 modifier*.* cool  
 *part 2a:* **taaqge**  
@@ -4527,6 +4818,15 @@ noun. clock, sundial
 **tena**  
 *see [Grammar](grammar.md#grammar)*
 
+**tenamamin**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tenaqese**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tenaqunqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **tenataka**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -4545,14 +4845,44 @@ noun. clock, sundial
 **teni**  
 *see [Math](math-and-numbers.md#math)*
 
+**teniqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**teniqejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**teniqenejo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**teniqete**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tenite**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**teniweqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tenkeqisa**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **tenpeqen**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **tense**  
 *punctuation* hyphen, dash
 
+**tenteniqene**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **tento**  
 noun. tooth
+
+**tenunqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tenunqiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **tepetutu**  
 \-\> tekepesotusutu
@@ -4573,6 +4903,9 @@ right
 verb \[1\]. \[0\] doesn’t sit, paces restlessly
 
 **tetena**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tetenataka**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **tewa**  
@@ -4800,6 +5133,9 @@ noun. the sudden urge to touch something solely because a sign says not to touch
 **unlen**  
 *see [Grammar](grammar.md#grammar)*
 
+**unlenjo**  
+*see [Math](math-and-numbers.md#math)*
+
 **unlenjokaso**  
 noun. matrix, grid of numbers
 
@@ -4825,6 +5161,9 @@ noun. *NOT* \-\> unpesija (any pet or domestic animal except a cat)
 **unqe**  
 *see [Grammar](grammar.md#grammar)*
 
+**unqetena**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **unqi**  
 *see [Grammar](grammar.md#grammar)*
 
@@ -4833,6 +5172,12 @@ noun. *NOT* \-\> unpesija (any pet or domestic animal except a cat)
 
 **unqiqepilu**  
 noun. the mild disappointment of discovering a cool-looking large number is divisible by 7
+
+**unqiqetena**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**unqitena**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **unqun**  
 *see [Grammar](grammar.md#grammar)*
@@ -4843,6 +5188,9 @@ noun. the mild disappointment of discovering a cool-looking large number is divi
 *part 2b:* **unsenva**  
 *part 2c:* Ø  
 *part 2d:* **ùshèwa**
+
+**untena**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **ununso**  
 noun. concrete (material)
@@ -4889,6 +5237,9 @@ noun. human, person
 **waliqentaqiki**  
 noun. cool person
 
+**walisajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **waqenqi**  
 \-\> waliqentaqiki
 
@@ -4898,6 +5249,9 @@ modifier. female (sex)
 *part 2b:* **vahi**  
 *part 2c:* **wazhi**  
 *part 2d:* **bashi**
+
+**welajosekiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **welepi**  
 noun. *life.general* mushroom  
@@ -4917,6 +5271,12 @@ noun. money, wealth
 *part 2d:* **bena**
 
 **wenakeqoqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**wenalakeqo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**wenalakeqojokiqi**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **wenalakeqose**  
@@ -4971,6 +5331,12 @@ noun. wind
 *part 2c:* **öpa**  
 *part 2d:* **befa**
 
+**wepajo**  
+*see [Math](math-and-numbers.md#math)*
+
+**wepale**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **wepano**  
 verb \[1\]. \[0\] breathes  
 *part 2a:* **webano**  
@@ -5022,6 +5388,9 @@ noun. tear (from crying)
 
 **winqatonpo**  
 verb \[2\]. \[0\] cuts unnecessary expenses, waste, or clutter from \[1\] (e.g. a budget, business, or project)
+
+**wisanajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **wiwa**  
 verb \[1\]. \[0\] lives, is alive  

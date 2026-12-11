@@ -110,7 +110,11 @@ def compose_integer(part: str, n: int, zero: str, powers: dict[int, tuple[str, s
     if n == 0:
         return zero
 
-    bits = [e for e in range(16, -1, -1) if n & (1 << e)]
+    max_exp = max(powers.keys()) if powers else 16
+    bits = [e for e in sorted(powers.keys(), reverse=True) if n & (1 << e)]
+    covered = sum(1 << e for e in bits)
+    if covered != n:
+        return f"(exceeds listed powers up to 2^{max_exp})"
     if len(bits) == 1:
         return powers[bits[0]][0]
 
@@ -234,7 +238,7 @@ def convert(query: str) -> None:
         else:
             form = lookup.get(query.lower(), "(not listed in math-and-numbers.md)")
         extra = ""
-        if part == "part-3a" and not form.startswith("("):
+        if part == "part-3a" and form and not form.startswith("("):
             cls, erg, ab = decline_3a(form)
             extra = f"  [{cls}: erg. {erg}, abs./acc. {ab}]"
         elif part == "part-3c" and int_val is not None and is_prime(int_val):
