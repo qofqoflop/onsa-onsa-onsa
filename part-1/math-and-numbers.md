@@ -207,6 +207,7 @@ abbr:
 * [**Fransén–Robinson constant**](https://en.wikipedia.org/wiki/Frans%C3%A9n%E2%80%93Robinson_constant) **(F)** panlopin  
 * **√8** (ipoqen qikon) \-\> iqenki  
 * **3** inunqejo (inun ejo) \-\> iqe  
+  * (tenejo unlen) \-\> tenunlen *(2² - 1)*  
 * **\-3** (neka iqe) \-\> nekiqe  
 * **π** ataka  
 * **\-π** (neka ataka) \-\> nekataka  
@@ -244,12 +245,14 @@ abbr:
 * **√31** (ipoqen esequqiqe) \-\> iposequqiqe  
 * **√32** (ipoqen ujojo) \-\> ipojo  
 * **6** unlenqinun (unlen inun) \-\> unqi  
+  * (jokiso iqe) \-\> jokiqe *(3!)*  
 * **\-6** (neka unqi) \-\> nekunqi  
 * **τ (2π)** (iwi ataka ataka) \-\> iwataka  
 * **\-τ** (neka iwataka) \-\> newataka  
 * **iposeqe / lesanqonku** \-\> jonqiseleku  
 * **13/2** (unqi tena) \-\> unqitena  
 * **7** unlenqinunqejo (unlen inun ejo) \-\> unqiqe  
+  * (tenejo qikon) \-\> tenqikon *(2³ - 1, Mersenne prime)*  
 * **\-7** (neka unqiqe) \-\> nekunqiqe  
 * **√50** (ipoqen ujoseqi) \-\> iposeqi  
 * **e²** entente  
@@ -259,15 +262,19 @@ abbr:
 * **\-8** (neka qikon) \-\> neqikon  
 * **eπ** enteqataka  
 * **9** qikonqejo (qikon ejo) \-\> qiqe  
+  * iqeqiqe (iqe iqe) \-\> iqeqe *(3²)*  
 * **\-9** (neka qiqe) \-\> neqiqe  
 * **π²** atataka  
 * **10** qikonqinun (qikon inun) \-\> qiqi  
+  * (makalu -jo) \-\> makajo *(finger-count, two hands)*  
 * **\-10** (neka qiqi) \-\> neqiqi  
 * **11** qikonqinunqejo (qikon inun ejo) \-\> qiqiqe  
 * **12** qikonqunlen (qikon unlen) \-\> qiqu  
+  * (luna -jo) \-\> lunajo *(moons in a year, a dozen)*  
 * **13** qikonqunlenqejo (qikon unlen ejo) \-\> qiquqe  
 * **14** qikonqunlenqinun (qikon unlen inun) \-\> qiquqi  
 * **15** qikonqunlenqinunqejo (qikon unlen inun ejo) \-\> qiquqiqe  
+  * (tenejo elese) \-\> tenelese *(2⁴ - 1)*  
 * **e^e** enteqente  
 * **16** elese  
 * **17** eleseqejo (elese ejo) \-\> esejo  
@@ -280,14 +287,18 @@ abbr:
 * **23** elesequnlenqinunqejo (elese unlen inun ejo) \-\> eselenunjo  
 * [**Gelfond's constant**](https://en.wikipedia.org/wiki/Gelfond%27s_constant) **(e^π)** entataka  
 * **24** eleseqikon (elese qikon) \-\> esekon  
+  * (jokiso unlen) \-\> jokunlen *(4!)*  
+  * (ila -jo) \-\> ilajo *(hours in a day)*  
 * **25** eleseqikonqejo (elese qikon ejo) \-\> esekonjo  
   * unqequnqe (unqe unqe) \-\> unqun  
 * **26** eleseqikonqinun (elese qikon inun) \-\> esekonun  
 * **27** eleseqikonqinunqejo (elese qikon inun ejo) \-\> esekonunjo  
+  * (wepajo iqe iqe) \-\> wepiqeqe *(3³)*  
 * **28** eleseqiqu (elese qikon unlen) \-\> esequ  
 * **29** eleseqiquqe (elese qikon unlen ejo) \-\> esequqe  
 * **30** eleseqiquqi (elese qikon unlen inun) \-\> esequqi  
 * **31** eleseqiquqiqe (elese qikon unlen inun ejo) \-\> esequqiqe  
+  * (tenejo ujojo) \-\> tenujojo *(2⁵ - 1, Mersenne prime)*  
 * **π³** atakiqe  
 * **√1000** (ipoqen nalakeqojoki) \-\> iponalake  
 * **32** ujojo  
@@ -295,6 +306,7 @@ abbr:
 * **34** ujojoqinun (ujojo inun) \-\> ujonun  
 * **35** ujojoqiqe (ujojo iqe) \-\> ujoqi  
 * **36** ujojoqunlen (ujojo unlen) \-\> ujolen  
+  * unqiqunqi (unqi unqi) \-\> unqiqi *(6²)*  
 * **π^π** ataqataka  
 * **37** ujojoqunqe (ujojo unqe) \-\> ujoqun  
 * **38** ujojoqunqi (ujojo unqi) \-\> ujoqunqi  
@@ -302,13 +314,16 @@ abbr:
 * **40** (ujojo qikon) \-\> ujoki  
 * **41** (ujojo qikon ejo) \-\> ujokiqe  
 * **42** (ujojo qikon inun) \-\> ujokiqi  
+  * (qalu -jo) \-\> qalujo *(the “what?” number)*  
 * **43** (ujojo qikon inun ejo) \-\> ujokiqiqe  
 * **44** (ujojo qikon unlen) \-\> ujokiqu  
 * **45** (ujojo qikon unlen ejo) \-\> ujokiquqe  
 * **46** (ujojo qikon unlen inun) \-\> ujokiquqi  
 * **47** (ujojo qikon unlen inun ejo) \-\> ujokiquqiqe  
 * **48** (ujojo elese) \-\> ujose  
+  * (muli unlen lunajo) \-\> unlunajo *(four dozens)*  
 * **49** (ujojo elese ejo) \-\> ujoseqe  
+  * unqiqequnqiqe (unqiqe unqiqe) \-\> unqiqeqe *(7²)*  
 * **50** (ujojo elese inun) \-\> ujoseqi  
 * **51** (ujojo elese inun ejo) \-\> ujoseqiqe  
 * **52** (ujojo elese unlen) \-\> ujosequ  
@@ -320,10 +335,13 @@ abbr:
 * **58** (ujojo elese qikon inun) \-\> ujosekiqi  
 * **59** (ujojo elese qikon inun ejo) \-\> ujosekiqiqe  
 * **60** (ujojo elese qikon unlen) \-\> ujosekiqu  
+  * (usi -jo) \-\> usijo *(minutes in an hour, seconds in a minute)*  
 * **61** (ujojo elese qikon unlen ejo) \-\> ujosekiquqe  
 * **62** (ujojo elese qikon unlen inun) \-\> ujosekiquqi  
 * **63** (ujojo elese qikon unlen inun ejo) \-\> ujosekiquqiqe  
+  * (tenejo qopiwin) \-\> tenqopiwin *(2⁶ - 1)*  
 * **64** qopiwin  
+  * qikonqikon (qikon qikon) \-\> qikoqikon *(8²)*  
 * **65** (qopiwin ejo) \-\> qoqe  
 * **66** (qopiwin inun) \-\> qoqi  
 * **67** (qopiwin inun ejo) \-\> qoqiqe  
@@ -341,6 +359,7 @@ abbr:
 * **79** (qopiwin qikon unlen inun ejo) \-\> qokiquqiqe  
 * **80** (qopiwin elese) \-\> qose  
 * **81** (qopiwin elese ejo) \-\> qoseqe  
+  * qiqeqiqe (qiqe qiqe) \-\> qiqeqe *(9²)*  
 * **82** (qopiwin elese inun) \-\> qoseqi  
 * **83** (qopiwin elese inun ejo) \-\> qoseqiqe  
 * **84** (qopiwin elese unlen) \-\> qosequ  
@@ -360,6 +379,7 @@ abbr:
 * **98** (qopiwin ujojo inun) \-\> qojoqi  
 * **99** (qopiwin ujojo inun ejo) \-\> qojoqiqe  
 * **100** (qopiwin ujojo unlen) \-\> qojoqu  
+  * qiqiqiqi (qiqi qiqi) \-\> qiqiqi *(10²)*  
 * **101** (qopiwin ujojo unlen ejo) \-\> qojoquqe  
 * **102** (qopiwin ujojo unlen inun) \-\> qojoquqi  
 * **103** (qopiwin ujojo unlen inun ejo) \-\> qojoquqiqe  
@@ -380,13 +400,17 @@ abbr:
 * **118** (qopiwin ujojo elese unlen inun) \-\> qojosequqi  
 * **119** (qopiwin ujojo elese unlen inun ejo) \-\> qojosequqiqe  
 * **120** (qopiwin ujojo elese qikon) \-\> qojoseki  
+  * (jokiso unqe) \-\> jokunqe *(5!)*  
 * **121** (qopiwin ujojo elese qikon ejo) \-\> qojosekiqe  
+  * qiqiqeqiqiqe (qiqiqe qiqiqe) \-\> qiqeqi *(11²)*  
 * **122** (qopiwin ujojo elese qikon inun) \-\> qojosekiqi  
 * **123** (qopiwin ujojo elese qikon inun ejo) \-\> qojosekiqiqe  
 * **124** (qopiwin ujojo elese qikon unlen) \-\> qojosekiqu  
 * **125** (qopiwin ujojo elese qikon unlen ejo) \-\> qojosekiquqe  
+  * (wepajo unqe iqe) \-\> wepunqe *(5³)*  
 * **126** (qopiwin ujojo elese qikon unlen inun) \-\> qojosekiquqi  
 * **127** (qopiwin ujojo elese qikon unlen inun ejo) \-\> qojosekiquqiqe  
+  * (tenejo aluke) \-\> tenaluke *(2⁷ - 1, Mersenne prime)*  
 * **128** aluke
 * **129** (aluke ejo) \-\> keqe  
 * **130** (aluke inun) \-\> keqi  
@@ -397,6 +421,7 @@ abbr:
 * **135** (aluke unlen inun ejo) \-\> kequqiqe  
 * **136** (aluke qikon) \-\> keki  
 * **137** (aluke qikon ejo) \-\> kekiqe  
+  * (jonejo pasalen) \-\> jonpasalen *(≈ 1/α)*  
 * **138** (aluke qikon inun) \-\> kekiqi  
 * **139** (aluke qikon inun ejo) \-\> kekiqiqe  
 * **140** (aluke qikon unlen) \-\> kekiqu  
@@ -404,6 +429,7 @@ abbr:
 * **142** (aluke qikon unlen inun) \-\> kekiquqi  
 * **143** (aluke qikon unlen inun ejo) \-\> kekiquqiqe  
 * **144** (aluke elese) \-\> kese  
+  * qiquqiqu (qiqu qiqu) \-\> qiququ *(12², a gross)*  
 * **145** (aluke elese ejo) \-\> keseqe  
 * **146** (aluke elese inun) \-\> keseqi  
 * **147** (aluke elese inun ejo) \-\> keseqiqe  
@@ -423,12 +449,14 @@ abbr:
 * **161** (aluke ujojo ejo) \-\> kejoqe  
 * **162** (aluke ujojo inun) \-\> kejoqi  
 * **163** (aluke ujojo inun ejo) \-\> kejoqiqe  
+  * lamunjo *(largest Heegner number, from lamunqajo)*  
 * **164** (aluke ujojo unlen) \-\> kejoqu  
 * **165** (aluke ujojo unlen ejo) \-\> kejoquqe  
 * **166** (aluke ujojo unlen inun) \-\> kejoquqi  
 * **167** (aluke ujojo unlen inun ejo) \-\> kejoquqiqe  
 * **168** (aluke ujojo qikon) \-\> kejoki  
 * **169** (aluke ujojo qikon ejo) \-\> kejokiqe  
+  * qiquqeqiquqe (qiquqe qiquqe) \-\> qiquqeqe *(13²)*  
 * **170** (aluke ujojo qikon inun) \-\> kejokiqi  
 * **171** (aluke ujojo qikon inun ejo) \-\> kejokiqiqe  
 * **172** (aluke ujojo qikon unlen) \-\> kejokiqu  
@@ -456,6 +484,7 @@ abbr:
 * **194** (aluke qopiwin inun) \-\> keqoqi  
 * **195** (aluke qopiwin inun ejo) \-\> keqoqiqe  
 * **196** (aluke qopiwin unlen) \-\> keqoqu  
+  * qiquqiqiquqi (qiquqi qiquqi) \-\> qiquqiqi *(14²)*  
 * **197** (aluke qopiwin unlen ejo) \-\> keqoquqe  
 * **198** (aluke qopiwin unlen inun) \-\> keqoquqi  
 * **199** (aluke qopiwin unlen inun ejo) \-\> keqoquqiqe  
@@ -485,6 +514,7 @@ abbr:
 * **223** (aluke qopiwin elese qikon unlen inun ejo) \-\> keqosekiquqiqe  
 * **224** (aluke qopiwin ujojo) \-\> keqojo  
 * **225** (aluke qopiwin ujojo ejo) \-\> keqojoqe  
+  * qiquqiqeqiquqiqe (qiquqiqe qiquqiqe) \-\> qiquqen *(15²)*  
 * **226** (aluke qopiwin ujojo inun) \-\> keqojoqi  
 * **227** (aluke qopiwin ujojo inun ejo) \-\> keqojoqiqe  
 * **228** (aluke qopiwin ujojo unlen) \-\> keqojoqu  
@@ -515,11 +545,15 @@ abbr:
 * **253** (aluke qopiwin ujojo elese qikon unlen ejo) \-\> keqojosekiquqe  
 * **254** (aluke qopiwin ujojo elese qikon unlen inun) \-\> keqojosekiquqi  
 * **255** (aluke qopiwin ujojo elese qikon unlen inun ejo) \-\> keqojosekiquqiqe  
+  * (tenejo itela) \-\> tenitela *(2⁸ - 1, full byte)*  
 * **256** itela  
+  * eleseqelese (elese elese) \-\> eselese *(16²)*  
 * **300** (itela ujojo qikon unlen) \-\> lajokiqu  
 * **314** (itela ujojo elese qikon inun) \-\> lajosekiqi  
 * **360** (itela qopiwin ujojo qikon) \-\> laqojoki  
+  * (lota -jo) \-\> lotajo *(degrees in a full circle)*  
 * **365** (itela qopiwin ujojo qikon unlen ejo) \-\> laqojokiquqe  
+  * (sola -jo) \-\> solajo *(days in a year)*  
 * **400** (itela aluke elese) \-\> lakese  
 * **420** (itela aluke ujojo unlen) \-\> lakejoqu  
 * **500** (itela aluke qopiwin ujojo elese unlen) \-\> lakeqojosequ  
@@ -528,13 +562,16 @@ abbr:
 * **666** (tujena aluke elese qikon inun) \-\> nakesekiqi  
 * **700** (tujena aluke ujojo elese qikon unlen) \-\> nakejosekiqu  
 * **720** (tujena aluke qopiwin elese) \-\> nakeqose  
+  * (jokiso unqi) \-\> jokunqi *(6!)*  
 * **800** (tujena itela ujojo) \-\> nalajo  
 * **900** (tujena itela aluke unlen) \-\> nalakequ  
 * **1000** (tujena itela aluke qopiwin ujojo qikon) \-\> nalakeqojoki  
+  * (wepajo qiqi iqe) \-\> wepaqiqi *(10³)*  
 * **1001** (tujena itela aluke qopiwin ujojo qikon ejo) \-\> nalakeqojokiqe  
 * **1024** qukawen  
 * **1337** (qukawen itela ujojo elese qikon ejo) \-\> welajosekiqe  
 * **1729** (qukawen tujena aluke qopiwin ejo) \-\> wenakeqoqe  
+  * lamanujo *(Hardy–Ramanujan taxicab number, 1³+12³ = 9³+10³)*  
 * **1984** (qukawen tujena itela aluke qopiwin) \-\> wenalakeqo  
 * **2000** (qukawen tujena itela aluke qopiwin elese) \-\> wenalakeqose  
 * **2026** (qukawen tujena itela aluke qopiwin ujojo qikon inun) \-\> wenalakeqojokiqi  

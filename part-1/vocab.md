@@ -276,6 +276,9 @@ verb \[1\]. \[0\] doesn’t bark
 **eselenunjo**  
 *see [Grammar](grammar.md#grammar)*
 
+**eselese**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **esenun**  
 *see [Grammar](grammar.md#grammar)*
 
@@ -334,6 +337,9 @@ noun. day (24 hour period)
 *part 2b:* **ira**  
 *part 2c:* **ila**  
 *part 2d:* **ira**
+
+**ilajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **ilame**  
 noun. today  
@@ -598,6 +604,9 @@ noun. the overly amplified sounds that everything you do at 3 a.m. (late night) 
 **iqeponajo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**iqeqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **iqeqenejo**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -817,8 +826,20 @@ noun. number
 **jokaso**  
 noun. set, collection (mathematics)
 
+**jokiqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **jokiso**  
 *see [Math](math-and-numbers.md#math)*
+
+**jokunlen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**jokunqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**jokunqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **jolewa**  
 noun. equation, formula  
@@ -882,6 +903,9 @@ noun. irrational number
 
 **jonlise**  
 *punctuation* slash, solidus
+
+**jonpasalen**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **jonponajo**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -1995,6 +2019,9 @@ noun. milk
 **lalala**  
 *punctuation* ellipsis
 
+**lamanujo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **lame**  
 modifier. shy, bashful
 
@@ -2010,6 +2037,9 @@ modifier. gentle, kind
 
 **laminpa**  
 verb \[2\]. \[0\] forgives \[1\]
+
+**lamunjo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **lamunqajo**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -2364,6 +2394,9 @@ noun. the cozy feeling of being indoors while it rains outside
 **lota**  
 noun. circle, ring
 
+**lotajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **lotaku**  
 noun. wheel
 
@@ -2414,6 +2447,9 @@ noun. moon
 *part 2c:* **luna**  
 *part 2d:* **runa**
 
+**lunajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **lunalakeki**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -2444,6 +2480,9 @@ noun. hand
 *part 2b:* **maka**  
 *part 2c:* **maka**  
 *part 2d:* **maxa**
+
+**makajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **makalu**  
 noun. finger, digit
@@ -3767,6 +3806,9 @@ noun. enemy, rival
 **qalu**  
 what
 
+**qalujo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **\-qan**  
 verb. *makes verbs past tense*
 
@@ -3818,6 +3860,9 @@ noun. *life.ordo* Octopoda ; octopus
 *part 2c:* **'ikombek**  
 *part 2d:* **'íxòbexu**
 
+**qikoqikon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **qila**  
 noun. lightning  
 *part 2a:* **qela**  
@@ -3833,11 +3878,20 @@ noun. lightning
 **qiqe**  
 *see [Grammar](grammar.md#grammar)*
 
+**qiqeqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**qiqeqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **qiqi**  
 *see [Grammar](grammar.md#grammar)*
 
 **qiqiqe**  
 *see [Grammar](grammar.md#grammar)*
+
+**qiqiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **qiqu**  
 *see [Grammar](grammar.md#grammar)*
@@ -3845,11 +3899,23 @@ noun. lightning
 **qiquqe**  
 *see [Grammar](grammar.md#grammar)*
 
+**qiquqen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**qiquqeqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **qiquqi**  
 *see [Grammar](grammar.md#grammar)*
 
 **qiquqiqe**  
 *see [Grammar](grammar.md#grammar)*
+
+**qiquqiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**qiququ**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **qo**  
 verb \[2\]. \[0\] is \[1\]  
@@ -4473,6 +4539,9 @@ noun. year
 *part 2c:* **sola**  
 *part 2d:* **sora**
 
+**solajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **soli**  
 modifier. only, just
 
@@ -4818,6 +4887,9 @@ noun. clock, sundial
 **tena**  
 *see [Grammar](grammar.md#grammar)*
 
+**tenaluke**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **tenamamin**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -4835,6 +4907,9 @@ noun. clock, sundial
 
 **tenejo**  
 *see [Math](math-and-numbers.md#math)*
+
+**tenelese**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **tenesa**  
 *see* **Numbers**
@@ -4860,6 +4935,9 @@ noun. clock, sundial
 **tenite**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
+**tenitela**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **teniweqene**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
@@ -4867,6 +4945,12 @@ noun. clock, sundial
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **tenpeqen**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tenqikon**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tenqopiwin**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **tense**  
@@ -4877,6 +4961,12 @@ noun. clock, sundial
 
 **tento**  
 noun. tooth
+
+**tenujojo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**tenunlen**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **tenunqe**  
 *see [Numbers](math-and-numbers.md#numbers)*
@@ -5145,6 +5235,9 @@ noun. cube
 **unlenko**  
 noun. square
 
+**unlunajo**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **unpesija**  
 noun. *life.species* Felis catus ; cat  
 *part 2a:* **uppessa**  
@@ -5173,7 +5266,13 @@ noun. *NOT* \-\> unpesija (any pet or domestic animal except a cat)
 **unqiqepilu**  
 noun. the mild disappointment of discovering a cool-looking large number is divisible by 7
 
+**unqiqeqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **unqiqetena**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**unqiqi**  
 *see [Numbers](math-and-numbers.md#numbers)*
 
 **unqitena**  
@@ -5214,6 +5313,9 @@ noun. minute
 *part 2a:* Ø  
 *part 2b:* **uhi**  
 *part 2d:* **ushi**
+
+**usijo**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **ute**  
 modifier. homosexual
@@ -5347,6 +5449,9 @@ verb \[1\]. \[0\] breathes
 **wepapa**  
 verb \[2\]. \[0\] blows on \[1\]
 
+**wepaqiqi**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
 **wepaqon**  
 noun. flute, whistle
 
@@ -5358,6 +5463,12 @@ noun. sail
 
 **wepilun**  
 \-\> welepiqulun
+
+**wepiqeqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
+
+**wepunqe**  
+*see [Numbers](math-and-numbers.md#numbers)*
 
 **weqona**  
 verb \[2\]. \[0\] doesn’t have \[1\]  
