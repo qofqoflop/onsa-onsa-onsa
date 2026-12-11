@@ -64,6 +64,9 @@ flowchart TD
 - Classical **Part 1** remains studied as a scholarly and mathematical prestige language across later eras (analogous to Latin or Classical Sanskrit), especially for naming new real constants.
 
 ### Era II — The Fourfold Dispersal (*Years 150–350*, **Part 2a, 2b, 2c, 2d**)
+
+> **Design note:** The four primary Generation 2 branches (`Part 2a`–`2d`) are treated as the complete set of direct **Part 1** descendants—no further Part 2 branches are planned, and future development focuses on evolving later generations and contact varieties.
+
 Economic specialization and terrain split the valley into four distinct societies:
 1. **Inland Guild Capitals (`Part 2a`):** Dense walled cities (`kamo`) arose along the lower river plains. Early-rising market hours pulled all four 6-hour watches backward by 6 hours (`-6h`). Fast urban speech fused Part 1’s framing particles (`e`, `pi`, `on`) into VSO tense suffixes and ergative–absolutive case endings, while uvular lowering and lenition reshaped the phonology and forced a binary numeral reform (`2 -> nu`, `4 -> le`, `8 -> co`).
 2. **Highland Clanholds (`Part 2b`):** Pastoral migrants pushed into the upper mountain ridges (`jejaa`). Isolated by passes, they preserved Part 1’s bracketed syntax nearly intact while developing initial stress, aspirated stops, and high-vowel syncope. Their mountain schedule rotated the four watches forward by 6 hours (`+6h`), and the rigid wealth-rank ladder softened into egalitarian village clan names.
