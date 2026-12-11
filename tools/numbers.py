@@ -14,13 +14,13 @@ from sca import ROOT
 PARTS = [
     "part-1",
     "part-2a", "part-2b", "part-2c", "part-2d",
-    "part-3a", "part-3b", "part-3c", "part-3d", "part-3e", "part-3f",
+    "part-3a", "part-3b", "part-3c", "part-3d", "part-3e", "part-3f", "part-3g", "part-3h", "part-3i", "part-3j",
     "part-4a", "part-4b", "part-4c", "part-4d", "part-4e", "part-4f", "part-4g",
 ]
 
 # Power-of-two tables parsed straight from part-*/math-and-numbers.md
-POW_RE = re.compile(r"^([a-z'áéíóúàèìòùâêîôûäöüűőãẽĩõũå]+):?\s+2\^(\d+)(?:\s+\\-\\>\s+([a-z'áéíóúàèìòùâêîôûäöü]+))?\s*$")
-ZERO_RE = re.compile(r"^([a-z'áéíóúàèìòùâêîôûäöüűőãẽĩõũå]+):\s+0\s*$")
+POW_RE = re.compile(r"^([a-z'áéíóúàèìòùâêîôûäöüűőãẽĩõũåāēīōū]+):?\s+2\^(\d+)(?:\s+\\-\\>\s+([a-z'áéíóúàèìòùâêîôûäöüāēīōū]+))?\s*$")
+ZERO_RE = re.compile(r"^([a-z'áéíóúàèìòùâêîôûäöüűőãẽĩõũåāēīōū]+):\s+0\s*$")
 LIST_ENTRY_RE = re.compile(r"^\*\s+(?:\*\*)?([^*\[\]]+?)(?:\*\*)?(?:\s+\[[^\]]+\]\([^)]+\)\s*(?:\*\*[^*]+\*\*)?)?\s+([a-z'áéíóúűőãẽĩõũåâêôüö -]+?)\s*$")
 
 
@@ -112,7 +112,7 @@ def compose_integer(part: str, n: int, zero: str, powers: dict[int, tuple[str, s
         pos = compose_integer(part, -n, zero, powers, lookup)
         neg_word = {
             "part-1": "neka", "part-2a": "nega", "part-2b": "neka", "part-2c": "neka", "part-2d": "nexa",
-            "part-3a": "nega", "part-3b": "nega", "part-3c": "neka", "part-3d": "nega", "part-3e": "neha", "part-3f": "neka",
+            "part-3a": "nega", "part-3b": "nega", "part-3c": "neka", "part-3d": "nega", "part-3e": "neha", "part-3f": "neka", "part-3g": "nega", "part-3h": "neka", "part-3i": "neka", "part-3j": "neka",
             "part-4a": "nega", "part-4b": "nega", "part-4c": "neka", "part-4d": "nea", "part-4e": "nega", "part-4f": "nega", "part-4g": "neka",
         }[part]
         return f"{neg_word} {pos}"
@@ -127,8 +127,8 @@ def compose_integer(part: str, n: int, zero: str, powers: dict[int, tuple[str, s
     if len(bits) == 1:
         return powers[bits[0]][0]
 
-    # Analytic branches (2c, 3c, 3d, 4c, 4e, 4f) juxtapose full power words above 16
-    if part in ("part-2c", "part-3c", "part-3d", "part-4c", "part-4e", "part-4f"):
+    # Analytic branches (2c, 3c, 3d, 3i, 4c, 4e, 4f) juxtapose full power words above 16
+    if part in ("part-2c", "part-3c", "part-3d", "part-3i", "part-4c", "part-4e", "part-4f"):
         return " ".join(powers[e][0] for e in bits)
 
     # Agglutinative branches: use abbreviations
@@ -136,9 +136,9 @@ def compose_integer(part: str, n: int, zero: str, powers: dict[int, tuple[str, s
     for e in bits:
         word, abbr = powers[e]
         chunks.append(abbr if abbr else word)
-    # Apply Stage 2a/3a/4a iconic `jose -> swe` fusion when both 32 and 16 appear
+    # Apply Stage 2a/3a/3g/4a iconic `jose -> swe` fusion when both 32 and 16 appear
     joined = "".join(chunks)
-    if part == "part-2a":
+    if part in ("part-2a", "part-3g"):
         joined = joined.replace("jose", "swe")
     elif part in ("part-3a", "part-4a"):
         joined = joined.replace("yose", "swe")

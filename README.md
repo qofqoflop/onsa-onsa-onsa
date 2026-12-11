@@ -1,6 +1,6 @@
 # onsa onsa onsa
 
-Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages across four generations (Part 1, Part 2a–2d, Part 3a–3f, and Part 4a–4g). All 18 varieties use Latin-script orthographies.
+Documentation for the conlang **onsa onsa onsa** ("???") and its evolved stages across four generations (Part 1, Part 2a–2d, Part 3a–3j, and Part 4a–4g). All 22 varieties use Latin-script orthographies.
 
 See [index.md](index.md) for the full table of contents.
 
@@ -18,6 +18,10 @@ See [index.md](index.md) for the full table of contents.
 - `part-3d/` — Part 3d, harbor creole from Part 2a + Part 2c ([leveling & grammar](part-3d/grammar.md), [vocab](part-3d/vocab.md), [math & numbers](part-3d/math-and-numbers.md), [extra](part-3d/extra.md))
 - `part-3e/` — Part 3e, evolved from Part 2d with symmetrical voice & classifiers ([sound changes & grammar](part-3e/grammar.md), [vocab](part-3e/vocab.md), [math & numbers](part-3e/math-and-numbers.md), [extra](part-3e/extra.md))
 - `part-3f/` — Part 3f, valley-pass mixed language from Part 2a + Part 2b ([leveling & grammar](part-3f/grammar.md), [vocab](part-3f/vocab.md), [math & numbers](part-3f/math-and-numbers.md), [extra](part-3f/extra.md))
+- `part-3g/` — Part 3g, Southern Temple-Plains from Part 2a ([sound changes & grammar](part-3g/grammar.md), [vocab](part-3g/vocab.md), [math & numbers](part-3g/math-and-numbers.md), [extra](part-3g/extra.md))
+- `part-3h/` — Part 3h, Eastern Glacier Highland from Part 2b ([sound changes & grammar](part-3h/grammar.md), [vocab](part-3h/vocab.md), [math & numbers](part-3h/math-and-numbers.md), [extra](part-3h/extra.md))
+- `part-3i/` — Part 3i, Outer-Atoll Oceanic from Part 2c ([sound changes & grammar](part-3i/grammar.md), [vocab](part-3i/vocab.md), [math & numbers](part-3i/math-and-numbers.md), [extra](part-3i/extra.md))
+- `part-3j/` — Part 3j, Northern Grass-Steppe Nomads from Part 2d ([sound changes & grammar](part-3j/grammar.md), [vocab](part-3j/vocab.md), [math & numbers](part-3j/math-and-numbers.md), [extra](part-3j/extra.md))
 - `part-4a/` — Part 4a, Modern Metropolitan from Part 3a ([sound changes & grammar](part-4a/grammar.md), [vocab](part-4a/vocab.md), [math & numbers](part-4a/math-and-numbers.md), [extra](part-4a/extra.md))
 - `part-4b/` — Part 4b, Modern Alpine from Part 3b ([sound changes & grammar](part-4b/grammar.md), [vocab](part-4b/vocab.md), [math & numbers](part-4b/math-and-numbers.md), [extra](part-4b/extra.md))
 - `part-4c/` — Part 4c, Modern Oceanic from Part 3c ([sound changes & grammar](part-4c/grammar.md), [vocab](part-4c/vocab.md), [math & numbers](part-4c/math-and-numbers.md), [extra](part-4c/extra.md))
@@ -28,11 +32,11 @@ See [index.md](index.md) for the full table of contents.
 
 ## Cross-Family Guides & Reference
 
-- [rosetta-iwinwa.md](rosetta-iwinwa.md) — 18-way parallel Rosetta text (*The First House Zero*) with interlinear notes across all stages
+- [rosetta-iwinwa.md](rosetta-iwinwa.md) — 22-way parallel Rosetta text (*The First House Zero*) with interlinear notes across all stages
 - [history.md](history.md) — family tree diagram, 4-era chronology, typological comparison, and mutual intelligibility matrix
 - [idioms-and-contact.md](idioms-and-contact.md) — 12-hour `aje`/`aye` watch clash, math-culture idioms, and cross-branch loanword doublets
 - [binary-tallies.md](binary-tallies.md) — 8-bit binary spine numeral glyph system and regional epigraphic styles
-- [cognates.md](cognates.md) — auto-generated cognate table tracking Part 1 roots across all 18 varieties
+- [cognates.md](cognates.md) — auto-generated cognate table tracking Part 1 roots across all 22 varieties
 
 ## Tooling (`tools/`)
 
@@ -42,7 +46,7 @@ Zero-dependency Python 3 utilities driven directly by the live `SCA²` blocks an
 # Evolve any Part 1 root across all branches (optionally with 2a/3a inflections)
 python3 tools/sca.py kasote enjaqiqi --pos noun
 
-# Convert integers or named constants across all 8 stages + render 8-bit tally glyphs
+# Convert integers or named constants across all 22 stages + render 8-bit tally glyphs
 python3 tools/numbers.py 7 48 100 pi
 
 # Audit cross-references, phonotactics, Markdown links, and SCA² consistency

@@ -1,11 +1,11 @@
 # Rosetta Text: *The First House Zero (`iwinwa`)*
 
-This 18-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
+This 22-way parallel text tells the shared origin legend of the first noble who renounced a prestigious prime-number surname (**House 7**) and adopted **Zero (`iwinwa`)**—stepping off the real-number social ladder entirely.
 
-The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all eighteen stages (Generations 1–4) of the **onsa onsa onsa** family:
-- **Syntax & alignment:** bracketed V-first (`1`, `2b`) → VSO ergative (`2a`) → split-ergative VSO (`3a`) → head-final SOV with evidentiality (`3b`) → SVO (`2c`) → SVO with DOM (`3c`) → tonal VOS symmetrical voice (`2d`, `3e`) → analytic SVO creole (`3d`) → mixed SOV/evidential trade tongue (`3f`).
-- **Time-of-day shifts:** `janju`/`aje` (`1`) vs. `-6h` `aye`/`ewẽ` (`2a`/`3a`) vs. `+6h` `hå`/`yañu` (`2b`/`3b`) vs. solar `janju`/`azhe` (`2c`/`3c`/`3d`) vs. `-3h` star-watch `dzàyu`/`aye` (`2d`/`3e`) vs. double-clock `lunaje`/`ewenja` (`3f`).
-- **Habitual aspect:** unmarked (`1`), `V + loqqaa` (`2a`), `lo-` prefix (`3a`), full reduplication (`2b`), `CV-` reduplication (`3b`), `sama + V` (`2c`/`3c`), `themò + V` (`2d`/`3e`), `lo + V` (`3d`), redup./`lo-` (`3f`).
+The seven sentences are designed to showcase the major grammatical, phonological, and cultural divergences across all twenty-two stages (Generations 1–4) of the **onsa onsa onsa** family:
+- **Syntax & alignment:** bracketed V-first (`1`, `2b`, `3h`) → VSO ergative (`2a`, `3g`) → split-ergative VSO (`3a`) → head-final SOV with evidentiality (`3b`) → SVO (`2c`) → SVO with DOM (`3c`) → VSO oceanic (`3i`) → tonal VOS symmetrical voice (`2d`, `3e`) → detonalized agglutinative SOV (`3j`) → analytic SVO creole (`3d`) → mixed SOV/evidential trade tongue (`3f`).
+- **Time-of-day shifts:** `janju`/`aje` (`1`) vs. `-6h` `aye`/`ewẽ`/`ewen` (`2a`/`3a`/`3g`) vs. `+6h` `hā`/`hå`/`yañu`/`janyu` (`2b`/`3b`/`3h`) vs. solar `janju`/`yanyu`/`azhe`/`are` (`2c`/`3c`/`3d`/`3i`) vs. `-3h` star-watch `dzàyu`/`zanju`/`aye`/`aje` (`2d`/`3e`/`3j`) vs. double-clock `lunaje`/`ewenja` (`3f`).
+- **Habitual aspect:** unmarked (`1`), `V + loqqaa` (`2a`), `lo-` prefix (`3a`), `-lorā` suffix (`3g`), full reduplication (`2b`), `CV-` reduplication (`3b`), final-syllable reduplication (`3h`), `sama + V` (`2c`/`3c`), verb reduplication (`3i`), `themò`/`temon + V` (`2d`/`3e`/`3j`), `lo + V` (`3d`), redup./`lo-` (`3f`).
 - **Signature quirks:** binary prime `7` vs. `0`, 3 a.m. clatter (`imanqo`), suppletive negative verbs (`lanpuse`), 5-slot pronouns, `-qulun` complement nouns (`lomiqulun`), and spoken punctuation (`onsa`, `lala`).
 
 ---
@@ -331,6 +331,74 @@ The seven sentences are designed to showcase the major grammatical, phonological
 
 ---
 
+## 19. Part 3g *(Southern Temple-Plains `< Part 2a` — Pure Ergative–Absolutive VSO & Suffixal `-lorā`)*
+
+> **[1]** lorāgā elabi kalo walibi lenuge senwi shwākon onwi kasodekon mosa logasokon.  
+> **[2]** labselorāgā ajebi ogobi, onwi kulelorāgā ogobi imarokon kasodekon.  
+> **[3]** sonāgā ogobi pasoge ulun shwabi ogokon lejo, onwi talāgā ogobi lamekon: “koge kasodekon olegesin pes; jamapoge olekon.”  
+> **[4]** talāgā uganvi: “abshkegāwi osabi wenākon osagesin, onsa?”  
+> **[5]** salogā ewenvi ogobi shwākon walekon lise, onwi joresāgā ogobi iwinwākon.  
+> **[6]** padāgā ogobi pelākon shnyekon, munege ogobi lomekon ulun lomegolun, onwi shsege ogobi panokon.  
+> **[7]** sonāge walibi lukon ogokon: koge ogokon iwinwākon ejo, onwi koge ogokon ulun aboni lejo. lala!
+
+**Notes & gloss highlights:**
+- **Pure ergative across ALL tenses:** unlike Northern `3a`, transitive agents keep ergative **`-bi`** even in the present tense (`munege ogobi`, `shsege ogobi`, `sonāge walibi`, `abshkegāwi osabi`), while intransitive subjects take absolutive **`-kon`** (`jamapoge olekon`, `koge ogokon`).
+- **Suffixal habitual (`[2]`):** `labselorāgā` / `kulelorāgā` fuse Part 2a’s `loqqaa` as suffix **`-lorā`**, opposing Northern `3a`’s prefix `lo-`.
+- **Unpacked nasals & macrons:** `ewẽ > ewen`, `shwákõ > shwākon`, `lomegolõ > lomegolun`.
+
+---
+
+## 20. Part 3h *(Eastern Glacier Highland `< Part 2b` — Archaic Bracketed V-First & Final-Syllable Reduplication)*
+
+> **[1]** lokhakhenhā e era ē garo gi pi dapawari ē lenohe pi genwi gi pi wena onwi gahose ē moha gi ō.  
+> **[2]** lafhe-he e hā pi oho ō, onwi bā e oho pi imakho ō.  
+> **[3]** bā e oho pi urū baho e wena pi oho ē lejo gi ō ō, onwi urū herni e oho pi lami pi “ho e gahose ē orehī gi pi behu ō, batapo e ore ō” ō.  
+> **[4]** dara e ukhā pi “afhiawi e oha pi wena ē ohahī gi ō, onsa!” ō.  
+> **[5]** sarokhenhā e janyu pi oho pi wena ē ohohī gi pi dapa ē wehona gi ō, onwi jokhehahā e oho pi iwnwa ō.  
+> **[6]** batahā e oho pi bera pi jejā ō, onwi urū muni e oho ō, onwi sike e oho pi bano ō.  
+> **[7]** bā e dapawari pi oho ō: ho e oho pi iwnwa ē ejo gi ō, onwi ho e oho pi aponi onwi lejo ō. lara!
+
+**Notes & gloss highlights:**
+- **Living Classical syntax (“Icelandic” of the family):** retains Part 1/2b’s bracketed **`e ... pi ... ō`** and **`ē ... gi`** intact—in stark contrast to Western `3b`’s SOV shift.
+- **Final-syllable habitual (`[2]`):** `lafhe-he` (“kept lying awake worrying”), contrasting with Western `3b`’s initial `CV-` prefix.
+- **Glacier phonology:** pure monophthongal macrons (`hā`, `bā`, `jejā`, `urū`), initial stop voicing (`gahose`, `dara`, `bera`, `bano`), and `χ > kh` (`lokha`, `imakho`, `jokheha`).
+
+---
+
+## 21. Part 3i *(Outer-Atoll Oceanic `< Part 2c` — VSO Drift, Reduplicative Plurals/Habitual & Preserved `'`)*
+
+> **[1]** ela kalo, longa'ā wali ungi' kenu pi kiwa onu kazot moza lokazo.  
+> **[2]** yanyu, lamus-lamus'ā o'o onu kuli-kuli'ā o'o pi imango kazot.  
+> **[3]** sona'ā o'o pi ulū pazo kiwa pi o'o lero, onu tala'ā o'o pi lami: “'o kazot ole'erī pezu; yamapo ole.”  
+> **[4]** tala'ā ugā: “amus'awi oza pi ona oza'erī, onza?”  
+> **[5]** are, salo'ā o'o pi kiwa o'o'erī pi wali-wali, onu yongeza'ā o'o pi iwinwa.  
+> **[6]** pata'ā o'o pela sinye, muni o'o lomi ulū lomi'ulū, onu sike o'o pano.  
+> **[7]** sona wali-wali lukō pi o'o ō: 'o o'o iwinwa ero, onu 'o o'o apon onu lero. lala!
+
+**Notes & gloss highlights:**
+- **Oceanic VSO drift:** verbs front across every clause (`longa'ā wali`, `salo'ā o'o`, `sona wali-wali lukō`), dropping `pi` before indefinite inanimate objects (`muni o'o lomi`, `sike o'o pano`).
+- **Reduplication for aspect & plural:** `lamus-lamus'ā` / `kuli-kuli'ā` (`[2]`, replacing `2c` `sama`) and `wali-wali` (“people”, `[5]`, `[7]`).
+- **Outer-atoll sound profile:** preserved glottal stops (`'o`, `o'o`, `ungi'`, `lomi'ulū`), backed `ü ö > u o` (`kenu`, `onu`, `ona`), and `zh > r` (`are`, `lero`, `ero`).
+
+---
+
+## 22. Part 3j *(Northern Grass-Steppe Nomads `< Part 2d` — Detonogenesis & Agglutinative SOV)*
+
+> **[1]** karo era-en, ūgīke kenwi bari-on kiwa-pi onwi mosa kasote-pi lokaso-en lōga-kān.  
+> **[2]** zanju-en, ōko-on temon lanbuse-kān onwi imāgo-pi kasote-en temon kuri-kān.  
+> **[3]** ōko-on [kiwa-on ōko-pi lejo urun paso] sona-kān, onwi lami-pi tara-kān: “orēkesin kasote-on pesu hō; ore-on zamafo.”  
+> **[4]** ungan-on tara-kān: “osa-on osākesin bena-pi anbusīkawi, onsa?”  
+> **[5]** aje-en, ōko-on ōkōkesin kiwa-pi lise bari-en saro-kān, onwi iwinwa-pi zōgesa-kān.  
+> **[6]** ōko-on pera sinje-en pata-kān, lomi-pi urun lomīkurun-pi muni, onwi pano-pi sike.  
+> **[7]** lukon bari-on ōko-pi sona: ōko-on ejo iwinwa hō, onwi ōko-on lejo hō. lara!
+
+**Notes & gloss highlights:**
+- **Detonogenesis & the `onsa` boomerang (`[4]`):** Part 2d’s High tones lengthened (`ūgīke`, `ōko`, `lōga`, `imāgo`, `hō`) and Low tones unpacked back into `-n` (`òsa > onsa`, `urù > urun`, `rùkò > lukon`, `òwi > onwi`).
+- **Agglutinative SOV case chain:** Part 2d’s particles `ò`, `pi`, and `è` reanalyzed into clean head-final suffixes **`-on`** (topic/subject), **`-pi`** (accusative), and **`-en`** (locative/dative), with past **`-kān`** (`< 2d -'à`).
+- **Steppe cultural detail (`[6]`):** `lomīkurun` (“any drink except water”) is the everyday steppe word for fermented mare’s milk (*kumis*).
+
+---
+
 ## Side-by-Side Spotlight: Sentence 5 (*“At dawn, they gave away their wealth and adopted Zero”*)
 
 | Stage | Sentence 5 | Notable Grammatical Shift |
@@ -346,6 +414,10 @@ The seven sentences are designed to showcase the major grammatical, phonological
 | **Part 3d** | `aje, oko ka tugo shwa ezin oko salo wali tapa, onwi oko ka jongeza iwinwa.` | Analytic SVO, benefactive SVC `tugo ... salo`, pluralizer `tapa` |
 | **Part 3e** | `sarodhûâ pi ôo pi bari è rizhe aye ò kiva ôôzhì, òvi dzógezâ pi ivìva ò ôo.` | 4 tones (falling `ûâ`), 4-way symmetrical voice, `-3h` `aye` = dawn |
 | **Part 3f** | `ewenja, oho ohoehii ki shwa pi lise ki wali pi saro-haa, onvi oho ivnva pi jokheha-haa.` | Mixed SOV (`2b` verbs + `2a` nouns), double-clock `ewenja` = morning |
+| **Part 3g** | `salogā ewenvi ogobi shwākon walekon lise, onwi joresāgā ogobi iwinwākon.` | Pure ergative VSO (`-bi`/`-kon`), unpacked `Ṽ>Vn`, `-6h` `ewen` = morning |
+| **Part 3h** | `sarokhenhā e janyu pi oho pi wena ē ohohī gi pi dapa ē wehona gi ō, onwi jokhehahā e oho pi iwnwa ō.` | Archaic bracketed `e ... pi ... ō`, macrons (`hī`, `hā`), `+6h` `janyu` |
+| **Part 3i** | `are, salo'ā o'o pi kiwa o'o'erī pi wali-wali, onu yongeza'ā o'o pi iwinwa.` | Outer-Atoll VSO, reduplicated plural `wali-wali`, preserved `'`, solar `are` |
+| **Part 3j** | `aje-en, ōko-on ōkōkesin kiwa-pi lise bari-en saro-kān, onwi iwinwa-pi zōgesa-kān.` | Detonalized agglutinative SOV (`-on`/`-pi`/`-en`/`-kān`), `-3h` `aje` = dawn |
 | **Part 4a** | `salogò ewevi ogobi shwòkö valekö lire, onwi yoherògò ogobi iwinwòkö.` | Great Back-Vowel Shift (`ò`), umlauts (`ö`), rhotacism (`lire`, `yoherògò`) |
 | **Part 4b** | `yanyu, oho ohoehä ki vena pi vehna ki taba pi saro-hô-m, onvi oho ivnva pi yokha-hô-m.` | Syncopated SOV (`vehna`, `yokha`), fused hearsay evidential `-m` |
 | **Part 4c** | `aje, oo salo-há fi kiva ooézí fi tapavar, oni oo jongeza-há fi ivinva.` | `-ng > V́` (`-há`), unrounding (`oni`), `h`-loss (`oo`), DOM `fi` |

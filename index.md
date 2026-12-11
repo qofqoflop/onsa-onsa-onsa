@@ -110,6 +110,42 @@
   - [Numbers 3f](part-3f/math-and-numbers.md#numbers-3f-valley-pass-mixed)
 - [Extra 3f](part-3f/extra.md) (valley-pass markets & double-clock watches)
 
+## Part 3g *(Southern Temple-Plains, from Part 2a)*
+
+- [Sound Changes, Orthography, and Grammar](part-3g/grammar.md)
+- [Vocab 3g](part-3g/vocab.md)
+- [Math and Numbers 3g](part-3g/math-and-numbers.md)
+  - [Math 3g](part-3g/math-and-numbers.md#math-3g-southern-temple-plains)
+  - [Numbers 3g](part-3g/math-and-numbers.md#numbers-3g-southern-temple-plains)
+- [Extra 3g](part-3g/extra.md) (southern temple academies & pure ergativity)
+
+## Part 3h *(Eastern Glacier Highland, from Part 2b)*
+
+- [Sound Changes, Orthography, and Grammar](part-3h/grammar.md)
+- [Vocab 3h](part-3h/vocab.md)
+- [Math and Numbers 3h](part-3h/math-and-numbers.md)
+  - [Math 3h](part-3h/math-and-numbers.md#math-3h-eastern-glacier)
+  - [Numbers 3h](part-3h/math-and-numbers.md#numbers-3h-eastern-glacier)
+- [Extra 3h](part-3h/extra.md) (glacial monasteries & archaic Classical syntax)
+
+## Part 3i *(Outer-Atoll Oceanic, from Part 2c)*
+
+- [Sound Changes, Orthography, and Grammar](part-3i/grammar.md)
+- [Vocab 3i](part-3i/vocab.md)
+- [Math and Numbers 3i](part-3i/math-and-numbers.md)
+  - [Math 3i](part-3i/math-and-numbers.md#math-3i-outer-atoll-oceanic)
+  - [Numbers 3i](part-3i/math-and-numbers.md#numbers-3i-outer-atoll-oceanic)
+- [Extra 3i](part-3i/extra.md) (deep-sea outriggers, clusivity & shell-cord numerals)
+
+## Part 3j *(Northern Grass-Steppe Nomads, from Part 2d)*
+
+- [Sound Changes, Orthography, and Grammar](part-3j/grammar.md)
+- [Vocab 3j](part-3j/vocab.md)
+- [Math and Numbers 3j](part-3j/math-and-numbers.md)
+  - [Math 3j](part-3j/math-and-numbers.md#math-3j-northern-steppe-nomads)
+  - [Numbers 3j](part-3j/math-and-numbers.md#numbers-3j-northern-steppe-nomads)
+- [Extra 3j](part-3j/extra.md) (detonogenesis, horse confederations & binary banners)
+
 ## Part 4a *(Modern Metropolitan, from Part 3a)*
 
 - [Sound Changes, Orthography, and Grammar](part-4a/grammar.md)

@@ -1,6 +1,6 @@
 # Family Tree, Geography & Historical Timeline
 
-The **onsa onsa onsa** (“???”) language family spans roughly **eight centuries** and **four generations** (18 documented varieties) of geographic dispersal, cultural divergence, and modern trans-basin convergence.
+The **onsa onsa onsa** (“???”) language family spans roughly **eight centuries** and **four generations** (22 documented varieties) of geographic dispersal, cultural divergence, and modern trans-basin convergence.
 
 ---
 
@@ -19,6 +19,10 @@ flowchart TD
     P3D["Part 3d: Harbor Creole onza-onza<br/>(Analytic SVO · TMA Chain · SVCs)"]
     P3E["Part 3e: Oasis òza òza òza<br/>(4 Tones · 4-Way Voice · Classifiers)"]
     P3F["Part 3f: Valley-Pass Mixed kamo-onsa<br/>(SOV + Evidential oo · 2a/2b Doublets)"]
+    P3G["Part 3g: Southern Temple-Plains<br/>(Pure Ergative VSO · Suffixal -lorā)"]
+    P3H["Part 3h: Eastern Glacier Highland<br/>(Archaic V-first e...pi...ō · Macrons)"]
+    P3I["Part 3i: Outer-Atoll Oceanic<br/>(VSO Drift · Clusivity · Preserved ')"]
+    P3J["Part 3j: Northern Grass-Steppe<br/>(Detonalized SOV · -on/-pi · onsa Restored)"]
     P4A["Part 4a: Modern Metropolitan<br/>(Polypersonal VSO/SVO · Umlauts)"]
     P4B["Part 4b: Modern Alpine<br/>(SOV · Evidential -ó/-m · Syncope)"]
     P4C["Part 4c: Modern Oceanic<br/>(SVO + DOM fi · 3-Tier Politeness)"]
@@ -39,6 +43,10 @@ flowchart TD
     P2C --> P3D
     P2A --> P3F
     P2B --> P3F
+    P2A --> P3G
+    P2B --> P3H
+    P2C --> P3I
+    P2D --> P3J
     P3A --> P4A
     P3B --> P4B
     P3C --> P4C
@@ -73,13 +81,17 @@ Economic specialization and terrain split the valley into four distinct societie
 3. **Coastal & Island Voyagers (`Part 2c`):** River-mouth settlers expanded across the sea (`selöm`) into an island trade network. Subject fronting turned the syntax into **SVO** with object marker `pi`; final apocope collapsed long binary compounds above 16 into stately analytic sequences of powers of two; and navigation re-anchored the four time words to **solar events** (dawn, midday, dusk, night). Prime-number houses (`kenü`) emerged as a maritime aristocracy.
 4. **Steppe & Oasis Caravans (`Part 2d`):** Astronomic nomads pushed outward across the salt flats and desert wells (`'éromi`). Coda nasal loss and uvular debuccalization triggered **3-way tonogenesis** (High/Mid/Low), unconditional rhotacism (`l > r`), and intervocalic spirantization (`p t k > f th x`). Clause-final `on > ò` shifted in front of the promoted topic/pivot to launch a **VOS proto-symmetrical voice** system, while nocturnal travel shifted the four watches by `-3h` to cool star-marching hours.
 
-### Era III — Metropolitan, Highland, Maritime, Oasis & Contact Era (*Years 350–500*, **Part 3a–3f**)
+### Era III — Metropolitan, Highland, Maritime, Oasis, Frontier & Contact Era (*Years 350–500*, **Part 3a–3j**)
 1. **Part 3a (Metropolitan Archival):** Part 2a’s guild capitals consolidated into sprawling bureaucratic metropolises (`kamo`, `puga`, `vena`). Tense split the case alignment (ergative past for ledger accountability vs. nominative–accusative non-past), nasal vs. oral stems crystallized into two regular fusional noun declensions, and `loqqaa` fused into the habitual prefix `lo-`.
 2. **Part 3b (Highland Oral Witness):** Under strong initial stress, Part 2b’s long vowels broke into diphthongs (`å ei ai ou au`), full verb reduplication eroded into `CV-` habitual prefixes, and the bracketed syntax reanalyzed into **head-final SOV** with clause-final `ou` marking direct witnessed testimony.
 3. **Part 3c (Maritime Trade-League):** Part 2c’s island ports confederated into a coastal commonwealth (`tapavar`). `kenü` grammaticalized into a polite 2nd-person pronoun, `pi > fi` narrowed into **differential object marking** (definite/animate objects), and verbal morphology drifted toward a preverbal analytic TMA chain (`kalo`, `me`, `sama`, `ulung`).
 4. **Part 3d (Harbor Creole `onza-onza`):** At the busy river-mouth entrepôts where `2a` guild merchants met `2c` sea crews, phonological leveling stripped away diacritics and marked contrasts, leaving a clean 26-letter Latin alphabet, analytic SVO with preverbal TMA (`ulun ka me lo`), serial verb constructions, `tapa` pluralization, and rich `2a`/`2c` semantic doublets (`kasode` vs. `kazot`, `shwa` vs. `kiwa`, `abish` vs. `ambish`).
 5. **Part 3e (Oasis Observatory Federations `òza òza òza`):** Part 2d’s caravan wells grew into walled astronomical city-states (`éromi`). Glottal-stop coalescence created a **4th (falling) tone (`â ê î ô û`)**, fricatives voiced intervocalically (`v dh z zh h`), the voice system matured into **full 4-way symmetrical voice**, and six **numeral classifiers** (`ba`, `rà`, `ro`, `pe`, `ka`, `zo`) became obligatory in trade and stargazing.
 6. **Part 3f (Valley-Pass Mixed Language `kamo-onsa`):** In the mountain-foot market towns where lowland `2a` guilds met highland `2b` clans, an asymmetric **mixed language** crystallized: `2b` supplied the **SOV clause frame, evidential `oo`, and highland verbs**, while `2a` supplied **urban/trade nouns, `swe` (48) bales, and optional `-bi`/`-on` contract case**—resolving the notorious 12-hour `aye` clash with double-clock compounds (**lunaje** night vs. **somaje** afternoon).
+7. **Part 3g (Southern Temple-Plains `< Part 2a`):** Conservative monastic law-colleges along the southern floodplains resisted Northern `3a`’s split-ergativity and nasal vowels—unpacking `Ṽ > Vn`, keeping **pure ergative–absolutive VSO across all tenses**, and fusing Part 2a’s `verb + loqqaa` into the habitual suffix **`-lorā`**.
+8. **Part 3h (Eastern Glacier Highland `< Part 2b`):** Isolated above eastern glacial passes, the “Icelandic” of the family kept **Part 1/2b’s bracketed `e ... pi ... ō` and `ē ... gi` syntax** intact alongside pure monophthongal macrons (`ā ē ī ō ū`), initial stop voicing (`#p t k > b d g`), `χ > kh`, and **final-syllable habitual reduplication**.
+9. **Part 3i (Outer-Atoll Oceanic `< Part 2c`):** Deep-sea outrigger voyages beyond the inner sea drove classic Oceanic **VSO fronting**, inclusive vs. exclusive 1st-person plural (**olesa** vs. **olepe**), reduplicative plurals and habituals, backed vowels (`ü ö > u o`), and full preservation of the glottal stop **`'`**, with binary numerals knotted onto palm-fiber shell-cords.
+10. **Part 3j (Northern Grass-Steppe Nomads `< Part 2d`):** Riding northward onto open grasslands, horse-herding confederations underwent **detonogenesis** (High tone `V́ > V̄`, Low tone `V̀ > Vn`—famously boomeranging `2d òsa` right back into **`onsa`**!), fricative fortition (`θ x ʃ > t k s`), and a shift to **agglutinative SOV** with topic `-on`, accusative `-pi`, locative `-en`, and past `-kān`.
 
 ### Era IV — The Modern Industrial & Networked Era (*Years 500–800*, **Part 4a–4g**)
 Railways, oceanic container fleets, solar-oasis corridors, and digital computing reshaped the Stage 3 branches into seven modern standards:
@@ -99,9 +111,13 @@ Railways, oceanic container fleets, solar-oasis corridors, and digital computing
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Part 1** *(Proto)* | Bracketed V-first | Neutral (`e/pi/on`) | Minimal `(C)V(n)` + `/q/` | Lexical | 6h watches |
 | **2a → 3a → 4a** *(Metro)* | VSO → VSO/SVO | Erg → Split-Erg → Dir/Obl + clitics | Nasal V → Umlauts (`ä è ö ò`), `z>r` | `loqqaa` → `lo-` | `-6h` shifted |
+| **2a → 3g** *(Southern Temple)* | Strict VSO | Pure Erg–Abs across all tenses (`-bi`/`-kon`) | `Ṽ>Vn`, `ɑ>ā`, `q ɢ>k g`, `c>tj`, `dh gh` | Suffixal `-lorā` | `-6h` shifted |
 | **2b → 3b → 4b** *(Alpine)* | V-first → SOV | Neutral → SOV + `-ó`/`-m` evidentials | Aspirates → Diphthongs → `é ä ó ö` + syncope | Redup. → `CV-` sync. | `+6h` shifted |
+| **2b → 3h** *(Eastern Glacier)* | Bracketed V-first | Archaic `e ... pi ... ō` + `ē ... gi` | Monophthongs (`ā ē ī ō ū`), `#ptk>bdg`, `χ>kh` | Final-syllable redup. | `+6h` shifted |
 | **2c → 3c → 4c** *(Oceanic)* | SVO | Nom-Acc → DOM `fi` + 3-tier polite | `ü ö` → Unrounded + `-ng > V́` | `sama + V` | Solar standard |
+| **2c → 3i** *(Outer Atoll)* | VSO | VSO + `pi` + clusivity (`olesa`/`olepe`) | `mb nd>m n`, `Vŋ#>V̄`, `ü ö>u o`, `'` kept | Verb reduplication | Solar atoll |
 | **2d → 3e → 4d** *(Oasis)* | VOS (→ SVO) | Proto-Voice → 4-Way → 2-Way + Classifiers | 3 Tones → 4 Tones + `h`-loss apocope | `temò + V` | `-3h` Star-watch |
+| **2d → 3j** *(Northern Steppe)* | SOV | Agglutinative SOV (`-on`, `-pi`, `-en`) | Detonogenesis (`V́>V̄`, `V̀>Vn`), `θ x ʃ>t k s` | `temon + V` | `-3h` Star-watch |
 | **3d → 4f** *(Delta Creole)* | SVO | Analytic SVO → Prefixing SVO + `-ta` plural | 26-letter Latin, `mb nd>m n`, `nz>dz`, `ch j>sh zh` | `lo` → `lo-`/`kalo-` | Solar + `ila` |
 | **3f → 4g** *(Gorge Mixed)* | SOV | Mixed SOV → Evidential `-hô`/`-ham` + animacy case | `â ê î ô û`, `ph th kh>f th h`, `d>r` | Redup. / `lo-` | Double-clock (`lunaje`/`kâsev`) |
 | **3d + 3f → 4e** *(Koine)* | SVO | Analytic SVO + TMA + opt. evidential `oo` | Pure 26-letter Latin, 3-way triplets | `lo + V` | Double-clock (`lunaje`/`somaje`) |
@@ -121,4 +137,4 @@ Rough spoken comprehension between monolingual Stage 3 speakers without prior st
 | **Part 3e** *(Oasis Tonal)* | Low (15–25%) | Very Low (10–20%) | Low (15–25%) | Low (20–30%) | — | Very Low (15–25%) | Partial (scholarly) |
 | **Part 3f** *(Valley Mixed)* | **Mod-High (55–65%)** | **High (65–75%)** | Low (25–35%) | Moderate (45–55%) | Very Low (15–25%) | — | Partial (highland frame) |
 
-*(Just as **Part 3d** bridges lowland `3a` and coastal `3c` along the harbor, **Part 3f** bridges lowland `3a` and highland `3b` through the mountain passes—while tonal **Part 3e** out in the desert oases is the most phonologically and syntactically divergent Stage 3 branch.)*
+*(Just as **Part 3d** bridges lowland `3a` and coastal `3c` along the harbor, **Part 3f** bridges lowland `3a` and highland `3b` through the mountain passes—while tonal **Part 3e** out in the desert oases is the most phonologically and syntactically divergent Stage 3 branch. Among the direct sister branches, **3g** maintains **High (70–80%)** intelligibility with `3a`, **3h** maintains **Mod-High (55–65%)** with `3b` plus the highest reading fluency in Classical Part 1, **3i** shares **Moderate (50–60%)** comprehension with `3c`, and detonalized **3j** shares only **Mod-Low (30–40%)** with tonal `3e` despite their shared `2d` ancestry.)*

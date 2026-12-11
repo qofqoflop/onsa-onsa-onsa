@@ -525,6 +525,31 @@ def ipa_to_ortho_4g(ipa: str) -> str:
     return s
 
 
+def ipa_to_ortho_3g(ipa: str) -> str:
+    s = ipa
+    for src, dst in [("ð", "dh"), ("ɣ", "gh"), ("ɲ", "ny"), ("ʎ", "ly"), ("ʃ", "sh")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_3h(ipa: str) -> str:
+    s = ipa
+    for src, dst in [("pʰ", "ph"), ("tʰ", "th"), ("kʰ", "kh"), ("ɲ", "ny"), ("ʃ", "sh"), ("ɾ", "r")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_3i(ipa: str) -> str:
+    s = ipa
+    for src, dst in [("ʔ", "'"), ("ŋ", "ng"), ("j", "y")]:
+        s = s.replace(src, dst)
+    return s
+
+
+def ipa_to_ortho_3j(ipa: str) -> str:
+    return ipa
+
+
 def level_2a_to_3f(ortho_2a: str) -> str:
     """Apply Part 3f phonological leveling rules to a Part 2a orthographic form."""
     return level_2a_to_3d(ortho_2a)
@@ -602,6 +627,10 @@ class FamilySCA:
             "3b": parse_sca_block(root / "part-3b" / "grammar.md"),
             "3c": parse_sca_block(root / "part-3c" / "grammar.md"),
             "3e": parse_sca_block(root / "part-3e" / "grammar.md"),
+            "3g": parse_sca_block(root / "part-3g" / "grammar.md"),
+            "3h": parse_sca_block(root / "part-3h" / "grammar.md"),
+            "3i": parse_sca_block(root / "part-3i" / "grammar.md"),
+            "3j": parse_sca_block(root / "part-3j" / "grammar.md"),
             "4a": parse_sca_block(root / "part-4a" / "grammar.md"),
             "4b": parse_sca_block(root / "part-4b" / "grammar.md"),
             "4c": parse_sca_block(root / "part-4c" / "grammar.md"),
@@ -634,6 +663,18 @@ class FamilySCA:
     def evolve_2d_to_3e(self, p2d: str) -> str:
         return ipa_to_ortho_3e(run_sca(ortho_2d_to_ipa(p2d), self.blocks["3e"]))
 
+    def evolve_2a_to_3g(self, p2a: str) -> str:
+        return ipa_to_ortho_3g(run_sca(ortho_2a_to_ipa(p2a), self.blocks["3g"]))
+
+    def evolve_2b_to_3h(self, p2b: str) -> str:
+        return ipa_to_ortho_3h(run_sca(ortho_2b_to_ipa(p2b), self.blocks["3h"]))
+
+    def evolve_2c_to_3i(self, p2c: str) -> str:
+        return ipa_to_ortho_3i(run_sca(ortho_2c_to_ipa(p2c), self.blocks["3i"]))
+
+    def evolve_2d_to_3j(self, p2d: str) -> str:
+        return ipa_to_ortho_3j(run_sca(ortho_2d_to_ipa(p2d), self.blocks["3j"]))
+
     def evolve_3a_to_4a(self, p3a: str) -> str:
         return ipa_to_ortho_4a(run_sca(ortho_3a_to_ipa(p3a), self.blocks["4a"]))
 
@@ -658,9 +699,13 @@ class FamilySCA:
         p2c = self.evolve_1_to_2c(p1)
         p2d = self.evolve_1_to_2d(p1)
         p3a = self.evolve_2a_to_3a(p2a)
+        p3g = self.evolve_2a_to_3g(p2a)
         p3b = self.evolve_2b_to_3b(p2b)
+        p3h = self.evolve_2b_to_3h(p2b)
         p3c = self.evolve_2c_to_3c(p2c)
+        p3i = self.evolve_2c_to_3i(p2c)
         p3e = self.evolve_2d_to_3e(p2d)
+        p3j = self.evolve_2d_to_3j(p2d)
         p4a = self.evolve_3a_to_4a(p3a)
         p4b = self.evolve_3b_to_4b(p3b)
         p4c = self.evolve_3c_to_4c(p3c)
@@ -671,15 +716,19 @@ class FamilySCA:
             "1": p1,
             "2a": p2a,
             "3a": p3a,
+            "3g": p3g,
             "4a": p4a,
             "2b": p2b,
             "3b": p3b,
+            "3h": p3h,
             "4b": p4b,
             "2c": p2c,
             "3c": p3c,
+            "3i": p3i,
             "4c": p4c,
             "2d": p2d,
             "3e": p3e,
+            "3j": p3j,
             "4d": p4d,
             "3d_from_2a": d3_2a,
             "3d_from_2c": d3_2c,
@@ -738,10 +787,10 @@ def main() -> int:
     for w in args.words:
         res = sca.evolve_all(w)
         print(f"Part 1: {res['1']}")
-        print(f"  2a: {res['2a']:14s} -> 3a: {res['3a']:14s} -> 4a: {res['4a']}")
-        print(f"  2b: {res['2b']:14s} -> 3b: {res['3b']:14s} -> 4b: {res['4b']}")
-        print(f"  2c: {res['2c']:14s} -> 3c: {res['3c']:14s} -> 4c: {res['4c']}")
-        print(f"  2d: {res['2d']:14s} -> 3e: {res['3e']:14s} -> 4d: {res['4d']}")
+        print(f"  2a: {res['2a']:14s} -> 3a: {res['3a']:14s} -> 4a: {res['4a']}  |  3g: {res['3g']}")
+        print(f"  2b: {res['2b']:14s} -> 3b: {res['3b']:14s} -> 4b: {res['4b']}  |  3h: {res['3h']}")
+        print(f"  2c: {res['2c']:14s} -> 3c: {res['3c']:14s} -> 4c: {res['4c']}  |  3i: {res['3i']}")
+        print(f"  2d: {res['2d']:14s} -> 3e: {res['3e']:14s} -> 4d: {res['4d']}  |  3j: {res['3j']}")
         print(f"  3d (2a+2c): {res['3d_from_2a']} / {res['3d_from_2c']}  -> 4f: {res['4f_from_2a']} / {res['4f_from_2c']}")
         print(f"  3f (2a+2b): {res['3f_from_2a']} / {res['3f_from_2b']}  -> 4g: {res['4g_from_2a']} / {res['4g_from_2b']}")
         print(f"  4e (3d+3f): {res['4e_from_3d']} / {res['4e_from_3f']}")
