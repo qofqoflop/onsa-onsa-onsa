@@ -3,1049 +3,1389 @@
 ## a
 
 **afe**  
-*see* [Part 3j](grammar.md)
+*see* [Part 3j](grammar.md)  
+*part 4j:* **ave**
 
 **afo**  
-noun. cheese
+noun. cheese  
+*part 4j:* **avo**
 
 **afōkurun**  
-noun. *NOT* \-\> apo (any food except for cheese)
+noun. *NOT* \-\> apo (any food except for cheese)  
+*part 4j:* **avôkurun**
 
 **afoni**  
-modifier. lonely
+modifier. lonely  
+*part 4j:* **avoni**
 
 **afure**  
-verb \[2\]. \[0\] mixes \[1\]
+verb \[2\]. \[0\] mixes \[1\]  
+*part 4j:* **avure**
 
 **aje**  
-noun. cool dawn, camp-pitching watch (03–09)
+noun. cool dawn, camp-pitching watch (03–09)  
+*part 4j:* **aye**
 
 **akinsi**  
-noun. *life.regnum* Plantae
+noun. *life.regnum* Plantae  
+*part 4j:* **akinsi**
 
 **amaru**  
-modifier. bitter
+modifier. bitter  
+*part 4j:* **amaru**
 
 **anbusi**  
-verb \[1\]. \[0\] is sun-blind, dazzled
+verb \[1\]. \[0\] is sun-blind, dazzled  
+*part 4j:* **anbusi**
 
 **anda**  
-or
+or  
+*part 4j:* **anda**
 
 **aniferu**  
-verb \[2\]. \[0\] lies to \[1\]
+verb \[2\]. \[0\] lies to \[1\]  
+*part 4j:* **aniveru**
 
 **aruko**  
-noun. leader, ruler
+noun. leader, ruler  
+*part 4j:* **aruko**
 
 **arun**  
-noun. silver
+noun. silver  
+*part 4j:* **arun**
 
 ## b
 
 **baren**  
-noun. valley
+noun. valley  
+*part 4j:* **baren**
 
 **bari**  
-noun. human, person
+noun. human, person  
+*part 4j:* **bari**
 
 **basi**  
-modifier. female (sex)
+modifier. female (sex)  
+*part 4j:* **basi**
 
 **befa**  
-noun. wind
+noun. wind  
+*part 4j:* **beva**
 
 **befano**  
-verb \[1\]. \[0\] breathes
+verb \[1\]. \[0\] breathes  
+*part 4j:* **bevano**
 
 **bēkona**  
-verb \[2\]. \[0\] doesn’t have \[1\]
+verb \[2\]. \[0\] doesn’t have \[1\]  
+*part 4j:* **bêkona**
 
 **bena**  
-noun. money, wealth
+noun. money, wealth  
+*part 4j:* **bena**
 
 **benasa**  
-verb \[2\]. \[0\] sells \[1\]
+verb \[2\]. \[0\] sells \[1\]  
+*part 4j:* **benasa**
 
 **benatu**  
-verb \[2\]. \[0\] buys \[1\]
+verb \[2\]. \[0\] buys \[1\]  
+*part 4j:* **benatu**
 
 **benēke**  
-verb \[2\]. \[0\] steals \[1\]
+verb \[2\]. \[0\] steals \[1\]  
+*part 4j:* **benêke**
 
 **berefi**  
-noun. *life.general* mushroom
+noun. *life.general* mushroom  
+*part 4j:* **berevi**
 
 **biri**  
-verb \[1\]. \[0\] cries
+verb \[1\]. \[0\] cries  
+*part 4j:* **biri**
 
 **biro**  
-noun. glass
+noun. glass  
+*part 4j:* **biro**
 
 **biwa**  
-verb \[1\]. \[0\] lives, is alive
+verb \[1\]. \[0\] lives, is alive  
+*part 4j:* **biwa**
 
 ## e
 
 **eme**  
-yes
+yes  
+*part 4j:* **eme**
 
 **enja**  
-verb \[1\]. \[0\] barks
+verb \[1\]. \[0\] barks  
+*part 4j:* **enya**
 
 **enjākīki**  
-noun*.* *life.species* Canis familiaris ; dog
+noun*.* *life.species* Canis familiaris ; dog  
+*part 4j:* **enyâkîki**
 
 **enre**  
-verb \[2\]. \[0\] becomes \[1\]
+verb \[2\]. \[0\] becomes \[1\]  
+*part 4j:* **enre**
 
 **era**  
-noun. era; big time period
+noun. era; big time period  
+*part 4j:* **era**
 
 **ewen**  
-noun. scorching midday, shelter-watch (09–15)
+noun. scorching midday, shelter-watch (09–15)  
+*part 4j:* **ewen**
 
 ## h
 
 **hāsa**  
-noun. dusk-cooling, caravan departure watch (15–21)
+noun. dusk-cooling, caravan departure watch (15–21)  
+*part 4j:* **hâsa**
 
 **hēromi**  
-noun. oasis, desert wellspring
+noun. oasis, desert wellspring  
+*part 4j:* **hêromi**
 
 **hērun**  
-noun. window
+noun. window  
+*part 4j:* **hêrun**
 
 **hēruni**  
-verb \[1\]. \[0\] doesn’t speak, stays silent
+verb \[1\]. \[0\] doesn’t speak, stays silent  
+*part 4j:* **hêruni**
 
 **hīkonbeku**  
-noun. *life.ordo* Octopoda ; octopus
+noun. *life.ordo* Octopoda ; octopus  
+*part 4j:* **hîkonbeku**
 
 **hingun**  
-*see* [Part 3j](grammar.md)
+*see* [Part 3j](grammar.md)  
+*part 4j:* **hingun**
 
 **hīra**  
-noun. lightning
+noun. lightning  
+*part 4j:* **hîra**
 
 **hō**  
-verb \[2\]. \[0\] is \[1\]
+verb \[2\]. \[0\] is \[1\]  
+*part 4j:* **hô**
 
 **hōfaren**  
-verb \[2\]. \[0\] doesn’t answer, ghosts \[1\]
+verb \[2\]. \[0\] doesn’t answer, ghosts \[1\]  
+*part 4j:* **hôvaren**
 
 **hōna**  
-modifier. loud
+modifier. loud  
+*part 4j:* **hôna**
 
 **hōsa**  
-verb \[2\]. \[0\] asks \[1\]
+verb \[2\]. \[0\] asks \[1\]  
+*part 4j:* **hôsa**
 
 ## i
 
 **īkesafo**  
-verb \[1\]. \[0\] eats cheese at 3 a.m.
+verb \[1\]. \[0\] eats cheese at 3 a.m.  
+*part 4j:* **îkesavo**
 
 **imāgo**  
-\-\> iqemanlenqoqon
+\-\> iqemanlenqoqon  
+*part 4j:* **imâgho**
 
 **inu**  
-noun. steppe horse, mount
+noun. steppe horse, mount  
+*part 4j:* **inu**
 
 **ira**  
-noun. day (24 hour period)
+noun. day (24 hour period)  
+*part 4j:* **ira**
 
 **irāka**  
-noun. yesterday
+noun. yesterday  
+*part 4j:* **irâka**
 
 **irame**  
-noun. today
+noun. today  
+*part 4j:* **irame**
 
 **iran**  
-noun. rock
+noun. rock  
+*part 4j:* **iran**
 
 **iraso**  
-noun. tomorrow
+noun. tomorrow  
+*part 4j:* **iraso**
 
 **irijun**  
-noun. smell
+noun. smell  
+*part 4j:* **iriyun**
 
 **iwinwākesa**  
-verb \[1\]. \[0\] adopts 0 (*iwinwa*) as a surname to renounce social rank
+verb \[1\]. \[0\] adopts 0 (*iwinwa*) as a surname to renounce social rank  
+*part 4j:* **iwinwâkesa**
 
 ## k
 
 **kafa**  
-verb \[2\]. \[0\] catches \[1\]
+verb \[2\]. \[0\] catches \[1\]  
+*part 4j:* **khava**
 
 **kafāki**  
-noun. grandparent
+noun. grandparent  
+*part 4j:* **khavâki**
 
 **kafo**  
-noun. hat, cap
+noun. hat, cap  
+*part 4j:* **khavo**
 
 **kajo**  
-modifier. male (sex)
+modifier. male (sex)  
+*part 4j:* **khayo**
 
 **kaju**  
-verb \[1\]. \[0\] falls
+verb \[1\]. \[0\] falls  
+*part 4j:* **khayu**
 
 **kākaku**  
-noun. *life.genus* Corvus ; crow
+noun. *life.genus* Corvus ; crow  
+*part 4j:* **khâkaku**
 
 **kama**  
-verb \[1\]. \[0\] comes
+verb \[1\]. \[0\] comes  
+*part 4j:* **khama**
 
 **kamawi**  
-noun. guest, visitor
+noun. guest, visitor  
+*part 4j:* **khamawi**
 
 **kamo**  
-noun. city, town
+noun. city, town  
+*part 4j:* **khamo**
 
 **kansa**  
-noun. open grass-steppe, pastureland
+noun. open grass-steppe, pastureland  
+*part 4j:* **khansa**
 
 **kanu**  
-noun. meat, flesh
+noun. meat, flesh  
+*part 4j:* **khanu**
 
 **karan**  
-noun. grain, rice
+noun. grain, rice  
+*part 4j:* **kharan**
 
 **karawi**  
-noun. key
+noun. key  
+*part 4j:* **kharawi**
 
 **karo**  
-modifier. old
+modifier. old  
+*part 4j:* **kharo**
 
 **karowi**  
-noun. elder sibling
+noun. elder sibling  
+*part 4j:* **kharowi**
 
 **kasa**  
-because
+because  
+*part 4j:* **khasa**
 
 **kasofiru**  
-verb \[1\]. \[0\] is homesick
+verb \[1\]. \[0\] is homesick  
+*part 4j:* **khasoviru**
 
 **kasojo**  
-noun. noble house, clan
+noun. noble house, clan  
+*part 4j:* **khasoyo**
 
 **kasote**  
-noun. felt yurt, mobile steppe camp
+noun. felt yurt, mobile steppe camp  
+*part 4j:* **khasote**
 
 **kasotokeni**  
-verb \[1\]. \[0\] walks into a room and immediately forgets why they went there
+verb \[1\]. \[0\] walks into a room and immediately forgets why they went there  
+*part 4j:* **khasotokeni**
 
 **kawa**  
-verb \[2\]. \[0\] protects, guards \[1\]
+verb \[2\]. \[0\] protects, guards \[1\]  
+*part 4j:* **khawa**
 
 **kema**  
-noun. hair, fur
+noun. hair, fur  
+*part 4j:* **khema**
 
 **kenwi**  
-noun. prime number ; prime-indexed constellation
+noun. prime number ; prime-indexed constellation  
+*part 4j:* **khenwi**
 
 **kera**  
-verb \[2\]. \[0\] writes \[1\]
+verb \[2\]. \[0\] writes \[1\]  
+*part 4j:* **khera**
 
 **kerawa**  
-noun. letter, message
+noun. letter, message  
+*part 4j:* **kherawa**
 
 **kerenbo**  
-verb \[1\]. \[0\] doesn’t laugh, keeps a straight face, deadpans
+verb \[1\]. \[0\] doesn’t laugh, keeps a straight face, deadpans  
+*part 4j:* **kherenbo**
 
 **kewa**  
-noun. cave
+noun. cave  
+*part 4j:* **khewa**
 
 **kikota**  
-verb \[1\]. \[0\] jumps
+verb \[1\]. \[0\] jumps  
+*part 4j:* **khikota**
 
 **kisa**  
-verb \[2\]. \[0\] cuts, slices \[1\]
+verb \[2\]. \[0\] cuts, slices \[1\]  
+*part 4j:* **khisa**
 
 **kiso**  
-noun. knife, blade
+noun. knife, blade  
+*part 4j:* **khiso**
 
 **kison**  
-modifier. sharp
+modifier. sharp  
+*part 4j:* **khison**
 
 **kiwa**  
-noun. gold
+noun. gold  
+*part 4j:* **khiwa**
 
 **kofa**  
-noun. head
+noun. head  
+*part 4j:* **khova**
 
 **koka**  
-verb \[2\]. \[0\] opens \[1\]
+verb \[2\]. \[0\] opens \[1\]  
+*part 4j:* **khoka**
 
 **kōke**  
-*see* [Part 3j](grammar.md)
+*see* [Part 3j](grammar.md)  
+*part 4j:* **khôke**
 
 **kokefa**  
-noun. *life.ordo* Anura ; frog
+noun. *life.ordo* Anura ; frog  
+*part 4j:* **khokeva**
 
 **konde**  
-noun. story, tale
+noun. story, tale  
+*part 4j:* **khonde**
 
 **kori**  
-noun. snow
+noun. snow  
+*part 4j:* **khori**
 
 **korīkera**  
-noun. winter
+noun. winter  
+*part 4j:* **khorîkera**
 
 **koro**  
-modifier. white
+modifier. white  
+*part 4j:* **khoro**
 
 **koru**  
-modifier. cold
+modifier. cold  
+*part 4j:* **khoru**
 
 **korun**  
-noun. ice
+noun. ice  
+*part 4j:* **khorun**
 
 **koruno**  
-verb \[1\]. \[0\] freezes
+verb \[1\]. \[0\] freezes  
+*part 4j:* **khoruno**
 
 **kosa**  
-modifier. brave, bold
+modifier. brave, bold  
+*part 4j:* **khosa**
 
 **kote**  
-noun. rope, string
+noun. rope, string  
+*part 4j:* **khote**
 
 **kufa**  
-noun. cup, bowl
+noun. cup, bowl  
+*part 4j:* **khuva**
 
 **kujano**  
-verb \[2\]. \[0\] doesn’t hear \[1\]
+verb \[2\]. \[0\] doesn’t hear \[1\]  
+*part 4j:* **khuyano**
 
 **kuri**  
-verb \[2\]. \[0\] hears \[1\]
+verb \[2\]. \[0\] hears \[1\]  
+*part 4j:* **khuri**
 
 **kusinga**  
-noun. fear
+noun. fear  
+*part 4j:* **khusinga**
 
 **kuta**  
-verb \[2\]. \[0\] finds \[1\]
+verb \[2\]. \[0\] finds \[1\]  
+*part 4j:* **khuta**
 
 ## l
 
 **lafi**  
-verb \[2\]. \[0\] loves \[1\]
+verb \[2\]. \[0\] loves \[1\]  
+*part 4j:* **lavi**
 
 **lafīki**  
-noun. spouse, partner
+noun. spouse, partner  
+*part 4j:* **lavîki**
 
 **laku**  
-noun. milk
+noun. milk  
+*part 4j:* **laku**
 
 **lami**  
-noun. friend
+noun. friend  
+*part 4j:* **lami**
 
 **lanba**  
-noun. lamp, lantern
+noun. lamp, lantern  
+*part 4j:* **lanba**
 
 **lanbuse**  
-verb \[1\]. \[0\] keeps star-watch, stays awake
+verb \[1\]. \[0\] keeps star-watch, stays awake  
+*part 4j:* **lanbuse**
 
 **landa**  
-noun. broom *witch connotation*
+noun. broom *witch connotation*  
+*part 4j:* **landa**
 
 **landafuke**  
-verb \[1\]. \[0\] flies on a broom
+verb \[1\]. \[0\] flies on a broom  
+*part 4j:* **landavuke**
 
 **lanunsika**  
-noun. kid
+noun. kid  
+*part 4j:* **lanunsika**
 
 **lara**  
-*particle* emphatic finality (“period, settled”)
+*particle* emphatic finality (“period, settled”)  
+*part 4j:* **lara**
 
 **latu**  
-verb \[2\]. \[0\] hides \[1\]
+verb \[2\]. \[0\] hides \[1\]  
+*part 4j:* **latu**
 
 **lawa**  
-verb \[2\]. \[0\] washes, cleans \[1\]
+verb \[2\]. \[0\] washes, cleans \[1\]  
+*part 4j:* **lawa**
 
 **lejo**  
-modifier. happy
+modifier. happy  
+*part 4j:* **leyo**
 
 **lejōkira**  
-noun. festival, holiday
+noun. festival, holiday  
+*part 4j:* **leyôkira**
 
 **leka**  
-verb \[2\]. \[0\] reads \[1\]
+verb \[2\]. \[0\] reads \[1\]  
+*part 4j:* **leka**
 
 **leko**  
-verb \[1\]. \[0\] lies down
+verb \[1\]. \[0\] lies down  
+*part 4j:* **leko**
 
 **lewa**  
-noun. word
+noun. word  
+*part 4j:* **lewa**
 
 **lise**  
-modifier. different
+modifier. different  
+*part 4j:* **lise**
 
 **lōga**  
-*verb \[2\].* \[0\] has/owns \[1\]
+*verb \[2\].* \[0\] has/owns \[1\]  
+*part 4j:* **lôgha**
 
 **lokaso**  
-noun. wadi, oasis-river
+noun. wadi, oasis-river  
+*part 4j:* **lokaso**
 
 **loke**  
-noun. tree
+noun. tree  
+*part 4j:* **loke**
 
 **loki**  
-modifier. green
+modifier. green  
+*part 4j:* **loki**
 
 **lomi**  
-noun. fresh water, oasis-water
+noun. fresh water, oasis-water  
+*part 4j:* **lomi**
 
 **lomīkurun**  
-noun. kumis, fermented mare’s milk (lit. any drink except water)
+noun. kumis, fermented mare’s milk (lit. any drink except water)  
+*part 4j:* **lomîkurun**
 
 **lomino**  
-verb \[1\]. \[0\] melts
+verb \[1\]. \[0\] melts  
+*part 4j:* **lomino**
 
 **lomu**  
-verb \[1\]. \[0\] swims
+verb \[1\]. \[0\] swims  
+*part 4j:* **lomu**
 
 **lomūkīki**  
-noun. *life.general* fish
+noun. *life.general* fish  
+*part 4j:* **lomûkîki**
 
 **lona**  
-modifier. far, distant
+modifier. far, distant  
+*part 4j:* **lona**
 
 **lono**  
-verb \[1\]. \[0\] waits
+verb \[1\]. \[0\] waits  
+*part 4j:* **lono**
 
 **losa**  
-noun. rain
+noun. rain  
+*part 4j:* **losa**
 
 **losakaso**  
-noun. the cozy feeling of being indoors while it rains outside
+noun. the cozy feeling of being indoors while it rains outside  
+*part 4j:* **losakaso**
 
 **lufa**  
-modifier. slow
+modifier. slow  
+*part 4j:* **luva**
 
 **lukon**  
-modifier. *definite article*
+modifier. *definite article*  
+*part 4j:* **lukon**
 
 **luna**  
-noun. moon
+noun. moon  
+*part 4j:* **luna**
 
 ## m
 
 **maka**  
-noun. hand
+noun. hand  
+*part 4j:* **maka**
 
 **makin**  
-noun. market, bazaar
+noun. market, bazaar  
+*part 4j:* **makin**
 
 **mando**  
-noun. coat, cloak
+noun. coat, cloak  
+*part 4j:* **mando**
 
 **manren**  
-noun. hour
+noun. hour  
+*part 4j:* **manren**
 
 **mata**  
-but, however
+but, however  
+*part 4j:* **mata**
 
 **mawi**  
-noun. mother
+noun. mother  
+*part 4j:* **mawi**
 
 **meko**  
-here
+here  
+*part 4j:* **meko**
 
 **meneka**  
-verb \[2\]. \[0\] guesses \[1\]
+verb \[2\]. \[0\] guesses \[1\]  
+*part 4j:* **meneka**
 
 **mengo**  
-verb \[1\]. \[0\] thinks
+verb \[1\]. \[0\] thinks  
+*part 4j:* **mengo**
 
 **mera**  
-where
+where  
+*part 4j:* **mera**
 
 **mero**  
-noun. shadow
+noun. shadow  
+*part 4j:* **mero**
 
 **merofuke**  
-noun. *life.clade* Anthophila ; bee
+noun. *life.clade* Anthophila ; bee  
+*part 4j:* **merovuke**
 
 **merōka**  
-noun. honey, sugar
+noun. honey, sugar  
+*part 4j:* **merôka**
 
 **meroki**  
-modifier. sweet
+modifier. sweet  
+*part 4j:* **meroki**
 
 **meru**  
-modifier. dark
+modifier. dark  
+*part 4j:* **meru**
 
 **mesa**  
-noun. table
+noun. table  
+*part 4j:* **mesa**
 
 **miren**  
-noun. star, guide-star
+noun. star, guide-star  
+*part 4j:* **miren**
 
 **mirenbera**  
-noun. comet, shooting star
+noun. comet, shooting star  
+*part 4j:* **mirenbera**
 
 **mirengaso**  
-noun. constellation
+noun. constellation  
+*part 4j:* **mirengaso**
 
 **miso**  
-noun. fruit
+noun. fruit  
+*part 4j:* **miso**
 
 **moka**  
-there
+there  
+*part 4j:* **moka**
 
 **moku**  
-noun. mouth
+noun. mouth  
+*part 4j:* **moku**
 
 **mori**  
-verb \[1\]. \[0\] dies
+verb \[1\]. \[0\] dies  
+*part 4j:* **mori**
 
 **mosa**  
-modifier. big
+modifier. big  
+*part 4j:* **mosa**
 
 **mufaso**  
-verb \[2\]. \[0\] doesn’t eat \[1\]
+verb \[2\]. \[0\] doesn’t eat \[1\]  
+*part 4j:* **muvaso**
 
 **muka**  
-verb \[2\]. \[0\] closes, shuts \[1\]
+verb \[2\]. \[0\] closes, shuts \[1\]  
+*part 4j:* **muka**
 
 **muni**  
-verb \[2\]. \[0\] drinks \[1\]
+verb \[2\]. \[0\] drinks \[1\]  
+*part 4j:* **muni**
 
 **muru**  
-noun. wall
+noun. wall  
+*part 4j:* **muru**
 
 ## n
 
 **na**  
-noun. rat, mouse
+noun. rat, mouse  
+*part 4j:* **na**
 
 **nanse**  
-*particle* narrative pause (“and then, next”)
+*particle* narrative pause (“and then, next”)  
+*part 4j:* **nanse**
 
 **nasan**  
-verb \[2\]. \[0\] begins, starts \[1\]
+verb \[2\]. \[0\] begins, starts \[1\]  
+*part 4j:* **nasan**
 
 **naserun**  
-verb \[1\]. \[0\] doesn’t die, is immortal
+verb \[1\]. \[0\] doesn’t die, is immortal  
+*part 4j:* **naserun**
 
 **nasi**  
-modifier. new
+modifier. new  
+*part 4j:* **nasi**
 
 **nasiwi**  
-noun. younger sibling
+noun. younger sibling  
+*part 4j:* **nasiwi**
 
 **naso**  
-noun. nose
+noun. nose  
+*part 4j:* **naso**
 
 **nawi**  
-noun. ship, boat
+noun. ship, boat  
+*part 4j:* **nawi**
 
 **nefa**  
-modifier. near, close
+modifier. near, close  
+*part 4j:* **neva**
 
 **nena**  
-modifier. hot
+modifier. hot  
+*part 4j:* **nena**
 
 **nenākera**  
-noun. summer
+noun. summer  
+*part 4j:* **nenâkera**
 
 **nesa**  
-noun. name
+noun. name  
+*part 4j:* **nesa**
 
 **nini**  
-verb \[1\]. \[0\] sleeps
+verb \[1\]. \[0\] sleeps  
+*part 4j:* **nini**
 
 **niro**  
-modifier. quiet
+modifier. quiet  
+*part 4j:* **niro**
 
 **nisa**  
-verb \[2\]. \[0\] dwells in \[1\]
+verb \[2\]. \[0\] dwells in \[1\]  
+*part 4j:* **nisa**
 
 **nisawi**  
-noun. neighbor
+noun. neighbor  
+*part 4j:* **nisawi**
 
 **noka**  
-verb \[2\]. \[0\] remembers \[1\]
+verb \[2\]. \[0\] remembers \[1\]  
+*part 4j:* **noka**
 
 **nokofi**  
-\-\> **akinsi**
+\-\> **akinsi**  
+*part 4j:* **nokovi**
 
 **noman**  
-verb \[2\]. \[0\] says hi to \[1\]
+verb \[2\]. \[0\] says hi to \[1\]  
+*part 4j:* **noman**
 
 **nusa**  
-noun. island
+noun. island  
+*part 4j:* **nusa**
 
 ## o
 
 **ōko**  
-*see* [Part 3j](grammar.md)
+*see* [Part 3j](grammar.md)  
+*part 4j:* **ôko**
 
 **ōkon**  
-noun. sound
+noun. sound  
+*part 4j:* **ôkon**
 
 **onjafa**  
-*punctuation* interrobang (?!), from *onsa* + *japa*
+*punctuation* interrobang (?!), from *onsa* + *japa*  
+*part 4j:* **onyava**
 
 **onsa**  
-*particle* question / disbelief tag (“really?!”)
+*particle* question / disbelief tag (“really?!”)  
+*part 4j:* **onsa**
 
 **ore**  
-*see* [Part 3j](grammar.md)
+*see* [Part 3j](grammar.md)  
+*part 4j:* **ore**
 
 **oreka**  
-noun. oil, butter
+noun. oil, butter  
+*part 4j:* **oreka**
 
 **orin**  
-noun. ear
+noun. ear  
+*part 4j:* **orin**
 
 **osa**  
-*see* [Part 3j](grammar.md)
+*see* [Part 3j](grammar.md)  
+*part 4j:* **osa**
 
 **oson**  
-noun. bone
+noun. bone  
+*part 4j:* **oson**
 
 **owan**  
-noun. egg
+noun. egg  
+*part 4j:* **owan**
 
 ## p
 
 **pafe**  
-noun. paper, parchment
+noun. paper, parchment  
+*part 4j:* **pave**
 
 **paka**  
-modifier. idiot
+modifier. idiot  
+*part 4j:* **paka**
 
 **paku**  
-verb \[2\]. \[0\] breaks \[1\]
+verb \[2\]. \[0\] breaks \[1\]  
+*part 4j:* **paku**
 
 **pano**  
-noun. bread
+noun. bread  
+*part 4j:* **pano**
 
 **parun**  
-modifier. all, every
+modifier. all, every  
+*part 4j:* **parun**
 
 **pasa**  
-verb \[2\]. \[0\] sees \[1\]
+verb \[2\]. \[0\] sees \[1\]  
+*part 4j:* **pasa**
 
 **paso**  
-verb \[2\]. \[0\] makes \[1\]
+verb \[2\]. \[0\] makes \[1\]  
+*part 4j:* **paso**
 
 **pata**  
-verb \[1\]. \[0\] walks
+verb \[1\]. \[0\] walks  
+*part 4j:* **pata**
 
 **pefen**  
-verb \[2\]. \[0\] hurts \[1\]
+verb \[2\]. \[0\] hurts \[1\]  
+*part 4j:* **peven**
 
 **peko**  
-noun. shoe, boot
+noun. shoe, boot  
+*part 4j:* **peko**
 
 **peku**  
-noun. foot, leg
+noun. foot, leg  
+*part 4j:* **peku**
 
 **pera**  
-noun. road, path
+noun. road, path  
+*part 4j:* **pera**
 
 **perākuro**  
-noun. spiral, helix
+noun. spiral, helix  
+*part 4j:* **perâkuro**
 
 **perano**  
-noun. *life.subordo* Serpentes ; snake
+noun. *life.subordo* Serpentes ; snake  
+*part 4j:* **perano**
 
 **perasa**  
-verb \[2\]. \[0\] pretends to \[1\]
+verb \[2\]. \[0\] pretends to \[1\]  
+*part 4j:* **perasa**
 
 **perasona**  
-verb \[2\]. \[0\] pretends to understand \[1\] (especially a math explanation)
+verb \[2\]. \[0\] pretends to understand \[1\] (especially a math explanation)  
+*part 4j:* **perasona**
 
 **peren**  
-noun. skin, bark
+noun. skin, bark  
+*part 4j:* **peren**
 
 **pero**  
-noun. iron, metal
+noun. iron, metal  
+*part 4j:* **pero**
 
 **peru**  
-modifier. false, fake
+modifier. false, fake  
+*part 4j:* **peru**
 
 **pesenusu**  
-noun. *childish* penis
+noun. *childish* penis  
+*part 4j:* **pesenusu**
 
 **pesu**  
-modifier. heavy
+modifier. heavy  
+*part 4j:* **pesu**
 
 **pifa**  
-noun. spice, pepper
+noun. spice, pepper  
+*part 4j:* **piva**
 
 **piro**  
-noun. flower, blossom
+noun. flower, blossom  
+*part 4j:* **piro**
 
 **piru**  
-modifier. sad
+modifier. sad  
+*part 4j:* **piru**
 
 **pisa**  
-noun. eye
+noun. eye  
+*part 4j:* **pisa**
 
 **pomon**  
-modifier. never
+modifier. never  
+*part 4j:* **pomon**
 
 **pomu**  
-no
+no  
+*part 4j:* **pomu**
 
 **pondu**  
-noun. bridge
+noun. bridge  
+*part 4j:* **pondu**
 
 **porin**  
-noun. leaf
+noun. leaf  
+*part 4j:* **porin**
 
 **posa**  
-verb \[2\]. \[0\] pushes \[1\]
+verb \[2\]. \[0\] pushes \[1\]  
+*part 4j:* **posa**
 
 **pota**  
-verb \[2\]. \[0\] carries \[1\]
+verb \[2\]. \[0\] carries \[1\]  
+*part 4j:* **pota**
 
 **potan**  
-noun. door, gate
+noun. door, gate  
+*part 4j:* **potan**
 
 **pujo**  
-modifier. proud
+modifier. proud  
+*part 4j:* **puyo**
 
 **puka**  
-noun. book
+noun. book  
+*part 4j:* **puka**
 
 **puke**  
-verb \[1\]. \[0\] flies
+verb \[1\]. \[0\] flies  
+*part 4j:* **puke**
 
 **pukēkīki**  
-noun. *life.classis* Aves ; bird
+noun. *life.classis* Aves ; bird  
+*part 4j:* **pukêkîki**
 
 **pumu**  
-noun. smoke
+noun. smoke  
+*part 4j:* **pumu**
 
 **puno**  
-modifier. bad
+modifier. bad  
+*part 4j:* **puno**
 
 **punowi**  
-noun. enemy, rival
+noun. enemy, rival  
+*part 4j:* **punowi**
 
 **pura**  
-verb \[2\]. \[0\] pulls \[1\]
+verb \[2\]. \[0\] pulls \[1\]  
+*part 4j:* **pura**
 
 **puru**  
-noun. cloud
+noun. cloud  
+*part 4j:* **puru**
 
 ## s
 
 **safo**  
-modifier. red
+modifier. red  
+*part 4j:* **savo**
 
 **safoke**  
-verb \[2\]. \[0\] cooks \[1\]
+verb \[2\]. \[0\] cooks \[1\]  
+*part 4j:* **savoke**
 
 **safon**  
-noun. fire
+noun. fire  
+*part 4j:* **savon**
 
 **safono**  
-verb \[1\]. \[0\] burns
+verb \[1\]. \[0\] burns  
+*part 4j:* **savono**
 
 **saka**  
-modifier. fast, quick
+modifier. fast, quick  
+*part 4j:* **saka**
 
 **saku**  
-modifier. sour
+modifier. sour  
+*part 4j:* **saku**
 
 **sama**  
-modifier. same
+modifier. same  
+*part 4j:* **sama**
 
 **samawi**  
-noun. sibling
+noun. sibling  
+*part 4j:* **samawi**
 
 **sangu**  
-noun. blood
+noun. blood  
+*part 4j:* **sangu**
 
 **sangun**  
-modifier. angry, furious
+modifier. angry, furious  
+*part 4j:* **sangun**
 
 **sano**  
-noun. sand
+noun. sand  
+*part 4j:* **sano**
 
 **sanoka**  
-noun. desert, great salt-flat
+noun. desert, great salt-flat  
+*part 4j:* **sanoka**
 
 **saro**  
-verb \[3\]. \[0\] gives \[1\] to \[2\]
+verb \[3\]. \[0\] gives \[1\] to \[2\]  
+*part 4j:* **saro**
 
 **saru**  
-noun. salt
+noun. salt  
+*part 4j:* **saru**
 
 **sasuke**  
-noun. dream
+noun. dream  
+*part 4j:* **sasuke**
 
 **satan**  
-verb \[1\]. \[0\] stands
+verb \[1\]. \[0\] stands  
+*part 4j:* **satan**
 
 **seka**  
-verb \[2\]. \[0\] looks for, searches for \[1\]
+verb \[2\]. \[0\] looks for, searches for \[1\]  
+*part 4j:* **seka**
 
 **seku**  
-verb \[2\]. \[0\] follows \[1\]
+verb \[2\]. \[0\] follows \[1\]  
+*part 4j:* **seku**
 
 **semin**  
-noun. seed
+noun. seed  
+*part 4j:* **semin**
 
 **sena**  
-modifier. true, real
+modifier. true, real  
+*part 4j:* **sena**
 
 **senafa**  
-noun. proof, theorem
+noun. proof, theorem  
+*part 4j:* **senava**
 
 **senajo**  
-noun. natural number, integer
+noun. natural number, integer  
+*part 4j:* **senayo**
 
 **senareko**  
-noun. oath, vow
+noun. oath, vow  
+*part 4j:* **senareko**
 
 **seri**  
-modifier. blue
+modifier. blue  
+*part 4j:* **seri**
 
 **sero**  
-noun. sky
+noun. sky  
+*part 4j:* **sero**
 
 **seromi**  
-noun. sea, ocean
+noun. sea, ocean  
+*part 4j:* **seromi**
 
 **serotano**  
-noun. horizon (lit. sky-earth)
+noun. horizon (lit. sky-earth)  
+*part 4j:* **serotano**
 
 **serūga**  
-verb \[1\]. \[0\] doesn’t jump
+verb \[1\]. \[0\] doesn’t jump  
+*part 4j:* **serûgha**
 
 **seto**  
-verb \[1\]. \[0\] sits
+verb \[1\]. \[0\] sits  
+*part 4j:* **seto**
 
 **sifa**  
-noun. father
+noun. father  
+*part 4j:* **siva**
 
 **sike**  
-verb \[2\]. \[0\] eats \[1\]
+verb \[2\]. \[0\] eats \[1\]  
+*part 4j:* **sike**
 
 **sinje**  
-noun. mountain
+noun. mountain  
+*part 4j:* **sinye**
 
 **soma**  
-noun. sun
+noun. sun  
+*part 4j:* **soma**
 
 **somaratu**  
-noun. eclipse (lit. sun-hiding)
+noun. eclipse (lit. sun-hiding)  
+*part 4j:* **somaratu**
 
 **somi**  
-modifier. bright, light
+modifier. bright, light  
+*part 4j:* **somi**
 
 **sona**  
-verb \[2\]. \[0\] knows \[1\]
+verb \[2\]. \[0\] knows \[1\]  
+*part 4j:* **sona**
 
 **sonare**  
-verb \[2\]. \[0\] learns \[1\]
+verb \[2\]. \[0\] learns \[1\]  
+*part 4j:* **sonare**
 
 **sonasan**  
-verb \[3\]. \[0\] teaches \[1\] to \[2\]
+verb \[3\]. \[0\] teaches \[1\] to \[2\]  
+*part 4j:* **sonasan**
 
 **songu**  
-noun. song, music
+noun. song, music  
+*part 4j:* **songu**
 
 **songufa**  
-verb \[1\]. \[0\] sings
+verb \[1\]. \[0\] sings  
+*part 4j:* **songuva**
 
 **sora**  
-noun. year
+noun. year  
+*part 4j:* **sora**
 
 **sufo**  
-noun. soup, broth
+noun. soup, broth  
+*part 4j:* **suvo**
 
 **suka**  
-verb \[1\]. \[0\] runs
+verb \[1\]. \[0\] runs  
+*part 4j:* **suka**
 
 **suku**  
-verb \[2\]. \[0\] helps, assists \[1\]
+verb \[2\]. \[0\] helps, assists \[1\]  
+*part 4j:* **suku**
 
 **suri**  
-noun. heart
+noun. heart  
+*part 4j:* **suri**
 
 ## t
 
 **tafa**  
-\-\> **wali**
+\-\> **wali**  
+*part 4j:* **tava**
 
 **tafawari**  
-\-\> **wali**
+\-\> **wali**  
+*part 4j:* **tavawari**
 
 **tāki**  
-modifier*.* cool
+modifier*.* cool  
+*part 4j:* **tâki**
 
 **tame**  
-now
+now  
+*part 4j:* **tame**
 
 **tamo**  
-when
+when  
+*part 4j:* **tamo**
 
 **tandawiki**  
-verb \[1\]. \[0\] emits sound
+verb \[1\]. \[0\] emits sound  
+*part 4j:* **tandawiki**
 
 **tano**  
-noun. earth, ground, soil
+noun. earth, ground, soil  
+*part 4j:* **tano**
 
 **tanoma**  
-noun. star-map, dune-chart
+noun. star-map, dune-chart  
+*part 4j:* **tanoma**
 
 **tansa**  
-verb \[1\]. \[0\] dances
+verb \[1\]. \[0\] dances  
+*part 4j:* **tansa**
 
 **tara**  
-verb \[2\]. \[0\] says \[1\]
+verb \[2\]. \[0\] says \[1\]  
+*part 4j:* **tara**
 
 **taratu**  
-verb \[2\]. \[0\] answers, replies to \[1\]
+verb \[2\]. \[0\] answers, replies to \[1\]  
+*part 4j:* **taratu**
 
 **tari**  
-verb \[2\]. \[0\] ties, binds \[1\]
+verb \[2\]. \[0\] ties, binds \[1\]  
+*part 4j:* **tari**
 
 **tefetutūkurun**  
-noun. *NOT* \-\> tepetutu (any animal except for sea animals)
+noun. *NOT* \-\> tepetutu (any animal except for sea animals)  
+*part 4j:* **tevetutûkurun**
 
 **tekākīki**  
-noun. *life.ordo* Araneae ; spider
+noun. *life.ordo* Araneae ; spider  
+*part 4j:* **tekâkîki**
 
 **tekefesotusutu**  
-noun. any sea animal
+noun. any sea animal  
+*part 4j:* **tekevesotusutu**
 
 **tekijawa**  
-verb \[2\]. \[0\] doesn’t know \[1\]
+verb \[2\]. \[0\] doesn’t know \[1\]  
+*part 4j:* **tekiyawa**
 
 **temo**  
-noun. time
+noun. time  
+*part 4j:* **temo**
 
 **temon**  
-modifier. always
+modifier. always  
+*part 4j:* **temon**
 
 **tera**  
-noun. cloth, fabric
+noun. cloth, fabric  
+*part 4j:* **tera**
 
 **terufu**  
-noun. language
+noun. language  
+*part 4j:* **teruvu**
 
 **tewa**  
-noun. tea, herbal infusion
+noun. tea, herbal infusion  
+*part 4j:* **tewa**
 
 **tōga**  
-noun. thunder
+noun. thunder  
+*part 4j:* **tôgha**
 
 **tokeni**  
-verb \[2\]. \[0\] forgets \[1\]
+verb \[2\]. \[0\] forgets \[1\]  
+*part 4j:* **tokeni**
 
 **toma**  
-verb \[2\]. \[0\] finishes, completes \[1\]
+verb \[2\]. \[0\] finishes, completes \[1\]  
+*part 4j:* **toma**
 
 **tuko**  
-verb \[2\]. \[0\] takes, holds \[1\]
+verb \[2\]. \[0\] takes, holds \[1\]  
+*part 4j:* **tuko**
 
 **tuna**  
-noun. shirt, tunic
+noun. shirt, tunic  
+*part 4j:* **tuna**
 
 **tuni**  
-modifier. small
+modifier. small  
+*part 4j:* **tuni**
 
 **tunwa**  
-modifier. *indefinite article*
+modifier. *indefinite article*  
+*part 4j:* **tunwa**
 
 ## u
 
 **ujunga**  
-noun. *life.species* Bos taurus
+noun. *life.species* Bos taurus  
+*part 4j:* **uyunga**
 
 **unbesija**  
-noun. *life.species* Felis catus ; cat
+noun. *life.species* Felis catus ; cat  
+*part 4j:* **unbesiya**
 
 **ungan**  
-*see* [Part 3j](grammar.md)
+*see* [Part 3j](grammar.md)  
+*part 4j:* **ungan**
 
 **unsenwa**  
-\-\> **akinsi**
+\-\> **akinsi**  
+*part 4j:* **unsenwa**
 
 **ununsofa**  
-verb \[2\]. \[0\] pours concrete on \[1\]
+verb \[2\]. \[0\] pours concrete on \[1\]  
+*part 4j:* **ununsova**
 
 **unwe**  
-who
+who  
+*part 4j:* **unwe**
 
 **urun**  
-modifier. not
+modifier. not  
+*part 4j:* **urun**
 
 **usi**  
-noun. minute
+noun. minute  
+*part 4j:* **usi**
 
 ## z
 
 **zafa**  
-*punctuation* exclamation mark
+*punctuation* exclamation mark  
+*part 4j:* **zava**
 
 **zaja**  
-verb \[1\]. \[0\] laughs
+verb \[1\]. \[0\] laughs  
+*part 4j:* **zaya**
 
 **zaju**  
-noun. joke, jest
+noun. joke, jest  
+*part 4j:* **zayu**
 
 **zaku**  
-verb \[2\]. \[0\] throws \[1\]
+verb \[2\]. \[0\] throws \[1\]  
+*part 4j:* **zaku**
 
 **zama**  
-verb \[1\]. \[0\] goes away
+verb \[1\]. \[0\] goes away  
+*part 4j:* **zama**
 
 **zamawi**  
-noun. traveler, wanderer
+noun. traveler, wanderer  
+*part 4j:* **zamawi**
 
 **zangu**  
-modifier. black
+modifier. black  
+*part 4j:* **zangu**
 
 **zanju**  
-noun. star-watch, cool traveling night (21–03)
+noun. star-watch, cool traveling night (21–03)  
+*part 4j:* **zanyu**
 
 **zejan**  
-noun. rock
+noun. rock  
+*part 4j:* **zeyan**
 
 **zeno**  
-modifier. good
+modifier. good  
+*part 4j:* **zeno**
 
 **zo**  
-noun. number
+noun. number  
+*part 4j:* **zo**
 
 **zofa**  
-verb \[2\]. \[0\] counts, calculates \[1\]
+verb \[2\]. \[0\] counts, calculates \[1\]  
+*part 4j:* **zova**
 
 **zofākīki**  
-noun. astronomer, caravan-mathematician
+noun. astronomer, caravan-mathematician  
+*part 4j:* **zovâkîki**
 
 **zofanini**  
-verb \[1\]. \[0\] falls asleep while counting
+verb \[1\]. \[0\] falls asleep while counting  
+*part 4j:* **zovanini**
 
 **zōgesa**  
-verb \[2\]. \[0\] adopts \[1\] as a surname
+verb \[2\]. \[0\] adopts \[1\] as a surname  
+*part 4j:* **zôghesa**
 
 **zonesa**  
-noun. surname, family name
+noun. surname, family name  
+*part 4j:* **zonesa**
 
 **zonrijo**  
-noun. rational number
+noun. rational number  
+*part 4j:* **zonriyo**
 
 **zonrīkurun**  
-noun. irrational number
+noun. irrational number  
+*part 4j:* **zonrîkurun**
 
 **zorewa**  
-noun. equation, formula
+noun. equation, formula  
+*part 4j:* **zorewa**
 
 **zori**  
-verb \[2\]. \[0\] says bye to \[1\]
+verb \[2\]. \[0\] says bye to \[1\]  
+*part 4j:* **zori**
 
 **zowīga**  
-verb \[2\]. \[0\] proves \[1\]’s surname number is irrational (socially demoting them)
+verb \[2\]. \[0\] proves \[1\]’s surname number is irrational (socially demoting them)  
+*part 4j:* **zowîgha**
 
 **zufan**  
-noun. second
+noun. second  
+*part 4j:* **zuvan**
