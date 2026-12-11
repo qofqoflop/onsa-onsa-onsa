@@ -1,6 +1,6 @@
 # Idioms, Humor & Cross-Branch Contact
 
-Across three generations of divergence, the shared **onsa onsa onsa** cultural quirks—binary numbers, real-number social prestige, the 3 a.m. sound phenomenon, and rotated 6-hour watches—spawned vivid idioms, cross-dialect misunderstandings, and loanword doublets.
+Across four generations of divergence (25 documented varieties), the shared **onsa onsa onsa** cultural quirks—binary numbers, real-number social prestige, the 3 a.m. sound phenomenon, and rotated 6-hour watches—spawned vivid idioms, cross-dialect misunderstandings, false friends, and loanword strata.
 
 ---
 
@@ -54,3 +54,42 @@ While **Part 3d** is a full contact creole of `2a + 2c`, the three main Stage 3 
 | **Part 3c** | `< 3a puga` | **puga** — mainland bank-ledger, bond | **fuka** — ship’s charter, logbook | Mainland banking |
 | **Part 3c** | `< 3a/3d swe` | **sve** — standard 48-item harbor crate | **uzhozho eles** — 48 (analytic numeral) | Port trade |
 | **Part 3c** | `< 3d lemigolun` | **lemigolung** — *slang* dockside grog, rum | **lömihulung** — brine, wine, non-water drink | Harbor slang reborrowing |
+
+---
+
+## 4. Era III–IV Semantic Drift & Cross-Branch False Friends
+
+Over eight centuries, single **Part 1** roots branched into wildly divergent ecological, legal, maritime, steppe, and modern industrial/digital metaphors—producing famous **false friends** whenever Era IV speakers meet:
+
+| Part 1 Root | **4a** *(Metro)* | **4b** *(Alpine)* | **4c / 4i** *(Oceanic / Atoll)* | **4d** *(Oasis)* | **4h** *(Southern)* | **4j** *(Steppe)* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **pela** *(road)* | metro line, network route | alpine cog-railway | shipping lane (`4c`) / fiber-optic sea-lane (`4i` **fela**) | high-speed desert rail | expressway, academic track | trans-steppe railway (**pera**) |
+| **qila** *(lightning)* | metropolitan power grid | hydroelectric dam current | radar pulse (`4c`) / tidal microgrid (`4i` **hila**) | solar electricity | campus grid, telegraph | wind-grid electricity (**hîra**) |
+| **kote** *(rope)* | data cable, fiber wire | steel cable-car line | mooring hawser (`4c`) / undersea fiber (`4i` **'ote**) | brass plumb-line | constitutional clause | high-voltage line (**khote**) |
+| **wilo** *(glass)* | display screen, fiber lens | sapphire watch crystal | radar screen (`4c`) / fiber core (`4i` **vilo**) | heliostat solar mirror | library skylight | glass |
+| **imanqo** *(3 a.m. noise)* | 3 a.m. server-room hum | midnight valley freight-train echo | harbor foghorn (`4c`) / VHF radio static (`4i` **imango**) | overnight cooling-fan hum | 3 a.m. library clock-chime | 3 a.m. freight horn (**imâgho**) |
+| **nawi** *(ship)* | river barge | mountain ferry | container ship (`4c`) / solar-sail hydrofoil (`4i`) | canal barge / supply-wagon | river vessel | steppe road-train (**nawi**) |
+| **puke** *(fly)* | fly | paraglide, rescue chopper | fly (`4c`) / hydrofoil-skim (`4i` **fuke**) | fly | fly | launch into orbit (**puke**) |
+| **inu** *(horse)* | horse | horse | horse | desert electric-locomotive | horse | horse ; freight locomotive (**inu**) |
+| **kelawa** *(letter)* | email, digital packet | press dispatch | maritime manifest (`4c`) / radio telegram (`4i` **'elava**) | encrypted rail manifest | judicial subpoena | letter, dispatch |
+| **lawa** *(wash)* | wash, clean | wash | wash | wash | exonerate, expunge a record | wash |
+| **aponi** *(lonely)* | sad (`< 2a`) | independent (`< 2b`) | peaceful (`< 2c`) | solitary scout (`< 2d`) | penitent, austere (`< 3g`) | self-reliant (`< 2d`) |
+| **melo** *(shadow)* | shadow | shadow | shadow | solar-canopy shade *(positive!)* | shadow | midday shade *(positive!)* |
+
+**Classic Era IV misunderstandings:**
+- **Southern `4h` *kelawa* vs. Northern `4a` *kelawa*:** telling a Southern colleague *“I sent you a `kelawa`”* sounds like a friendly email in `4a`, but makes a `4h` listener panic that they’ve been served a court subpoena!
+- **Steppe `4j` *inu* & Oasis `4d` *inu*:** both shifted Part 1’s word for *horse* onto **electric/freight locomotives**, confusing coastal `4c` travelers who picture literal livestock pulling desert bullet trains.
+- **Atoll `4i` *lala!*:** inherited Part 1’s spoken period punctuation and turned it into the universal VHF marine radio sign-off (*“over and out!”*).
+
+---
+
+## 5. Extinct `Part 3h †` Glacier Substratum Loans (`4b` & `4g`)
+
+When the *c.* Year 490 glacial outburst flood forced **Part 3h † (Eastern Glacier Highland)** survivors down-valley into the booming Alpine cantons (**Part 4b**) and Gorge-tunnel towns (**Part 4g**), their native tongue vanished within two generations—but left behind a compact **glacier & mountaineering substratum** alongside the rescued monastery scrolls:
+
+| Borrowed Word | Recipient Branch | Source (`Part 3h †`) | Era IV Meaning | Native Cognate |
+| :--- | :--- | :--- | :--- | :--- |
+| **gorn** | **Part 4b** & **Part 4g** | `gorn` (`< 1 kolun`) | blue glacier-ice, crevasse wall (`4b`); upper-pass black ice (`4g`) | `4b` **korn** / `4g` **kolun** (ordinary ice) |
+| **gothe** | **Part 4b** | `gothe` (`< 1 konte`) | classical mountain saga, rescued eastern scroll-tale | `4b` **kote** (story, press piece) |
+| **yeja** | **Part 4b** | `jejā` (`< 1 jejan`) | high glacial massif, cartographic ice-peak | `4b` **yeyô** (mountain) |
+| **beko** | **Part 4g** | `beko` (`< 1 peko`) | steel-spiked winter rail/climbing boot | `4g` **peko** (everyday shoe) |

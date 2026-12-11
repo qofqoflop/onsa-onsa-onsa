@@ -16,7 +16,7 @@ Each row tracks a **Part 1** root across all four Generation 2 branches (`2a →
 | **Part 4h** | 308 | 312 |
 | **Part 2b** | 302 | 303 |
 | **Part 3b** | 301 | 320 |
-| **Part 4b** | 300 | 319 |
+| **Part 4b** | 300 | 322 |
 | **Part 3h †** *(extinct)* | 302 | 303 |
 | **Part 2c** | 319 | 320 |
 | **Part 3c** | 317 | 327 |
@@ -31,7 +31,7 @@ Each row tracks a **Part 1** root across all four Generation 2 branches (`2a →
 | **Part 3d** *(Creole 2a+2c)* | 325 | 338 |
 | **Part 4f** *(Delta < 3d)* | 325 | 341 |
 | **Part 3f** *(Mixed 2a+2b)* | 317 | 326 |
-| **Part 4g** *(Gorge < 3f)* | 316 | 325 |
+| **Part 4g** *(Gorge < 3f)* | 316 | 327 |
 | **Part 4e** *(Koine 3d+3f)* | 493 | 516 |
 
 ## Cognate Sets
